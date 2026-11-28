@@ -708,3 +708,43 @@ fc07fe93|Juega a que su avatar es una tentación y confiesa qué harías para re
 b0b5a4fa|Interpreta a quien acaba de confesar su deseo y pide a su avatar que decida el siguiente paso.
 e15483cd|Pide a su avatar que te confiese qué haría si el baile terminara sin separarse y sin palabras.
 b919289e|Termina el baile de rodillas frente a su avatar y confiesa en un susurro lo que te gustaría después.
+e849f466|Confiesa qué deseo has estado conteniendo desde que entraste y dilo sin bajar la voz.
+169c2265|Confiesa qué parte de la partida te excita más que ganar y sostén la mirada al decirlo.
+589fbaa1|Confiesa qué entregarías por tener a su avatar cerca una ronda más.
+a20cc556|Confiesa qué pensaste mientras mirabas respirar a su avatar.
+7179c205|Confiesa qué palabra de su avatar te hace perder la compostura y pide que la diga ahora.
+b70d6c5f|Confiesa qué deseo solo aparece cuando la sala se queda en silencio.
+fc463876|Confiesa qué quieres que haga su avatar después de la partida y no omitas nada.
+359dbdf2|Confiesa qué imaginas que hará su avatar contigo en la siguiente ronda.
+c19d3fba|Confiesa qué deseo te gustaría pedirle a su avatar si perdieras.
+ecd5e3b9|Confiesa qué parte de la voz de su avatar te obliga a obedecer y pide que la use contigo.
+da0746d8|Confiesa qué deseo te gustaría que su avatar adivinara sin que digas nada.
+1bd8492d|Confiesa el instante exacto en que quisiste acortar la distancia con su avatar.
+e3584ecf|Confiesa qué harías si su avatar diera un paso más hacia ti y no dijera nada.
+3562b384|Confiesa un deseo que solo te atreves a decir con los ojos cerrados.
+7daf6ff1|Confiesa qué te hace querer ponerte de rodillas sin que su avatar te lo pida.
+39b5da4e|Confiesa qué orden estás deseando recibir de su avatar y por qué.
+f2cfa15b|Confiesa qué permitirías que su avatar hiciera con tu avatar si te lo pidiera.
+ac81913b|Confiesa qué harías con su avatar si tuvieras un minuto y ninguna palabra.
+a3a7cd28|Confiesa qué deseo guardas para la próxima vez que pierdas.
+f4a2a6ce|Confiesa qué quieres que su avatar te susurre cuando ganes.
+a294ec83|Sostén la mirada de su avatar y describe qué prenda cambiarías primero.
+0a1001df|Acerca tu avatar hasta casi tocar al suyo y pide que confiese qué siente.
+2de32185|Mira en silencio a su avatar hasta que te ordene hablar y entonces confiesa tu deseo.
+e406e4f8|Pasa la mano de tu avatar cerca del suyo sin contacto y confiesa qué harías si pudieras.
+76674db9|Sostén la mirada de su avatar mientras describes lo que quieres hacerle a su avatar.
+665717d6|Inclina tu avatar hacia el suyo y confiesa qué harías si los avatares pudieran sentir.
+b59972e2|Pide a su avatar que siga con la mirada a tu avatar y confiese dónde quiere detenerse.
+a3b1d468|Sostén la mirada y confiesa qué expresión de su avatar te hace olvidar la partida.
+3dbecd22|Pon tu avatar de espaldas al suyo y confiesa qué sientes con esa cercanía.
+1ca3bdf8|Mira de abajo arriba a su avatar y confiesa qué te provoca ese ángulo.
+8c6a06dc|Baja la voz y da a su avatar una orden que deberá cumplir después de la partida.
+a2e6a650|Susurra una confesión y pide a su avatar que la use contra ti.
+b9f69e5a|Pide a su avatar que responda a tu confesión con una sola palabra y gime esa palabra.
+09d83915|Confiesa en un murmullo qué harías si su avatar te callara con una mirada.
+87342d6a|Pide a su avatar que te susurre una orden y confiesa qué sientes antes de obedecer.
+be1f7dc2|Propón una apuesta donde quien pierda confiese un deseo antes de la siguiente partida.
+461d1d19|Propón que quien pierda mantenga su avatar a un susurro del ganador toda la partida.
+e2b59828|Propón que quien pierda describa a su avatar como irresistible antes de cada ronda.
+5f97af78|Propón que quien pierda elija una pose para su avatar y confiese qué le provoca.
+9c0cc6d0|Propón que quien pierda confiese un deseo usando su voz más dominante.
