@@ -1,40 +1,40 @@
 L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|No mires atrás, ya te tengo y no pienso soltarte.
-L|Camina despacio, quiero sentir que me sigues.
-L|Ese rincón está oscuro, pero conmigo no te pasa nada.
-L|Dame la mano, que hoy la prisa no va con nosotros.
-L|Te atrapé, ahora te llevo a donde yo decido.
-L|No te me escapes, que me gusta más cuando te rindes.
-L|Sígueme calladito, esto se pone interesante.
-L|Allá atrás hay un lugar para dos y mucha calma.
-L|Aprieta mi mano, que ya casi llegamos.
-L|Esa carita de nervios me encanta, ven.
-L|Te llevo lejos del ruido, para escucharte mejor.
-L|No preguntes, solo confía y camina conmigo.
-L|Ese rincón guarda secretos, y tú vas a ser uno.
-L|Me gusta cómo te dejas llevar, sigue así.
-L|Quieta la lengua, que allá te explico todo.
-L|Ven, que la noche es larga y tú eres mi presa.
-L|Te tomé de la mano, ahora es personal.
-L|Un pasito más, no me hagas cargarte.
-L|Nos vamos a ese rincón, y nadie nos interrumpe.
+L|No sueltes mi mano, no quiero que te me escapes.
+L|Camina derechito, que ya casi llegamos.
+L|Tú sígueme, que aquí mando yo.
+L|Quietecito, que ese rincón es solo para los dos.
+L|No voltees, solo mírame a mí.
+L|Te tomé de la mano, ahora no hay marcha atrás.
+L|Ese rincón está oscurito, ideal para hablar.
+L|Obedece y camina, que te va a gustar.
+L|Ya te agarré, mi amor, y no te pienso soltar.
+L|Ven, que quiero decirte un secreto a solas.
+L|No mires a los demás, que aquí estoy yo.
+L|Tú y yo, un rinconcito y nada de testigos.
+L|Caminito, caminito, que te llevo a mi terreno.
+L|Deja de resistirte, que igual te vas a venir.
+L|Confía en mí, que sé exactamente qué hacer.
+L|Este rincón guarda secretos, ¿quieres oírlos?
+L|No te me aceleres, que la noche es larga.
+L|Te tengo, te tengo, ¿y ahora qué vas a hacer?
+L|Allá atrás hay un lugar donde solo mando yo.
 E|Así me gusta, sin prisa y bien cerquita.
-E|No te pongas rojo, que apenas empiezo.
-E|Aquí nadie nos ve, así que relájate.
-E|Me encanta cuando te quedas sin palabras.
-E|Te tengo justo donde quería, ¿y ahora qué?
-E|No te muevas, quiero mirarte un rato.
-E|Respira, que todavía no te he dicho nada.
-E|Esa mirada tuya dice más que tú.
-E|Sabía que ibas a caer, siempre caen.
-E|Quédate quietecito y déjame jugar.
-E|Me gustas así, atrapado y sin excusas.
+E|¿Ves? Aquí nadie nos puede interrumpir.
+E|No te pongas nervioso, que yo te cuido.
+E|Me encanta cuando te pones todo rojo.
+E|Shhh, habla bajito, que esto es nuestro.
+E|Te tengo justo donde te quería.
+E|No te vayas a asustar, apenas empezamos.
+E|Me gusta cómo me miras, no lo niegues.
+E|¿Y ahora quién va a venir a rescatarte?
+E|Tranquilo, que aquí la que manda soy yo.
+E|Te ves tan lindo cuando no sabes qué decir.
 E|No me mires así, me vas a tentar.
-E|Te susurro al oído para que nadie se entere.
-E|Tranquilo, que aquí mando yo y me gusta.
-E|Tienes cara de querer huir, pero no puedes.
-E|Qué bonito se te pone la piel, ¿eh?
-E|No digas nada, solo escúchame un momento.
-E|Me divierto mucho contigo, no te vayas.
-E|Ya estás aquí, así que aguántame.
-E|Cierra los ojos, que esto es solo nuestro.
+E|Esto se queda entre tú y yo, ¿eh?
+E|Me gusta ganar, y hoy ya te gané.
+E|¿Celoso? No, solo un poquito nervioso.
+E|Respira, que todavía no te he dicho nada.
+E|Te prometo que te va a gustar quedarte.
+E|No hay salida, mi amor, nomás yo.
+E|¡Qué carita pones cuando te acorralo!
+E|Bajita la voz, que me gusta cómo suenas.
