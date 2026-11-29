@@ -1,60 +1,60 @@
-A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Ya te alcancé, mi amor. No hay escapatoria.
-A|Mmm, llegaste justo a mis brazos. Qué conveniente.
-A|Se acabó la carrera. Ahora empieza lo bueno.
-A|Te atrapé. Y no pienso soltarte tan pronto.
-A|Qué rico te ves cuando pierdes. Me encanta.
-A|Corriste mucho, pero yo corro más. Siempre.
-A|Aquí termina tu libertad. Disfrútalo.
-A|Te tengo contra la pared. Quédate quietecito.
-A|No hay salida, cielo. Ya eres mío.
-A|Te gané. Y ahora cobro mi premio.
-A|Ese jadeo te queda divino. Sigue así.
-A|Pensaste que podrías escapar de mí. Qué tierno.
-A|Caíste en mi trampa. Y qué rico caíste.
-A|Te tengo. Ahora vas a hacer lo que yo diga.
-A|Qué rápido te rindes. Me gusta eso de ti.
-A|Ya estás en mis manos. Y me gusta tenerte.
-A|Se terminó el juego. Ahora juego yo.
-A|Te alcancé, precioso. No te me escapes otra vez.
-A|Quédate ahí. No me gusta que me dejen esperando.
-F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Sigue forcejeando, así me gustas más.
-F|No te sueltes tan pronto, apenas empezamos.
-F|Mmm, ese movimiento me está gustando demasiado.
-F|Quieto. Entre más te mueves, más te aprieto.
-F|No te va a servir de nada resistirte. Confía.
-F|Ay, mi amor, me estás poniendo nerviosa. Sigue.
-F|Me gusta cuando te pones así de inquieto.
-F|Tranquilo, no te voy a hacer daño. Mucho.
-F|Deja de luchar. Aquí estás bien, conmigo.
-F|No, no, no. No te me vas tan pronto.
-F|Ese carácter me encanta. No pares.
-F|Te tengo bien agarrado. Ni lo intentes.
-F|Uy, qué fuerza. Pero yo tengo más.
-F|Quédate quieto y disfruta. Es una orden.
-F|Me encanta sentirte temblar así.
-F|No te suelto. Pórtate bien y te trato rico.
-F|Sigues resistiéndote. Qué cosita tan terca.
-F|Ven acá. No me gusta que me esquives.
-F|Cálmate, corazón. Solo quiero jugar contigo.
+A|Te atrapé. Corriste bonito, pero ya eres mía.
+A|Alto ahí, preciosa. La persecución terminó.
+A|Te tengo. Y no pienso soltarte tan pronto.
+A|Muy tarde, ya caíste en mi trampa.
+A|Ese jadeo te delata. Te alcancé.
+A|Pensaste que podías escapar de mí, qué tierno.
+A|Aquí termina tu carrera, muñeca.
+A|Te agarré por la cintura. ¿Ahora qué vas a hacer?
+A|No corras más, ya te tengo donde quería.
+A|Qué fácil fue atraparte, casi me aburrí.
+A|Te quedaste sin salida. Y sin aliento.
+A|Bienvenida a mi juego, ahora me toca a mí.
+A|Te encontré. Esconderte no te sirvió de nada.
+A|Ya estás en mis manos, y se siente muy bien.
+A|No hay escapatoria, linda. Disfruta la derrota.
+A|Te atrapé en tres segundos. Necesitas práctica.
+A|Quieta ahí. El premio ya está en mis brazos.
+A|Corriste directo a mis brazos, qué conveniente.
+A|Se acabó la cacería. Ahora empieza lo bueno.
+A|Te tengo contra la pared. Y no me quejo.
+F|Shh, deja de moverte. Nadie viene a salvarte.
+F|Más te mueves, más me divierto contigo.
+F|No te sueltes tan rápido, apenas empezamos.
+F|Tranquila, nena. Mis brazos son tu nuevo hogar.
+F|Forcejea todo lo que quieras, no me molesta.
+F|Qué linda te ves cuando intentas escapar.
+F|No, no, no. Esa puerta no está en tus planes.
+F|Te gusta esto, admítelo. Se te nota en la cara.
+F|Deja de patalear, solo empeora tu situación.
+F|No voy a soltarte. Aprende a disfrutar la derrota.
+F|Mírate, toda nerviosa y sin poder huir.
+F|Sigue resistiéndote, me encanta ese carácter.
+F|Quieta con esas manos, o te aprieto más fuerte.
+F|No hay prisa, tenemos toda la noche.
+F|Te tengo bien agarrada. Ni lo intentes.
+F|Ese intento estuvo patético, pero adorable.
+F|Relájate, solo quiero jugar un rato contigo.
+F|Me gusta cuando te pones difícil, sigue así.
+F|No grites, aquí nadie te va a escuchar.
+F|Ya perdiste, preciosa. Acepta tu destino.
 P|Quédate ahí un ratito, te lo ganaste.
-P|Descansa, campeón. Te lo mereces.
-P|Mírate, todo acabado en el piso. Divino.
-P|Buen chico. Ahora quédate quietecito.
-P|Te dejé sin aire. Y me encantó.
-P|Ahí te quedas, que ya me cansé de ti. Mentira.
-P|Qué vista tan rica. Lástima que ya terminó.
-P|No te levantes aún. Disfruta el suelo.
-P|Te ves precioso así, rendido.
-P|Ya fue suficiente por hoy. O tal vez no.
-P|Respira, que se te va a pasar. O no.
-P|Me divertí mucho. Tú también, no mientas.
-P|Quédate tirado, te queda bien el cansancio.
-P|Otro día volvemos a jugar. Te espero.
-P|Te agotaste bonito. Me gustó verte así.
-P|Ahora descansa, que mañana te vuelvo a atrapar.
-P|Buen juego. Pero la próxima no te dejo ir.
-P|Mírate ahí, sin fuerzas. Qué satisfactorio.
-P|Ya me voy. Pero me llevo tu carita en mente.
-P|Quédate ahí un rato más. No me despiertes.
+P|Buen intento, pero el piso es tu nuevo amigo.
+P|Respira, campeona. Mañana puedes intentarlo otra vez.
+P|Te dejé agotada, justo como quería.
+P|Ahí tirada te ves preciosa, no lo niegues.
+P|No te levantes aún, disfruta el descanso.
+P|Perdiste bonito. Casi me das pena.
+P|Quédate en el piso, te lo has ganado.
+P|Eso fue divertido. Para mí, claro.
+P|Ya puedes irte, pero vuelve cuando quieras.
+P|Te dije que no podrías escapar. Y mira.
+P|Descansa, la próxima vez correrás más rápido.
+P|Me encantó verte rendida. Repitámoslo pronto.
+P|No hay vergüenza en perder contra mí.
+P|Quédate ahí, aún no termino de mirarte.
+P|Te dejé sin fuerzas. Misión cumplida.
+P|Buen juego, linda. Ahora vete a casa.
+P|Ese jadeo es mi trofeo favorito.
+P|Ya está, te suelto. Pero piensa en mí.
+P|Hasta la próxima, campeona. Entrena más.
