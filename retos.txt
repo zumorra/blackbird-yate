@@ -1,41 +1,3 @@
-b0b5a4fa|Interpreta a quien acaba de confesar su deseo y pide a su avatar que decida el siguiente paso.
-e15483cd|Pide a su avatar que te confiese qué haría si el baile terminara sin separarse y sin palabras.
-b919289e|Termina el baile de rodillas frente a su avatar y confiesa en un susurro lo que te gustaría después.
-e849f466|Confiesa qué deseo has estado conteniendo desde que entraste y dilo sin bajar la voz.
-169c2265|Confiesa qué parte de la partida te excita más que ganar y sostén la mirada al decirlo.
-589fbaa1|Confiesa qué entregarías por tener a su avatar cerca una ronda más.
-a20cc556|Confiesa qué pensaste mientras mirabas respirar a su avatar.
-7179c205|Confiesa qué palabra de su avatar te hace perder la compostura y pide que la diga ahora.
-b70d6c5f|Confiesa qué deseo solo aparece cuando la sala se queda en silencio.
-fc463876|Confiesa qué quieres que haga su avatar después de la partida y no omitas nada.
-359dbdf2|Confiesa qué imaginas que hará su avatar contigo en la siguiente ronda.
-c19d3fba|Confiesa qué deseo te gustaría pedirle a su avatar si perdieras.
-ecd5e3b9|Confiesa qué parte de la voz de su avatar te obliga a obedecer y pide que la use contigo.
-da0746d8|Confiesa qué deseo te gustaría que su avatar adivinara sin que digas nada.
-1bd8492d|Confiesa el instante exacto en que quisiste acortar la distancia con su avatar.
-e3584ecf|Confiesa qué harías si su avatar diera un paso más hacia ti y no dijera nada.
-3562b384|Confiesa un deseo que solo te atreves a decir con los ojos cerrados.
-7daf6ff1|Confiesa qué te hace querer ponerte de rodillas sin que su avatar te lo pida.
-39b5da4e|Confiesa qué orden estás deseando recibir de su avatar y por qué.
-f2cfa15b|Confiesa qué permitirías que su avatar hiciera con tu avatar si te lo pidiera.
-ac81913b|Confiesa qué harías con su avatar si tuvieras un minuto y ninguna palabra.
-a3a7cd28|Confiesa qué deseo guardas para la próxima vez que pierdas.
-f4a2a6ce|Confiesa qué quieres que su avatar te susurre cuando ganes.
-a294ec83|Sostén la mirada de su avatar y describe qué prenda cambiarías primero.
-0a1001df|Acerca tu avatar hasta casi tocar al suyo y pide que confiese qué siente.
-2de32185|Mira en silencio a su avatar hasta que te ordene hablar y entonces confiesa tu deseo.
-e406e4f8|Pasa la mano de tu avatar cerca del suyo sin contacto y confiesa qué harías si pudieras.
-76674db9|Sostén la mirada de su avatar mientras describes lo que quieres hacerle a su avatar.
-665717d6|Inclina tu avatar hacia el suyo y confiesa qué harías si los avatares pudieran sentir.
-b59972e2|Pide a su avatar que siga con la mirada a tu avatar y confiese dónde quiere detenerse.
-a3b1d468|Sostén la mirada y confiesa qué expresión de su avatar te hace olvidar la partida.
-3dbecd22|Pon tu avatar de espaldas al suyo y confiesa qué sientes con esa cercanía.
-1ca3bdf8|Mira de abajo arriba a su avatar y confiesa qué te provoca ese ángulo.
-8c6a06dc|Baja la voz y da a su avatar una orden que deberá cumplir después de la partida.
-a2e6a650|Susurra una confesión y pide a su avatar que la use contra ti.
-b9f69e5a|Pide a su avatar que responda a tu confesión con una sola palabra y gime esa palabra.
-09d83915|Confiesa en un murmullo qué harías si su avatar te callara con una mirada.
-87342d6a|Pide a su avatar que te susurre una orden y confiesa qué sientes antes de obedecer.
 be1f7dc2|Propón una apuesta donde quien pierda confiese un deseo antes de la siguiente partida.
 461d1d19|Propón que quien pierda mantenga su avatar a un susurro del ganador toda la partida.
 e2b59828|Propón que quien pierda describa a su avatar como irresistible antes de cada ronda.
@@ -118,3 +80,41 @@ ada48b90|Rol en el que su avatar es tu único público: baila y exige que aplaud
 6e48fd47|Rol en el que su avatar te ha retado a un baile lento: acepta y elige quién lleva el ritmo.
 c46356e9|Rol en el que su avatar te ha preparado una sorpresa virtual: ordena que la muestre ya.
 12fb427a|Rol en el que su avatar te ha pedido un favor: haz que lo pida con voz quebrada.
+f156adc8|Confiesa qué fantasía te provocó su avatar la primera vez que entró a esta sala y descríbela sin ahorrar detalles.
+3751e6e6|Pide a su avatar que te confiese cuál es la orden que más desea darte y por qué no se atreve.
+4be77b65|Haz que su avatar te confiese qué parte de tu voz le eriza la piel y repite la frase que más le excite.
+8773ba12|Rol de sumisión: ordena a su avatar que repita en voz baja que te pertenece y que lo demuestre sin moverse.
+49731bd2|Pide a su avatar que se quite una prenda si el avatar lo permite y confiese qué siente al mostrarse así.
+b6c89e7f|Haz que su avatar confiese una fantasía contigo y luego te ordene cumplirla solo con la voz.
+afc311ea|Rol de tentación: haz que su avatar te tiente solo con la voz y promete resistirte hasta que te ordene ceder.
+d51142fb|Pide a su avatar que te describa cómo te miraría si pudiera quitarte la ropa solo con los ojos.
+24d8f980|Confiesa qué pensaste cuando viste su avatar entrar y haz que repita tu confesión con más deseo.
+eecc2021|Ordena a su avatar que te dé tres órdenes y obedece únicamente la que pronuncie con más deseo.
+ad5a21ab|Pide a su avatar que te cuente qué haría si estuvieran a solas en esta sala y sin el juego de por medio.
+2aac364d|Haz que su avatar te diga qué prenda de tu avatar le cuesta mirar sin desear y pide que lo demuestre con una pose.
+925a5980|Rol de jerarquía: haz que su avatar te dé una orden y luego confiese qué sintió al verte obedecer.
+f751e00c|Pide a su avatar que te describa con detalle cómo te besaría sin tocarte y obedece si te ordena esperar.
+bb5e1896|Pide a su avatar que confiese qué palabra tuya le excita y repítela hasta que jadee.
+2f1c6e27|Haz que su avatar elija una palabra para dominarte y repítela con la voz más obediente que puedas.
+4226e51b|Confiesa qué orden te gustaría recibir en este momento y pide a su avatar que la pronuncie sin dudar.
+e33ccdb7|Ordena a su avatar que se acerque y te confiese qué haría si tuviera permitido tocarte durante un minuto.
+6ff9e21d|Rol de conquista: pide a su avatar que te diga qué haría para seducirte si tuviera una noche entera.
+acbdb45f|Confiesa qué pensaste al ver su ropa y pide que lo demuestre quitándose una prenda si el avatar lo permite.
+b610b3f4|Haz que su avatar te ordene usar solo la voz para provocarlo y cumple hasta que te pida detenerte.
+0b93b60c|Pide a su avatar que confiese qué fantasía le da más pudor y que la describa sin omitir nada.
+0dc0c8e8|Rol de poder: haz que su avatar te diga qué haría para demostrar que merece mandar esta noche.
+3dcdf137|Ordena a su avatar que te mire fijamente y confiese qué te haría si la sala se cerrara ahora.
+9e059891|Pide a su avatar que te describa cómo usaría tu ropa para provocarte y luego te ordene cumplirlo.
+f463f62b|Confiesa delante de su avatar qué fantasía te gustaría cumplir dentro de esta sala y pide una orden para empezar.
+4642b7da|Haz que su avatar te susurre qué te haría si perdieras y responde con un jadeo que no puedas disimular.
+7f5aa90f|Ordena a su avatar que te confiese cuánto desea a tu avatar y que lo demuestre con una pose provocadora.
+506ebe42|Pide a su avatar que te diga qué prenda le gustaría ver caer de tu avatar y déjala caer muy despacio.
+a63791be|Rol de rescate: haz que su avatar confiese qué haría si te encontrara temblando de deseo.
+679c9b70|Haz que su avatar te ordene hablarle al oído con voz de deseo y obedece sin apartarte de su mirada.
+43c6b610|Pide a su avatar que elija un rincón de esta sala y te confiese qué haría contigo ahí.
+a8e2cc2f|Rol de sumisión: haz que su avatar te pida que lo domines con una sola frase y concédelo si la dice temblando.
+a6602af5|Pide a su avatar que te confiese qué haría si te tuviera a su merced en esta sala durante una canción entera.
+885bc72e|Confiesa qué fantasía de poder te excita más y pide a su avatar que la escenifique con una orden.
+8c7e9726|Rol de oficina: ordena a su avatar que confiese qué haría contigo después de cerrar la puerta.
+81cbb780|Pide a su avatar que te describa cómo te haría perder la calma solo usando la ropa que lleva puesta.
+2930b5b2|Ordena a su avatar que te confiese qué haría si pudiera cambiar tu pose con una orden y pide que lo intente.
