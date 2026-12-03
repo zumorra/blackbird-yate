@@ -903,3 +903,43 @@ b90fe17e|Haz mímica de ajustarte un collar invisible y pide a su avatar que con
 f634902e|Haz mímica de atar un hilo invisible entre ambos avatares y pide que confiese qué tensión siente.
 4881209f|Haz mímica de limpiar un espejo invisible y pide a su avatar que confiese qué ve en tu pose.
 244a1c61|Imita con la voz un jadeo y pide a su avatar que adivine qué pensamiento tuyo lo provocó.
+00135123|Acércate a su avatar hasta que las respiraciones se mezclen y cuéntale en voz baja qué te excita de esta cercanía.
+c636cd14|Pide a su avatar que te mire desde muy cerca y te ordene no parpadear mientras su voz se vuelve un jadeo.
+b39ff8af|Haz que su avatar recorra tu avatar con la mirada y confiese qué zona evitó mirar para no excitarse.
+7bd850dc|Pide a su avatar que se quede muy cerca y describa en voz baja el efecto que le hace tenerte ahí.
+ce3b24f3|Haz que su avatar se acerque despacio, se detenga a un suspiro de tu avatar y confiese qué le impidió seguir.
+531fd459|Pide a su avatar que te mire fijo y diga en voz baja cuánto desea acortar esta distancia.
+0b3dae0c|Ordena a su avatar que te mire de arriba abajo y luego te susurre qué vio que le quitó el aliento.
+22a19928|Ordena a su avatar que te mire sin hablar mientras tu avatar se acerca muy lento y confiesa tú qué sientes.
+dcf05839|Haz que su avatar te mire y diga qué parte de tu cercanía le hace perder la compostura.
+feb53ad9|Pide a su avatar que te mire desde el otro lado de la sala y te haga una seña para que te acerques.
+9a364958|Ordena a su avatar que acerque la boca al oído de tu avatar y gima tu nombre sin tocarte.
+e370c311|Ordena a su avatar que te mire y jadee al ritmo de tus dedos chasqueando sin explicar por qué.
+6f506c6a|Pide a su avatar que te sostenga la mirada y jadee más fuerte cada vez que tu avatar se acerque un paso.
+4ff38a3e|Pide a su avatar que te mire a los ojos y suelte un jadeo corto cada vez que digas su nombre.
+9b9ee011|Acércate al oído de su avatar y describe un gemido tuyo y pide que repita ese sonido con más deseo.
+99aed86b|Pide a su avatar que cierre los ojos y describa con voz temblorosa lo que imagina a un centímetro de ti.
+e86fa2eb|Pide a su avatar que se acerque hasta que tu avatar sienta su calor imaginario y suelte un gemido contenido.
+a6a347bd|Ordena a su avatar que te mire a los ojos y jadee tu nombre como si acabara de rendirse.
+9aebf5fc|Pide a su avatar que te mire y suelte un gemido largo mientras tu avatar se aleja muy despacio.
+3e0cba0b|Pide a su avatar que se acerque a tu oído y jadee una orden que no piensas desobedecer.
+02510517|Pide a su avatar que te mire desde una pose de dominación y te ordene acercarte sin romper la distancia.
+5ac1ce31|Adopta una pose que muestre entrega y pide a su avatar que te mire y jadee sin disimular.
+0b1709b9|Ordena a su avatar que avance hacia ti con una pose lenta y te diga dónde quiere detenerse.
+3047403d|Pide a su avatar que invente una pose de provocación y confiese qué pensamiento le inspiró crearla.
+14bee388|Pide a su avatar que se coloque en una pose de acecho y te susurre qué haría en cuanto te muevas.
+d599710d|Pide a su avatar que te muestre una pose de lujuria contenida y confiese qué pensó para lograrla.
+9ac6142f|Ordena a su avatar que te dedique una pose de deseo y diga qué haría si cedieras.
+a85551ce|Pide a su avatar que te muestre una pose de poder y te susurre qué te haría si no obedeces.
+9900220c|Haz una pose de tu avatar que invite a acercarse y pide a su avatar que confiese cuánto resiste la tentación.
+fec8fa64|Pide a su avatar que sostenga una pose de entrega mientras le das una orden y confiese qué le cuesta más obedecer.
+8906dce4|Haz mímica de señalar su boca y luego la tuya y pide que confiese qué deseo le provoca.
+32ec3369|Haz mímica de abrir una puerta invisible y ordena a su avatar que entre y se acerque a tu avatar.
+797dd58c|Imita con los dedos un recorrido por la espalda de su avatar y pide que confiese dónde querría sentir ese roce.
+e640c53b|Haz mímica de sostener el rostro de su avatar y pide que te diga qué haría después.
+eaf1b6fe|Imita el gesto de bajar una cremallera invisible y pide a su avatar que confiese qué deseo le provoca.
+baed9f10|Haz mímica de trazar una flecha hacia ti y pide a su avatar que la siga con un jadeo.
+b44259f7|Imita con las manos una caricia lenta en el aire y pide a su avatar que confiese qué parte imagina.
+acd6ad9c|Haz mímica de posar un dedo en la boca de su avatar y pide que jadee en cuanto lo apartes.
+d3fd8949|Haz mímica de sujetar la cintura de su avatar y pide que confiese qué haría si no te suelta.
+0f85dcea|Haz mímica de acercar una venda invisible a los ojos de su avatar y pide que confiese qué orden daría.

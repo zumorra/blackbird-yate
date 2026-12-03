@@ -1,43 +1,3 @@
-1303742c|Sin palabras, ofrece la mano de tu avatar y espera a que su avatar la tome.
-aa27ee17|Imita la respiración de su avatar y acelérala hasta que te pida una orden.
-6f44fd85|Representa con tu avatar una orden muda y espera a que su avatar la obedezca.
-83c4fc9b|Dibuja un círculo con la cadera de tu avatar y pide a su avatar que siga el movimiento.
-ce68b661|Baila solo con la cadera y pide a su avatar que elija cuándo detenerte.
-e7c75482|Baila lentamente con los hombros y ordena a su avatar que no aparte la vista.
-3b6e0191|Baila como si te quitaras la ropa sin quitártela y pide a su avatar que describa el ritmo.
-dda2e577|Pide a su avatar que tararee y baila únicamente cuando aciertes la melodía.
-241d3391|Camina hacia su avatar con paso de baile y detente a un susurro de distancia.
-f157aa86|Baila mirando al suelo y pide a su avatar que te ordene levantar la vista.
-3ccddc0b|Haz que su avatar marque un ritmo con la lengua y sigue ese compás con la cadera.
-8446823d|Ofrece un baile privado a su avatar y susurra qué exigirás a cambio.
-44d60919|Baila con los brazos en alto y pide a su avatar que elija qué parte de tu avatar quiere mirar.
-759691ec|Imita el baile de su avatar con un segundo de retraso y confiesa qué te provoca.
-2fc70da5|Imita un jadeo entrecortado y reta a su avatar a no responder con otro.
-a6da1211|Haz un ronroneo largo y pide a su avatar que lo traduzca en una orden.
-90fa4411|Imita el sonido de una tela al caer y pide a su avatar que imagine qué prenda es.
-efea3f32|Marca un ritmo con los nudillos y haz que su avatar lo repita con la voz.
-70a7c7a8|Imita un suspiro de alivio y pide a su avatar que lo convierta en deseo.
-da0d8373|Pronuncia una sola palabra con tres tonos distintos y pide a su avatar que elija cuál te hace obedecer.
-6528dd5b|Chasquea los dedos como un reloj y pide a su avatar que baile hasta que pierda el compás.
-da4ffd5a|Imita el sonido de un gemido ahogado y pide a su avatar que te pregunte qué lo causó.
-09067c39|Ordena a su avatar que se quede quieto y responde a cada movimiento con una orden más lenta.
-48e9cfcc|Haz que su avatar te pida una orden y niégasela hasta que suplique con la mirada.
-84a41670|Haz que su avatar te pida permiso para tocar el aire cerca de tu cintura.
-df2dcde9|Declara que en esta ronda obedeces y pide a su avatar que te ponga a prueba.
-88d4e376|Ordena a su avatar que te diga qué haría si tuviera la última palabra.
-7f4f221c|Susurra una orden y haz que su avatar la cumpla sin mover los labios.
-47016a96|Pide a su avatar que te ordene esperar en silencio y cuenta los segundos con la respiración.
-464aeb74|Haz que su avatar elija una orden para ti y otra para tu avatar, y cúmplelas.
-f4e229d8|Reta a su avatar a dominarte solo con la voz y confiesa cuándo cedes.
-7fc7c653|Ordena a su avatar que te pida una caricia con la voz más firme que tenga.
-a8b4bb15|Rol en el que su avatar te encuentra en la oscuridad: ordena que se acerque sin encender nada.
-ada48b90|Rol en el que su avatar es tu único público: baila y exige que aplauda solo al final.
-1435e42d|Rol en el que su avatar te ha citado para un baile: llega y ordena que empiece sin hablar.
-1636722d|Rol en el que su avatar te ha estado esperando: pide que confiese qué haría al verte.
-0a2634be|Rol en el que su avatar te da un masaje virtual: ordena por dónde debe empezar.
-4bdb0b82|Rol en el que su avatar te persigue por la sala: déjate alcanzar y pide una orden.
-3b13455e|Rol en el que su avatar te ha invitado a su habitación virtual: pide que cierre la puerta.
-6e48fd47|Rol en el que su avatar te ha retado a un baile lento: acepta y elige quién lleva el ritmo.
 c46356e9|Rol en el que su avatar te ha preparado una sorpresa virtual: ordena que la muestre ya.
 12fb427a|Rol en el que su avatar te ha pedido un favor: haz que lo pida con voz quebrada.
 f156adc8|Confiesa qué fantasía te provocó su avatar la primera vez que entró a esta sala y descríbela sin ahorrar detalles.
@@ -118,3 +78,43 @@ b90fe17e|Haz mímica de ajustarte un collar invisible y pide a su avatar que con
 f634902e|Haz mímica de atar un hilo invisible entre ambos avatares y pide que confiese qué tensión siente.
 4881209f|Haz mímica de limpiar un espejo invisible y pide a su avatar que confiese qué ve en tu pose.
 244a1c61|Imita con la voz un jadeo y pide a su avatar que adivine qué pensamiento tuyo lo provocó.
+00135123|Acércate a su avatar hasta que las respiraciones se mezclen y cuéntale en voz baja qué te excita de esta cercanía.
+c636cd14|Pide a su avatar que te mire desde muy cerca y te ordene no parpadear mientras su voz se vuelve un jadeo.
+b39ff8af|Haz que su avatar recorra tu avatar con la mirada y confiese qué zona evitó mirar para no excitarse.
+7bd850dc|Pide a su avatar que se quede muy cerca y describa en voz baja el efecto que le hace tenerte ahí.
+ce3b24f3|Haz que su avatar se acerque despacio, se detenga a un suspiro de tu avatar y confiese qué le impidió seguir.
+531fd459|Pide a su avatar que te mire fijo y diga en voz baja cuánto desea acortar esta distancia.
+0b3dae0c|Ordena a su avatar que te mire de arriba abajo y luego te susurre qué vio que le quitó el aliento.
+22a19928|Ordena a su avatar que te mire sin hablar mientras tu avatar se acerca muy lento y confiesa tú qué sientes.
+dcf05839|Haz que su avatar te mire y diga qué parte de tu cercanía le hace perder la compostura.
+feb53ad9|Pide a su avatar que te mire desde el otro lado de la sala y te haga una seña para que te acerques.
+9a364958|Ordena a su avatar que acerque la boca al oído de tu avatar y gima tu nombre sin tocarte.
+e370c311|Ordena a su avatar que te mire y jadee al ritmo de tus dedos chasqueando sin explicar por qué.
+6f506c6a|Pide a su avatar que te sostenga la mirada y jadee más fuerte cada vez que tu avatar se acerque un paso.
+4ff38a3e|Pide a su avatar que te mire a los ojos y suelte un jadeo corto cada vez que digas su nombre.
+9b9ee011|Acércate al oído de su avatar y describe un gemido tuyo y pide que repita ese sonido con más deseo.
+99aed86b|Pide a su avatar que cierre los ojos y describa con voz temblorosa lo que imagina a un centímetro de ti.
+e86fa2eb|Pide a su avatar que se acerque hasta que tu avatar sienta su calor imaginario y suelte un gemido contenido.
+a6a347bd|Ordena a su avatar que te mire a los ojos y jadee tu nombre como si acabara de rendirse.
+9aebf5fc|Pide a su avatar que te mire y suelte un gemido largo mientras tu avatar se aleja muy despacio.
+3e0cba0b|Pide a su avatar que se acerque a tu oído y jadee una orden que no piensas desobedecer.
+02510517|Pide a su avatar que te mire desde una pose de dominación y te ordene acercarte sin romper la distancia.
+5ac1ce31|Adopta una pose que muestre entrega y pide a su avatar que te mire y jadee sin disimular.
+0b1709b9|Ordena a su avatar que avance hacia ti con una pose lenta y te diga dónde quiere detenerse.
+3047403d|Pide a su avatar que invente una pose de provocación y confiese qué pensamiento le inspiró crearla.
+14bee388|Pide a su avatar que se coloque en una pose de acecho y te susurre qué haría en cuanto te muevas.
+d599710d|Pide a su avatar que te muestre una pose de lujuria contenida y confiese qué pensó para lograrla.
+9ac6142f|Ordena a su avatar que te dedique una pose de deseo y diga qué haría si cedieras.
+a85551ce|Pide a su avatar que te muestre una pose de poder y te susurre qué te haría si no obedeces.
+9900220c|Haz una pose de tu avatar que invite a acercarse y pide a su avatar que confiese cuánto resiste la tentación.
+fec8fa64|Pide a su avatar que sostenga una pose de entrega mientras le das una orden y confiese qué le cuesta más obedecer.
+8906dce4|Haz mímica de señalar su boca y luego la tuya y pide que confiese qué deseo le provoca.
+32ec3369|Haz mímica de abrir una puerta invisible y ordena a su avatar que entre y se acerque a tu avatar.
+797dd58c|Imita con los dedos un recorrido por la espalda de su avatar y pide que confiese dónde querría sentir ese roce.
+e640c53b|Haz mímica de sostener el rostro de su avatar y pide que te diga qué haría después.
+eaf1b6fe|Imita el gesto de bajar una cremallera invisible y pide a su avatar que confiese qué deseo le provoca.
+baed9f10|Haz mímica de trazar una flecha hacia ti y pide a su avatar que la siga con un jadeo.
+b44259f7|Imita con las manos una caricia lenta en el aire y pide a su avatar que confiese qué parte imagina.
+acd6ad9c|Haz mímica de posar un dedo en la boca de su avatar y pide que jadee en cuanto lo apartes.
+d3fd8949|Haz mímica de sujetar la cintura de su avatar y pide que confiese qué haría si no te suelta.
+0f85dcea|Haz mímica de acercar una venda invisible a los ojos de su avatar y pide que confiese qué orden daría.
