@@ -1,45 +1,44 @@
-L|¿Una copa? Invita la casa, como siempre.
-L|Traigo la charola llena, no me manches el uniforme.
-L|Si buscas suerte, la ruleta está calientita.
-L|Las tragamonedas pagan, pero no a todos.
-L|¿Ya viste la mesa de blackjack? Hay lugar.
-L|Dime qué quieres y te lo llevo al instante.
-L|La casa invita, así que pide sin pena.
-L|Ese de la mesa tres va perdiendo bonito.
-L|Si subes al VIP, avísame y te consiento.
-L|Empiezas con mil fichas, no las quemes luego.
-L|Cada veinte minutos te caen cien fichas.
-L|¿Póker de video? Te enseño dónde está.
-L|No te enamores de la ruleta, es traicionera.
-L|Llevo copas de mentira, pero el servicio es real.
-L|La diablita de la charola no descansa.
-L|Hay dados en la mesa cinco, ¿te animas?
-L|El de la barra dice que hoy nadie gana.
-L|Pide dos, total las bebidas son gratis.
-L|Si te sientas aquí, te cuento los chismes.
-L|La sala VIP está arriba, pero se reserva.
-L|No me tires la charola, me costó trabajo.
-L|¿Otra copa o te paso a la mesa de póker?
+L|Bienvenido al casino del yate. ¿Qué te sirvo?
+L|Traigo copas frescas. Son de mentira, pero igual se antojan.
+L|Mesa de blackjack libre. Ahí pierden bonito.
+L|Te recomiendo la ruleta. La bola hace lo que quiere.
+L|Las tragamonedas están calientes. Bueno, eso dicen.
+L|Si buscas suerte, empieza con mil fichas. Vas bien.
+L|Arriba está la sala VIP. Se sube con estilo.
+L|¿Otra copa? La casa invita y no se hace del rogar.
+L|En la mesa de dados hay un taco. Digo, un truco.
+L|El póker de video no muerde. Pero cobra caro.
+L|Cada veinte minutos te caen cien fichas. Qué generoso.
+L|Los del barco dicen que soy la mesera más rápida.
+L|Blackjack en la tres. Ahí va perdiendo un capitán.
+L|No me veas así, nomás traigo copas.
+L|La ruleta gira y gira. Tú nomás no te marees.
+L|Si ganas, me avisas. Si pierdes, igual te sirvo.
+L|Hay tragamonedas nuevas. Suenan bonito al pagar.
+L|¿Vienes por el póker o por la vista al mar?
+L|Con esta charola no fallo. Ni en plena marea.
+L|La mesa de dados está tranquila. Demasiado.
+L|Mil fichas de entrada. No las gastes en una sola mano.
+L|¿Te llevo algo? Que no sea una mala racha.
+E|¿Qué te preparo? Todo es de mentira, igual que la resaca.
+E|Si vienes del blackjack, ya sé cómo te fue.
 E|Agitado, no revuelto. Bueno, hoy revuelto.
-E|Soy la gata de la barra, ¿qué te sirvo?
-E|La barra está limpia, la coctelera lista.
-E|El blackjack de la mesa dos no reparte suerte.
-E|Pide con calma, no soy una tragaperras.
-E|Ese tipo lleva mil fichas y pura derrota.
-E|Las bebidas son gratis, el consejo también.
-E|La ruleta gira y el barco ni se mueve.
-E|El VIP de arriba tiene mejor vista que yo.
-E|Si quieres póker de video, ahí está la máquina.
-E|Cada veinte minutos cien fichas, ni lo notes.
-E|No me cuentes tu vida, ya me la sé.
-E|El de la mesa cuatro va perdiendo y ni se inmuta.
-E|Vestido negro, vasos limpios, chismes frescos.
-E|Empiezas con mil fichas, no las apuestes todas.
-E|La tragaperras de la esquina paga de noche.
-E|Dice el capitán que hoy no hay olas ni suerte.
-E|Si te sientas, te sirvo y te cuento el chisme.
-E|El póker de video te mira más que yo.
-E|Los dados de la mesa cinco hoy vienen calientes.
-E|La casa invita, pero la propina es ficticia.
-E|Arriba está el VIP, abajo los chismes.
-E|¿Otra ronda? La coctelera todavía aguanta.
+E|La barra está limpia. Mi paciencia también.
+E|Me sé los chismes del yate. Pregunta con confianza.
+E|Las copas son gratis. El juicio también.
+E|El capitán perdió otra mano. Qué sorpresa.
+E|La sala VIP está arriba. Se oye mejor.
+E|¿Ruleta o póker? Ninguno paga en efectivo.
+E|Con cien fichas cada veinte minutos, hasta yo juego.
+E|El de la mesa dos debe una ronda. O tres.
+E|Si pides agua, te la sirvo con estilo.
+E|La tragaperras de la esquina lleva rato callada.
+E|No sirvo problemas. Solo tragos de mentira.
+E|Ese de ahí dice que sabe contar cartas. Ajá.
+E|La coctelera no se agita sola. Bueno, casi.
+E|Hay chisme nuevo: el VIP tiene muelle privado.
+E|Los dados ruedan parejo. La suerte no.
+E|¿Otra ronda? Aquí nadie se va con sed.
+E|La mesa de póker se pone seria. Mucho.
+E|El barco tiene mil historias y yo las sirvo.
+E|Mil fichas de inicio. No es consejo, es advertencia.

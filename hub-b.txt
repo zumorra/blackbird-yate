@@ -1,39 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano y no te sueltes, no quiero perderte.
-L|Sígueme calladito, que esto es solo para ti.
-L|Vamos a un lugar más privado, aquí hay mucha gente.
-L|No te resistas, sé que en el fondo quieres venir.
-L|Te tengo, y ya no te me escapas.
-L|Esa carita de nervios me encanta, ven.
-L|Camina despacio, quiero sentir que me sigues.
-L|Mírame así otra vez y no respondo por mí.
-L|Aquí no, mi amor, mejor a solas.
-L|Confía en mí, solo un momento a solas.
-L|No mires atrás, ya estás en mi territorio.
-L|Me gusta cómo se te acelera el pulso cuando te llevo.
-L|Vamos, que el juego apenas empieza.
-L|Un rincón oscuro y tú, ¿qué más puedo pedir?
-L|No me hagas arrastrarte, que se me antoja más.
-L|Te prometo que no te arrepentirás, ven.
-L|Esa sonrisa tuya te delata, sígueme.
-L|Deja de fingir que no quieres, te conozco.
-L|Ven tú, que yo ya elegí el lugar perfecto.
-E|Así me gusta, cerquita y sin testigos.
-E|Ves, a solas te atreves más.
-E|No te pongas rojo, apenas empiezo.
-E|Me encanta tenerte aquí, tan cerca.
-E|Respira despacio, no hay prisa.
-E|Esa mirada tuya no me engaña.
-E|Sabía que ibas a caer, siempre caen.
-E|Quédate quieto y disfruta el momento.
-E|Te tengo justo donde quería.
-E|No digas nada, solo escúchame.
-E|Me gusta cómo tiemblas cuando susurro.
-E|Nervioso, no deberías, o tal vez sí.
-E|Aquí nadie nos ve, relájate.
-E|Eres mío en este rincón, lo aceptas.
-E|Cierra los ojos y déjame acercarme.
-E|Hueles tan bien, no me culpes.
-E|Te advertí que no corrieras tan lento.
-E|Me encanta cuando te quedas sin palabras.
-E|Esta noche haces lo que yo diga, ¿va?
+L|Ven conmigo, conozco un rincón donde nadie nos verá.
+L|No te sueltes, que no pienso dejarte escapar.
+L|Por aquí, quiero tenerte lejos de miradas curiosas.
+L|Camina despacio, así puedo presumirte un poco.
+L|Ese rincón es nuestro, pero solo si te portas bien.
+L|Te tomé de la mano y ya no hay marcha atrás.
+L|Sígueme, que la mejor parte viene después.
+L|No mires atrás, mírame solo a mí.
+L|Este lugar es perfecto para hablar sin testigos.
+L|Quiero enseñarte algo, pero es un secreto entre tú y yo.
+L|No pongas esa cara, solo es un juego por ahora.
+L|Ven, que me debes una explicación y no acepto excusas.
+L|Te llevo a mi rincón favorito, pero no te acostumbres.
+L|Camina, que si te suelto luego me buscas.
+L|Aquí nadie nos escucha, así que puedes hablar claro.
+L|Ya te tengo, y lo mejor es que te está gustando.
+L|No te me acerques tanto, o sí, mejor así.
+L|Ese rincón está libre y tú también, ¿no?
+L|Me gusta cómo te pones cuando te doy órdenes.
+L|Ven, que quiero susurrarte algo que no diré dos veces.
+E|Así me gusta, sin testigos y sin prisa.
+E|Sabes que no voy a dejar que te vayas, ¿verdad?
+E|No necesito atrapar a nadie más, ya te tengo.
+E|Me encanta que te sonrojes cuando te hablo así.
+E|Si te portas bien, tal vez te deje elegir.
+E|Aquí solo importan tu voz y la mía.
+E|No te me escondas, que me gusta encontrarte.
+E|Tienes cara de estar pensando en lo mismo que yo.
+E|No te pongas nervioso, solo quiero jugar contigo.
+E|Me gusta cuando intentas disimular y no puedes.
+E|Dime que sí, aunque los dos sabemos que ya lo dijiste.
+E|Tu mirada te delata, y a mí me encanta.
+E|No te preocupes, aquí nadie se entera de nada.
+E|Quédate quieto, que quiero verte de cerca.
+E|Me gusta tu valentía, pero no te confíes.
+E|Si te digo que te acerques, lo haces sin preguntar.
+E|No me mires así, o voy a creer que me retas.
+E|Sabes que este juego lo gané yo, ¿no?
+E|Me gusta tenerte tan cerca y sin escapatoria.
+E|No digas nada, solo déjame disfrutar el momento.
