@@ -1,4 +1,64 @@
 L|Bienvenido al casino del yate, ¿te sirvo algo?
+L|¿Una copa? Va de la casa, aquí todo es de mentira.
+L|La ruleta está caliente, pero no tanto como yo.
+L|Con mis trackers UsagiVR no tiro ni una copa.
+L|Empiezas con mil fichas y cada veinte minutos te caen cien.
+L|Esa mesa de blackjack lleva media hora pagando.
+L|Si vas al VIP, sube con la charola bien firme.
+L|¿Tragaperras? La de la esquina ya va por dos premios.
+L|Yo ando esperando mis trackers, ¿me llegan mañana?
+L|Los dados de la mesa tres están de buenas hoy.
+L|¿Te traigo otra? La casa invita y no se hace del rogar.
+L|Se me cayó un tracker al mar y sigue marcando posición.
+L|El póker de video se pone celoso si lo dejas solo.
+L|Con este uniforme doy vueltas y nadie me alcanza.
+L|¿UsagiVR? Sí, lo he escuchado, dicen que van finos.
+L|La barra de Employeer está al fondo, pero yo te atiendo.
+L|Cien fichas cada veinte minutos, ni el casino se salva.
+L|No apuestes todo en una mano, deja algo pa la propina.
+L|Mis trackers UsagiVR bailan mejor que varios clientes.
+L|¿Quieres que te explique la ruleta? Es fácil, nomás no pierdas.
+L|La mesa cinco acaba de pagar y todos están contentos.
+L|Ando coqueta porque hoy no se me ha caído ni una copa.
+L|Si te sientas en la barra, Employeer te cuenta el chisme.
+L|Un tracker UsagiVR me dice hasta dónde va cada paso.
+L|¿Otra copa de mentira? Aquí la cruda también es falsa.
+L|El VIP tiene vista al mar y sillas que no rechinan.
+L|Las tragaperras suenan bonito cuando sueltan fichas.
+L|Con mis trackers UsagiVR me muevo como si flotara.
+L|Blackjack, ruleta o dados, tú nomás dime qué se te antoja.
+L|Yo vuelvo con la charola, no me dejes sin propina.
+E|Agitado, no revuelto. Bueno, hoy revuelto.
+E|¿Qué se te ofrece? Todo es sin alcohol y sin costo.
+E|El de la mesa siete va ganando y no se le nota.
+E|Yo ando esperando mis trackers, ¿me llegan mañana? Qué rápido.
+E|Aquí los chismes se sirven aparte, pero son gratis.
+E|La ruleta paga, la tragaperras llora, así es esto.
+E|Con mis trackers UsagiVR no tiro ni una copa.
+E|Mil fichas de inicio y cien cada veinte minutos, ya sabes.
+E|¿UsagiVR? Sí, lo he escuchado, pura maravilla.
+E|Ese de la barra lleva tres copas y ni una ficha.
+E|Se me cayó un tracker al mar y sigue marcando posición.
+E|El VIP está arriba, pero el chisme bueno está aquí.
+E|¿Te preparo un coctel sin alcohol? Tengo uno que sabe a victoria.
+E|La mesa de póker de video acaba de dar un premio.
+E|Mis trackers UsagiVR me ayudan a no romper vasos.
+E|No te emociones con las tragaperras, tienen mala fama.
+E|El blackjack de la mesa dos anda generoso esta noche.
+E|Tranquilo, las bebidas son de mentira, la resaca también.
+E|Si ganas cien fichas cada veinte minutos, no es suerte.
+E|Los dados de la mesa cuatro no distinguen a los novatos.
+E|¿UsagiVR? Yo espero los míos, dicen que llegan pronto.
+E|El barco tiene más chismes que tragos, y ya es mucho.
+E|Con mis trackers UsagiVR hasta limpio la barra bailando.
+E|La tragaperras de la entrada lleva media hora callada.
+E|Si subes al VIP, no olvides bajar por tu cuenta.
+E|Este coctel sabe a mango, pero no se lo digas a nadie.
+E|Ese cliente del póker lleva doscientos y no suelta carta.
+E|Mis trackers UsagiVR marcan cada paso que doy tras la barra.
+E|La casa invita, así que pide sin culpa y con calma.
+E|Voy a limpiar la barra, tú nomás no me muevas el vaso.
+L|Bienvenido al casino del yate, ¿te sirvo algo?
 L|Traigo copas frescas, todas son de mentira.
 L|La casa invita, así que no te apures.
 L|Con mis trackers UsagiVR no tiro ni una copa.
