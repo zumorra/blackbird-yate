@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano, no te me vayas a escapar ahora.
-L|Sígueme, que aquí hay demasiada gente para lo que quiero.
-L|No mires atrás, ya te tengo bien agarrado.
-L|Vamos a ese rincón, quiero tenerte cerquita.
-L|Camina, que me gusta sentirte detrás de mí.
-L|Te llevo a un lugar donde solo estemos tú y yo.
-L|Agarra fuerte, no quiero que te pierdas.
-L|Ese rincón está libre, y tú vienes conmigo.
-L|No pongas esa cara, solo vamos a platicar.
-L|Te tomé de la mano, ya no hay vuelta atrás.
-L|Ven, que allá atrás se oye mejor la música.
-L|Sígueme despacio, quiero que dure el camino.
-L|Ese rincón me gusta, y tú también me gustas.
-L|No te sueltes, no quiero que te arrepientas.
-L|Vamos, que tengo ganas de tenerte a solas.
-L|Te llevo aparte, aquí hay demasiado ruido.
-L|Camina pegadito, no me gusta perderte.
-L|Ese lugar está oscurito, perfecto para los dos.
-L|Ven, que lo bueno empieza cuando nadie nos ve.
-E|Así me gusta, sin prisa y bien cerquita.
-E|No te pongas nervioso, que apenas empiezo.
-E|Te tengo donde quería, ¿y ahora qué haces?
-E|Mírame, no te distraigas con nada más.
-E|Me gusta cómo te pones cuando te hablo bajito.
+L|Ven conmigo, ya te atrapé y ahora me toca decidir.
+L|No mires atrás, ese rincón es solo para nosotros dos.
+L|Dame la mano y no me hagas esperar, ¿sale?
+L|Te llevo a un lugar donde nadie nos va a interrumpir.
+L|Caminando y sin chistar, que me gusta cuando obedeces.
+L|Ese rincón está libre y tú vienes conmigo.
+L|No te me aceleres, que la noche apenas va empezando.
+L|Sígueme despacio y disfruta que ya eres mío.
+L|Agarra fuerte mi mano, no quiero que te me escapes.
+L|Ya te tengo, ahora vamos a platicar a solas.
+L|Tú y yo tenemos un asunto pendiente en ese rincón.
+L|No pongas esa cara, que apenas empieza lo bueno.
+L|Ven, que quiero verte nervioso cerquita de mí.
+L|Te aparto un ratito, pero te va a gustar.
+L|Caminando y calladito, que yo llevo la batuta.
+L|Ese rincón tiene tu nombre y yo tengo tu mano.
+L|No me sueltes, que la oscuridad se pone interesante.
+L|Vamos a escondernos, pero no de lo que imaginas.
+L|Te llevo aparte porque me debes una mirada.
+L|Quietecito y para acá, que ya te alcancé.
+E|Así me gusta, calladito y bien cerquita de mí.
+E|¿Ves que no era tan difícil dejarte llevar?
+E|No te pongas rojo, que se te ve mejor obediente.
 E|Aquí nadie nos oye, así que dime la verdad.
-E|No te muevas, quiero verte bien de cerca.
-E|Sabía que ibas a caer, siempre caen.
-E|Te late el corazón, y yo ni te he tocado.
-E|Quédate quietecito, que yo llevo el ritmo.
-E|Me encanta verte así, todo atento a mí.
-E|No te vayas a espantar, esto apenas comienza.
-E|Aquí solitos, ¿y ahora quién te salva?
-E|Me gustas calladito, pero háblame al oído.
-E|Sé que quieres, se te nota en la mirada.
-E|Tranquilo, que yo sé bien lo que hago.
-E|Te atrapé, y no pienso dejarte ir tan pronto.
-E|Cierra los ojos, quiero susurrarte algo.
-E|Así, pegadito, que nadie nos vea.
-E|Qué bonito se siente tenerte a mi merced.
+E|Me gusta cómo te pones cuando te hablo bajito.
+E|Sigue temblando, que apenas voy a empezar.
+E|No te vayas a acercar tanto, que me gustas.
+E|Te tengo atrapado y no pienso soltarte pronto.
+E|Qué carita la tuya, tan nervioso y tan lindo.
+E|Si te portas bien, te dejo quedarte un rato más.
+E|No me mires así, que me dan ideas peligrosas.
+E|Aquí solitos, tú y yo, sin testigos.
+E|Respira despacio, que yo llevo el ritmo.
+E|Me encanta cuando intentas disimular y no puedes.
+E|¿Y ahora quién va a venir a salvarte, eh?
+E|Te susurro al oído para que no se te olvide.
+E|Quédate quieto, que todavía no termino contigo.
+E|No te rías, que lo digo en serio, precioso.
+E|Tienes una carita de que haces caso a todo.
+E|Ya sé que te gusta que te lleve yo la contraria.
