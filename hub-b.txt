@@ -1,40 +1,40 @@
-L|Ven conmigo, no mires atrás.
-L|Tranquilo, solo quiero hablar a solas.
-L|No te me escapes, ya te tengo.
-L|Ese rincón está libre, acompáñame.
-L|Te agarré la mano, ahora sí coopera.
-L|Aquí hay mucha gente, vámonos allá.
-L|No pongas esa cara, solo es un juego.
-L|Sígueme y no hagas preguntas.
-L|Ya te atrapé, no hay vuelta atrás.
-L|Quiero verte de cerca, sin testigos.
-L|Camina, que se hace tarde.
-L|Te llevo a un lugar donde nadie nos vea.
-L|No me sueltes, me gusta así.
-L|Mírame, vas muy callado.
-L|Ese rincón me está llamando.
-L|Tú y yo tenemos que aclarar algo.
-L|No me obligues a arrastrarte.
-L|Bien portado, eso me gusta.
-L|Te tengo justo donde quería.
-L|Vamos, que la noche es joven.
-E|Ahora sí, nadie nos va a interrumpir.
-E|Me gusta tenerte tan cerca.
-E|No te pongas nervioso, no muerdo.
-E|Bueno, a veces sí, pero suave.
-E|Aquí puedes ser tú sin miedo.
-E|Me encanta cómo te pones cuando te hablo.
-E|No mires a otro lado, mírame.
-E|Sabes que esto te está gustando.
-E|Tranquilo, solo quería tu atención.
-E|No tienes que disimular conmigo.
-E|Me gusta cuando te haces el difícil.
-E|Te tengo atrapado y lo sabes.
-E|Confiesa, me estabas buscando.
-E|Qué carita tan seria, no me mientas.
-E|Si sigues así, no respondo por mí.
-E|No te vayas, apenas empezamos.
-E|Me encanta el juego, ¿a ti no?
-E|Puedes correr, pero ya es tarde.
-E|Quiero oírte decir mi nombre.
-E|Quédate quieto y disfruta.
+L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
+L|Toma mi mano y no preguntes tanto, te va a gustar.
+L|Por aquí, no quiero que te me pierdas entre la gente.
+L|Sígueme y calladito, que las paredes tienen oídos.
+L|Ese rincón es nuestro, pero solo si te dejas llevar.
+L|No mires atrás, tus amigos se quedan sin ti un rato.
+L|Apúrate, que ya me cansé de esperarte.
+L|La mano firme, que tú vas donde yo digo.
+L|Te encontré primero, así que ahora eres mío.
+L|Ven, que este pasillo está más oscuro y más divertido.
+L|Dame la mano y trata de no tropezar, presumido.
+L|A la vuelta hay un lugar donde nadie va a interrumpir.
+L|Caminito, caminito, que te llevo a mi terrenito.
+L|Obediente se ve bonito en ti, ¿lo sabías?
+L|Por acá, mi niño, que aquí mando yo.
+L|No te me acobardes ahora, apenas va empezando.
+L|Sígueme despacito, que quiero disfrutarte.
+L|Ese huequito es perfecto para lo que traigo en mente.
+L|Cierra la boca y abre bien los ojos, que esto se pone bueno.
+L|Tú no te sueltes, que yo te cuido... o no.
+E|Ya estamos solos, ¿y ahora quién te salva de mí?
+E|Así me gusta, calladito y atento a lo que digo.
+E|No te pongas nervioso, solo quiero verte sufrir tantito.
+E|Te tengo en mi terreno, chiquito, más te vale portarte.
+E|¿Ves? Aquí nadie te escucha, solo yo.
+E|Uy, qué carita, ¿ya te arrepentiste? Muy tarde.
+E|Me gusta cuando te pones rojo, no lo puedo evitar.
+E|Acércate más, que no muerdo... todavía.
+E|Tú tranquilo, que yo llevo el ritmo de este juego.
+E|Sabía que ibas a caer, eres tan fácil de leer.
+E|No me mires así, me dan ideas muy malas.
+E|¿Estás temblando? Qué bonito se siente.
+E|Aquí solitos, yo digo cuándo y cuánto.
+E|Quédate quietecito y déjame admirarte.
+E|Tienes suerte de que me caíste bien, ¿eh?
+E|Si te portas bien, hasta te dejo escaparte una vez.
+E|Esa boquita callada te queda preciosa.
+E|No, no, aquí me toca a mí preguntar.
+E|Me encanta tenerte así, sin testigos ni excusas.
+E|Respira despacito, que esto apenas empieza.

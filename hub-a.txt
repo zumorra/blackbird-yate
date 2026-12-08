@@ -1,60 +1,60 @@
 A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Aquí terminó tu escapada, preciosa.
-A|Mmm, te atrapé otra vez. Qué fácil te distraes.
-A|No corras más, ya estás en mis manos.
-A|Te di ventaja y aun así te alcancé.
-A|Modo captura activado, mi amor.
-A|Esconderte tan mal casi me ofende.
-A|Ya te tengo, y ahora, ¿qué vas a hacer?
-A|Te advertí que no podías ganarme.
-A|Otra vez tú, qué poca imaginación.
-A|Ese jadeo te delata: llegaste cansado.
-A|Bienvenido al final de tu ruta.
-A|Te esperaba desde hace tres vueltas.
-A|Atraparte es mi parte favorita del día.
-A|Corriste como si tuvieras chance.
-A|No hay salida, cielo, ya te cerré el paso.
-A|Qué carita de derrota, me encanta.
-A|Te agarré del modo que más me gusta.
-A|Se acabó el juego; ahora mandas menos tú.
-A|Muy lento, corazón. Muy lento.
+A|Se acabó la carrera. Ahora me toca a mí.
+A|¿En serio pensaste que podías escapar de mí?
+A|Ya caíste. Y no pienso soltarte tan pronto.
+A|Qué patitas tan rápidas; lástima que yo sea más rápida.
+A|Te alcancé. Ahora, ¿qué vas a hacer sin salida?
+A|Mmm, me gustó verte correr. Repitámoslo cuando quiera.
+A|Ya estás en mis manos. Y se siente muy bien.
+A|No corras más, lindo. El juego cambió de dueña.
+A|Pensaste que ganarías, pero yo siempre cobro.
+A|Ven aquí, travieso. Se te acabó el escondite.
+A|Te encontré. Y ahora me debes una explicación.
+A|Qué fácil fue atraparte. Casi me decepcionas.
+A|Alto ahí. Las reglas dicen que ahora hago lo que quiera.
+A|Te tengo contra la pared. Y no me quejo.
+A|Corriste como si de verdad pudieras escapar. Qué ternura.
+A|Mira nada más, mi presa favorita llegó solita.
+A|Se terminó tu libertad. Ahora empieza mi diversión.
+A|No hay salida, lindo. Solo tú y yo.
+A|Te agarré. Y no pienso dejar que te vayas.
 F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Sigue luchando, se siente rico que te resistas.
-F|No te sueltes tan rápido, apenas empezamos.
-F|Quieta ahí, no me obligues a apretar más.
-F|Mueve lo que quieras, igual no te suelto.
-F|Ay, qué fuerza, pero me gustas obediente.
-F|Deja de forcejear, me estás poniendo de buenas.
-F|Te conviene quedarte quietecito, cielo.
-F|No grites, solo yo te voy a escuchar.
-F|Tus manos no sirven de nada aquí.
-F|Qué rico se siente cuando te rindes.
-F|No me muerdas, que me dan ideas.
-F|Sigue así y no respondo por mí.
-F|Ese enojo te queda adorable.
-F|Suéltate si puedes, yo tengo todo el tiempo.
-F|Deja de temblar, no te voy a lastimar.
-F|Ya sé que te gusta, se te nota.
-F|Un poco más de lucha y me convences.
-F|Quieto, no arruines el momento.
-F|Pretendes escapar, pero te quedas.
+F|Mientras más forcejeas, más me divierto.
+F|Quieto. No me obligues a usar mi lado malo.
+F|¿En serio crees que puedes soltarte? Qué lindo.
+F|Sigue luchando, me encanta verte así.
+F|No, no, no. Todavía no he terminado contigo.
+F|Me gusta cuando te pones rebelde. Insiste.
+F|Tranquilo, cariño, esto dura lo que yo diga.
+F|Te soltaría, pero estás tan cómodo aquí.
+F|Deja de hacer berrinche y acepta tu castigo.
+F|Si quieres irte, primero convénceme. Y no es fácil.
+F|Mueve todo lo que quieras, sigo teniéndote.
+F|Ay, qué bonito se ve tu desesperación.
+F|No te sueltes de mí, que me ofendo.
+F|Ni lo intentes. Ya perdiste, recuérdalo.
+F|Es inútil, nene. Tengo uñas y paciencia.
+F|Quédate quietecito y tal vez te trate bien.
+F|Me encanta que finjas que no te gusta.
+F|Otro intento y me voy a poner de malas.
+F|Ríndete. O no, prefiero que sigas intentando.
 P|Quédate ahí un ratito, te lo ganaste.
-P|Descansa, te lo has ganado a pulso.
-P|Ahí te quedas, agotado y todo.
-P|Qué lindo se ve un perdedor en el piso.
-P|Recupera el aliento, te espera otra ronda.
-P|Ahí te dejo, tirado y sin fuerzas.
-P|Buen chico, ahora respira.
-P|Ya puedes levantarte, si puedes.
-P|Te dejo descansar, te lo mereces.
-P|Otra victoria mía, qué costumbre.
-P|Quédate en el piso, se te ve bien.
-P|Nos vemos en la próxima, campeón.
-P|Descansa, que ya te toca perder otra vez.
-P|Ahí te quedas, exhausto y humillado.
-P|Me voy, pero piensa en mí.
-P|Disfruta el suelo, es tu lugar favorito.
-P|Buen intento, pero sigues sin ganarme.
-P|Te dejo con las ganas, como siempre.
-P|Levántate cuando puedas, no hay prisa.
-P|Hasta la próxima, mi trofeo.
+P|Buen chico. Así me gusta, agotado y obediente.
+P|Ya puedes respirar. Mañana te vuelvo a buscar.
+P|No te levantes todavía, apenas voy a disfrutarlo.
+P|Mira cómo quedaste. Y solo fue la primera parte.
+P|Te dejo descansar. Pero no te acostumbres.
+P|Fue divertido. La próxima correrás más rápido.
+P|Ahí tirado te ves mejor que corriendo.
+P|Tómate tu tiempo, lindo. Yo no tengo prisa.
+P|Ni se te ocurra olvidar quién ganó hoy.
+P|Descansa, campeón. Te falta práctica.
+P|Me quedo con ganas de más. Nos vemos luego.
+P|Ya está, no llores. Casi me das pena.
+P|Quédate en el piso un rato, te lo mereces.
+P|Buen intento. Pero el premio era mío.
+P|No te muevas, todavía estoy saboreando la victoria.
+P|Mañana te espero en el mismo lugar. No falles.
+P|Estás acabado, y aun así te ves adorable.
+P|Te dejé vivir. Ahora quiero otra carrera.
+P|Hasta aquí llegamos. Por hoy, ya te solté.
