@@ -1,42 +1,3 @@
-7a2a5267|Baila una secuencia de tres movimientos y pide a su avatar que elija el que más deseó.
-d266b33a|Pide a su avatar que elija un ritmo y baila para esa persona hasta que te ordene parar con un gemido.
-bf740252|Baila con una pose de dominación y pide a su avatar que confiese si prefiere mirar o apartar la mirada.
-54ad4b94|Ordena a su avatar que fije la distancia exacta a la que debes quedarte y retrocede un paso si te acercas de más.
-05fda2b8|Pide a su avatar que te sostenga la mirada y diga en voz baja qué parte de tu avatar le cuesta no tocar.
-a3fb5e38|Cuenta a su avatar una fantasía de rol en la que tú mandas y termina pidiendo permiso para seguir.
-4c1e6fc0|Elige un papel de servicio para esta ronda y pide a su avatar que lo confirme con una orden dicha al oído.
-2865229c|Ordena a su avatar que te haga cerrar los ojos y describa con detalle lo que haría mientras no ves.
-f5373dce|Pide a su avatar que te ordene sostenerle la mirada sin hablar y confiesa qué te cuesta más: mirar o callar.
-49976831|Susurra a su avatar una fantasía de dominación y pide que la repita como si fuera una orden para ti.
-c53461e0|Inclínate hacia su avatar y pide que te diga al oído una orden que solo tú puedas escuchar.
-108afa2e|Ordena a su avatar que elija una palabra clave y úsala para pedirle que te dé una orden más fuerte.
-87b191c2|Confiesa a su avatar qué mirada suya te desarma y pide que te la dedique mientras obedeces.
-7b37e67f|Pide a su avatar que te cuente una fantasía en presente y responde jadeando como si ya estuviera pasando.
-a11304a0|Arrodíllate y pide a su avatar que te pregunte por qué obedeces y contesta con una fantasía corta.
-1d5329b5|Ordena a su avatar que te haga levantar la barbilla y te diga qué ve en tus ojos cuando tiemblas.
-2d5c9187|Pide a su avatar que se acerque hasta que tu avatar roce el suyo y te ordene no separarte.
-2a07ed5a|Ordena a su avatar que te escriba una orden en el chat del juego y cúmplela mirando fijamente a su avatar.
-adf03cac|Pide a su avatar que te haga elegir entre mirar y escuchar y luego te dé la orden que más te excite.
-d1d6809c|Pide a su avatar que elija un recuerdo erótico y te lo cuente con la voz más baja que pueda.
-3dd63438|Pide a su avatar que te hable como tu superior y confiesa qué título te gustaría ganarte obedeciendo.
-27a7602b|Ordena a su avatar que te prohíba responder con palabras y contesta solo con suspiros mientras te mira.
-1c37081a|Cuenta a su avatar cómo imaginas su voz dándote una orden en la oscuridad y pide que la use ahora.
-4662d417|Pide a su avatar que te haga describir el primer lugar de su avatar en el que posarías la boca sin tocarlo.
-b5cad616|Confiesa qué gesto de su avatar te provoca deseo y pide que lo repita mientras te das la vuelta.
-ccda3a42|Pide a su avatar que te ordene acercarte muy despacio y detenerte cuando levante una mano.
-e1ce55af|Propón un juego de roles de poder y pide a su avatar que reparta los papeles con una orden.
-d4f8ead5|Pide a su avatar que te ordene besar el aire junto a su cuello y describe en voz baja lo que imaginas.
-b3ff81a5|Pide a su avatar que te pregunte qué necesitas para entregarte y responde describiendo la caricia que más desearías.
-cf76135a|Susurra a su avatar que estás a su merced y pide que lo confirme con una orden corta y firme.
-f05d8ebf|Ordena a su avatar que te haga esperar en silencio mientras recorres su avatar con la mirada.
-a2584297|Pregunta a su avatar si permite que tu avatar se quite una prenda y obedece su respuesta con una pose.
-e9a2ab60|Confiesa a su avatar qué fantasía te gustaría actuar en esta sala y pide que te asigne tu papel.
-bbfcc396|Ordena a su avatar que te mire desde lejos y te dé una orden que debas obedecer sin acercarte.
-80700209|Pide a su avatar que te haga suplicar una orden concreta y que solo la conceda cuando te tiemble la voz.
-51629d74|Cuenta a su avatar una fantasía de dominar esa sala y pide que te diga cómo empezaría.
-d3d47027|Pide a su avatar que te interrogue sobre lo que aceptas y responde con una fantasía para esta sala.
-09b97f0d|Pide a su avatar que te dé una orden distinta por cada mirada que crucen y cúmplelas en orden.
-682ac174|Pide a su avatar que finja indiferencia mientras confiesas en voz baja todo lo que harías para llamar su atención.
 6735c18b|Ordena a su avatar que te haga pedir permiso para mirarle y que te lo conceda solo con un gesto.
 92059f43|Pide a su avatar que te entreviste como aspirante a su servicio y responde cada pregunta con una fantasía.
 14d580a2|Ordena a su avatar que cuente hasta cinco y te dé una orden distinta en cada número que pronuncie.
@@ -118,3 +79,42 @@ e3ad8ba5|Pide a tu avatar que te revele qué papel usaría para seducirte y cont
 684e0365|Pide a tu avatar que te haga pedir más con un gesto y luego con una palabra que te dicte al oído.
 d7c46869|Haz una mímica de desvestir a tu avatar con la mirada y pide que te diga qué dejaría al descubierto.
 1654505a|Propón una escena de cacería consentida y pide a tu avatar que te dé la primera orden al oído.
+bba1037e|Confiesa al oído una fantasía que nunca hayas contado y termina con un jadeo que se corte.
+4d53e28a|Narra una fantasía empezando por el final y deja que su avatar marque con un gesto las pausas.
+e30ebc2f|Describe una fantasía en la que tu voz da las órdenes y pide a su avatar que confiese si la cumpliría.
+ecb38bb3|Cuenta una fantasía en tres frases y suelta un gemido distinto después de cada una.
+89717eaa|Pide a su avatar que te cuente una fantasía y gime cada vez que nombre una prenda de tu avatar.
+1ed07a25|Confiesa la fantasía que más te cuesta decir y pide que te haga repetirla en voz muy baja.
+247792a3|Cuenta una fantasía en la que solo puedes gemir y pide a su avatar que adivine lo que pediste.
+08a5e31f|Confiesa al oído qué fantasía te hace perder la compostura y pide que te obligue a contarla completa.
+e19991cf|Pide a su avatar que te susurre una fantasía y responde con un jadeo después de cada detalle.
+0d86af9c|Confiesa qué fantasía te gustaría actuar sin palabras y pide que elija tu primer gesto.
+03f7529b|Confiesa qué te excita de escuchar a su avatar respirar cerca y demuéstralo con un suspiro largo.
+ad2b0098|Pide a su avatar que te haga confesar qué sonido suyo te quita el aliento y respóndele con ese sonido.
+96cfe6a5|Confiesa qué gemido tuyo te gustaría que su avatar repitiera y hazlo sonar sin bajar la mirada.
+6ecca5f5|Confiesa qué gemido ensayas cuando imaginas a su avatar y hazlo sonar sin avisar.
+21bee118|Confiesa qué sonido de su avatar te persigue cuando cierras los ojos y pide que lo repita una vez.
+97a7e69b|Confiesa qué jadeo te gustaría escuchar de su avatar al perder y pide que lo ensaye.
+c9281719|Confiesa qué gemido tuyo te da más poder y pide a su avatar que confiese si obedecería ese sonido.
+c23fba91|Pide a su avatar que te haga confesar cuál sería tu primer gemido si estuvieran cerca y hazlo sonar.
+ea97e033|Confiesa al oído un deseo que solo dirías gimiendo y hazlo sonar entre cada palabra.
+c53a5d80|Pide a su avatar que te haga confesar qué sonido evitarías hacer y demuéstralo con un gemido contenido.
+443c9805|Imita el sonido de un gemido que se ahoga en tu garganta y pide a su avatar que confiese qué te lo provocaría.
+a5febd23|Inventa un sonido para tu deseo y pide a su avatar que lo imite hasta que te tiemble la voz.
+5ab47109|Haz el sonido de un beso que se alarga y pide a su avatar que confiese dónde lo esperaría.
+1025f768|Imita cómo suena contener la respiración y pide a su avatar que confiese qué te haría soltarla.
+853a604a|Imita el sonido de una prenda cayendo y pide a su avatar que confiese qué haría después.
+0b4340f3|Imita un jadeo de rendición y pide a su avatar que confiese si lo usaría para hacerte suplicar.
+b86ea897|Haz una confesión erótica usando solo jadeos y deja que su avatar traduzca cada pausa.
+a16827da|Imita un gemido de victoria y pide a su avatar que confiese qué haría para cambiarlo por uno de rendición.
+604c57e7|Imita el sonido de tu voz quebrándose y pide a su avatar que confiese qué haría para romperla.
+508a84cd|Haz una mímica de arrodillarte y pide a su avatar que confiese qué jadeo esperaría oír.
+2daca776|Inventa tres jadeos con ritmos distintos y pide a su avatar que elija el más atrevido.
+3fa3d6a1|Imita tu respiración cuando obedeces y pide a su avatar que confiese si la reconocería sin verte.
+edc36fcc|Pide a su avatar que imite tu gemido más provocador y confiesa qué parte de tu cuerpo te delató.
+ee2928f4|Pide a su avatar que imite el sonido de tu risa más provocadora y confiesa qué palabras te haría decir.
+1a44752e|Haz tres sonidos distintos de deseo y pide a su avatar que confiese cuál te delata más.
+f556f5af|Pide a su avatar que te haga confesar qué sonido suyo imitarías en cada ronda y hazlo una vez.
+a2eec633|Imita el tono de un gemido que no te atreves a dar y pide a su avatar que lo complete.
+1bb65986|Pide a su avatar que te cuente un secreto con voz temblorosa y responde con un jadeo de complicidad.
+19de5eac|Pide a su avatar que te rete a contener un gemido y confiesa cuánto tardaste en soltarlo.
