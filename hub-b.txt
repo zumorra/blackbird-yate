@@ -1,40 +1,40 @@
-L|Ven conmigo, ya te atrapé y ahora me toca decidir.
-L|No mires atrás, ese rincón es solo para nosotros dos.
-L|Dame la mano y no me hagas esperar, ¿sale?
-L|Te llevo a un lugar donde nadie nos va a interrumpir.
-L|Caminando y sin chistar, que me gusta cuando obedeces.
-L|Ese rincón está libre y tú vienes conmigo.
-L|No te me aceleres, que la noche apenas va empezando.
-L|Sígueme despacio y disfruta que ya eres mío.
-L|Agarra fuerte mi mano, no quiero que te me escapes.
-L|Ya te tengo, ahora vamos a platicar a solas.
-L|Tú y yo tenemos un asunto pendiente en ese rincón.
-L|No pongas esa cara, que apenas empieza lo bueno.
-L|Ven, que quiero verte nervioso cerquita de mí.
-L|Te aparto un ratito, pero te va a gustar.
-L|Caminando y calladito, que yo llevo la batuta.
-L|Ese rincón tiene tu nombre y yo tengo tu mano.
-L|No me sueltes, que la oscuridad se pone interesante.
-L|Vamos a escondernos, pero no de lo que imaginas.
-L|Te llevo aparte porque me debes una mirada.
-L|Quietecito y para acá, que ya te alcancé.
-E|Así me gusta, calladito y bien cerquita de mí.
-E|¿Ves que no era tan difícil dejarte llevar?
-E|No te pongas rojo, que se te ve mejor obediente.
-E|Aquí nadie nos oye, así que dime la verdad.
-E|Me gusta cómo te pones cuando te hablo bajito.
-E|Sigue temblando, que apenas voy a empezar.
-E|No te vayas a acercar tanto, que me gustas.
-E|Te tengo atrapado y no pienso soltarte pronto.
-E|Qué carita la tuya, tan nervioso y tan lindo.
-E|Si te portas bien, te dejo quedarte un rato más.
-E|No me mires así, que me dan ideas peligrosas.
-E|Aquí solitos, tú y yo, sin testigos.
-E|Respira despacio, que yo llevo el ritmo.
-E|Me encanta cuando intentas disimular y no puedes.
-E|¿Y ahora quién va a venir a salvarte, eh?
-E|Te susurro al oído para que no se te olvide.
-E|Quédate quieto, que todavía no termino contigo.
-E|No te rías, que lo digo en serio, precioso.
-E|Tienes una carita de que haces caso a todo.
-E|Ya sé que te gusta que te lleve yo la contraria.
+L|Ven conmigo, no mires atrás.
+L|Tranquilo, solo quiero hablar a solas.
+L|No te me escapes, ya te tengo.
+L|Ese rincón está libre, acompáñame.
+L|Te agarré la mano, ahora sí coopera.
+L|Aquí hay mucha gente, vámonos allá.
+L|No pongas esa cara, solo es un juego.
+L|Sígueme y no hagas preguntas.
+L|Ya te atrapé, no hay vuelta atrás.
+L|Quiero verte de cerca, sin testigos.
+L|Camina, que se hace tarde.
+L|Te llevo a un lugar donde nadie nos vea.
+L|No me sueltes, me gusta así.
+L|Mírame, vas muy callado.
+L|Ese rincón me está llamando.
+L|Tú y yo tenemos que aclarar algo.
+L|No me obligues a arrastrarte.
+L|Bien portado, eso me gusta.
+L|Te tengo justo donde quería.
+L|Vamos, que la noche es joven.
+E|Ahora sí, nadie nos va a interrumpir.
+E|Me gusta tenerte tan cerca.
+E|No te pongas nervioso, no muerdo.
+E|Bueno, a veces sí, pero suave.
+E|Aquí puedes ser tú sin miedo.
+E|Me encanta cómo te pones cuando te hablo.
+E|No mires a otro lado, mírame.
+E|Sabes que esto te está gustando.
+E|Tranquilo, solo quería tu atención.
+E|No tienes que disimular conmigo.
+E|Me gusta cuando te haces el difícil.
+E|Te tengo atrapado y lo sabes.
+E|Confiesa, me estabas buscando.
+E|Qué carita tan seria, no me mientas.
+E|Si sigues así, no respondo por mí.
+E|No te vayas, apenas empezamos.
+E|Me encanta el juego, ¿a ti no?
+E|Puedes correr, pero ya es tarde.
+E|Quiero oírte decir mi nombre.
+E|Quédate quieto y disfruta.
