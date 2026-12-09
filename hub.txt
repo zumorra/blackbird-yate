@@ -1,100 +1,100 @@
 A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Se acabó la carrera. Ahora me toca a mí.
-A|¿En serio pensaste que podías escapar de mí?
-A|Ya caíste. Y no pienso soltarte tan pronto.
-A|Qué patitas tan rápidas; lástima que yo sea más rápida.
-A|Te alcancé. Ahora, ¿qué vas a hacer sin salida?
-A|Mmm, me gustó verte correr. Repitámoslo cuando quiera.
-A|Ya estás en mis manos. Y se siente muy bien.
-A|No corras más, lindo. El juego cambió de dueña.
-A|Pensaste que ganarías, pero yo siempre cobro.
-A|Ven aquí, travieso. Se te acabó el escondite.
-A|Te encontré. Y ahora me debes una explicación.
-A|Qué fácil fue atraparte. Casi me decepcionas.
-A|Alto ahí. Las reglas dicen que ahora hago lo que quiera.
-A|Te tengo contra la pared. Y no me quejo.
-A|Corriste como si de verdad pudieras escapar. Qué ternura.
-A|Mira nada más, mi presa favorita llegó solita.
-A|Se terminó tu libertad. Ahora empieza mi diversión.
-A|No hay salida, lindo. Solo tú y yo.
-A|Te agarré. Y no pienso dejar que te vayas.
+A|Ya te agarré, mi amor. No hay escapatoria.
+A|Mira nada más, caíste en mi trampa.
+A|Te atrapé. Ahora sí, eres todo mío.
+A|Correteaste rico, pero aquí termina el juego.
+A|¿Ves? Las paredes no te iban a salvar.
+A|Te tengo contra la pared, ni te muevas.
+A|Qué lindo se ve cuando lo atrapan a uno.
+A|Pensaste que me ibas a ganar, qué ternura.
+A|Atrapado. Y ni un rasguño, qué considerada soy.
+A|Te di ventaja y aun así te alcancé.
+A|Aquí acaba la persecución, campeón.
+A|No corras más, ya estás en mis manos.
+A|Te gané, y ahora cobro mi premio.
+A|Qué rápido te rindes cuando te tengo cerca.
+A|Te acorralé. Me encanta cuando pasa esto.
+A|Ya no hay adónde ir, precioso.
+A|Te tengo justo donde quería tenerte.
+A|Se acabó el juego, ahora empieza lo bueno.
+A|Llegaste lejos, pero yo siempre llego primero.
 F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Mientras más forcejeas, más me divierto.
-F|Quieto. No me obligues a usar mi lado malo.
-F|¿En serio crees que puedes soltarte? Qué lindo.
-F|Sigue luchando, me encanta verte así.
-F|No, no, no. Todavía no he terminado contigo.
-F|Me gusta cuando te pones rebelde. Insiste.
-F|Tranquilo, cariño, esto dura lo que yo diga.
-F|Te soltaría, pero estás tan cómodo aquí.
-F|Deja de hacer berrinche y acepta tu castigo.
-F|Si quieres irte, primero convénceme. Y no es fácil.
-F|Mueve todo lo que quieras, sigo teniéndote.
-F|Ay, qué bonito se ve tu desesperación.
-F|No te sueltes de mí, que me ofendo.
-F|Ni lo intentes. Ya perdiste, recuérdalo.
-F|Es inútil, nene. Tengo uñas y paciencia.
-F|Quédate quietecito y tal vez te trate bien.
-F|Me encanta que finjas que no te gusta.
-F|Otro intento y me voy a poner de malas.
-F|Ríndete. O no, prefiero que sigas intentando.
+F|Ay, qué inquieto. Me gusta cuando te resistes.
+F|Sigue forcejeando, así me divierto más.
+F|No te suelto, ni lo sueñes, bonito.
+F|Quédate quietecito, no me obligues a apretar más.
+F|Entre más te muevas, más me gusta tenerte.
+F|¿En serio crees que puedes soltarte de mí?
+F|Tranquilo, mi amor, aquí estás a salvo conmigo.
+F|Me encanta sentirte luchar un poquito.
+F|No, no, no, esa puerta no se va a abrir.
+F|Resígnate, precioso, ya estás atrapado.
+F|Quieto. A mí nadie me deja a medias.
+F|Sigue, sigue, que así te ves más lindo.
+F|Ni lo intentes, tengo más fuerza que tú.
+F|Sssh, no arruines el momento con tus prisas.
+F|Me gusta que seas difícil, pero ya es tarde.
+F|Te tengo bien agarrado, no te vayas.
+F|Mueve lo que quieras, no te voy a soltar.
+F|Quédate, que el juego apenas va empezando.
+F|No me gusta repetir, quédate quieto.
 P|Quédate ahí un ratito, te lo ganaste.
-P|Buen chico. Así me gusta, agotado y obediente.
-P|Ya puedes respirar. Mañana te vuelvo a buscar.
-P|No te levantes todavía, apenas voy a disfrutarlo.
-P|Mira cómo quedaste. Y solo fue la primera parte.
-P|Te dejo descansar. Pero no te acostumbres.
-P|Fue divertido. La próxima correrás más rápido.
-P|Ahí tirado te ves mejor que corriendo.
-P|Tómate tu tiempo, lindo. Yo no tengo prisa.
-P|Ni se te ocurra olvidar quién ganó hoy.
-P|Descansa, campeón. Te falta práctica.
-P|Me quedo con ganas de más. Nos vemos luego.
-P|Ya está, no llores. Casi me das pena.
-P|Quédate en el piso un rato, te lo mereces.
-P|Buen intento. Pero el premio era mío.
-P|No te muevas, todavía estoy saboreando la victoria.
-P|Mañana te espero en el mismo lugar. No falles.
-P|Estás acabado, y aun así te ves adorable.
-P|Te dejé vivir. Ahora quiero otra carrera.
-P|Hasta aquí llegamos. Por hoy, ya te solté.
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|Toma mi mano y no preguntes tanto, te va a gustar.
-L|Por aquí, no quiero que te me pierdas entre la gente.
-L|Sígueme y calladito, que las paredes tienen oídos.
-L|Ese rincón es nuestro, pero solo si te dejas llevar.
-L|No mires atrás, tus amigos se quedan sin ti un rato.
-L|Apúrate, que ya me cansé de esperarte.
-L|La mano firme, que tú vas donde yo digo.
-L|Te encontré primero, así que ahora eres mío.
-L|Ven, que este pasillo está más oscuro y más divertido.
-L|Dame la mano y trata de no tropezar, presumido.
-L|A la vuelta hay un lugar donde nadie va a interrumpir.
-L|Caminito, caminito, que te llevo a mi terrenito.
-L|Obediente se ve bonito en ti, ¿lo sabías?
-L|Por acá, mi niño, que aquí mando yo.
-L|No te me acobardes ahora, apenas va empezando.
-L|Sígueme despacito, que quiero disfrutarte.
-L|Ese huequito es perfecto para lo que traigo en mente.
-L|Cierra la boca y abre bien los ojos, que esto se pone bueno.
-L|Tú no te sueltes, que yo te cuido... o no.
-E|Ya estamos solos, ¿y ahora quién te salva de mí?
-E|Así me gusta, calladito y atento a lo que digo.
-E|No te pongas nervioso, solo quiero verte sufrir tantito.
-E|Te tengo en mi terreno, chiquito, más te vale portarte.
-E|¿Ves? Aquí nadie te escucha, solo yo.
-E|Uy, qué carita, ¿ya te arrepentiste? Muy tarde.
-E|Me gusta cuando te pones rojo, no lo puedo evitar.
-E|Acércate más, que no muerdo... todavía.
-E|Tú tranquilo, que yo llevo el ritmo de este juego.
-E|Sabía que ibas a caer, eres tan fácil de leer.
-E|No me mires así, me dan ideas muy malas.
-E|¿Estás temblando? Qué bonito se siente.
-E|Aquí solitos, yo digo cuándo y cuánto.
-E|Quédate quietecito y déjame admirarte.
-E|Tienes suerte de que me caíste bien, ¿eh?
-E|Si te portas bien, hasta te dejo escaparte una vez.
-E|Esa boquita callada te queda preciosa.
-E|No, no, aquí me toca a mí preguntar.
-E|Me encanta tenerte así, sin testigos ni excusas.
-E|Respira despacito, que esto apenas empieza.
+P|Así me gusta verte, rendido y sin aliento.
+P|Buen chico, ya terminamos por hoy.
+P|Descansa, te lo trabajaste bien.
+P|Ahí te quedas, que se te ve lindo cansado.
+P|Nos vemos mañana, si te atreves a correr otra vez.
+P|Te dejo tirado, pero con cariño.
+P|Qué buen intento, campeón, mañana será otro día.
+P|Respira, ya pasó, portaste bien.
+P|Te quedaste sin fuerzas, qué lástima.
+P|Duerme ahí un rato, yo ya me voy.
+P|Un placer jugar contigo, precioso.
+P|Hasta la próxima, si es que te recuperas.
+P|Te dejo en el piso, no te vayas a resfriar.
+P|Estoy satisfecha, y tú ni te muevas.
+P|Así me gusta dejarlos, sin ganas de nada.
+P|Descansa, que mañana te vuelvo a atrapar.
+P|Buen juego, pero el premio me lo quedo yo.
+P|Cierra los ojos un rato, te lo mereces.
+P|Ya puedes irte, cuando puedas moverte.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Toma mi mano y no me sueltes, ¿eh?
+L|Sígueme, que aquí hay demasiada gente curiosa.
+L|Camina despacio, quiero sentir que me sigues.
+L|No mires atrás, ya no hay quien te salve.
+L|Por aquí, que quiero tenerte contra la pared.
+L|Esa carita de nervios me encanta, ven.
+L|Me gustas calladito, así que ven sin chistar.
+L|Te encontré primero, ahora eres mío un rato.
+L|No te asustes, solo quiero estar a solas contigo.
+L|Dame la mano, que este rincón es nuestro secreto.
+L|Apúrate, antes de que se den cuenta de que te robé.
+L|Tranquilo, no muerdo, bueno, depende de ti.
+L|Ven, que quiero verte de cerca sin testigos.
+L|Ese pasito lento te delata, me gustas así.
+L|Sígueme y te prometo que no te vas a arrepentir.
+L|Aquí no nos ve nadie, suéltate ya.
+L|Te tomé de la mano, ahora no hay vuelta atrás.
+L|Ven, que quiero contarte un secreto bien de cerca.
+L|No me hagas esperar, que me pongo impaciente.
+E|Así me gusta, sin prisa.
+E|Mírame, no te atrevas a bajar la mirada.
+E|Sabía que ibas a caer, te lo advertí.
+E|Ahora que estamos solos, dime tu nombre bajito.
+E|Te late fuerte el corazón, lo estoy sintiendo.
+E|No te pongas rojo, apenas vamos empezando.
+E|Me encanta tenerte aquí, sin salida.
+E|Todos te buscan, pero yo te encontré.
+E|Despacio, que quiero disfrutar esto.
+E|Esa sonrisa te delata, te gusta que te atrape.
+E|Dime que sí con la cabeza, sin hablar.
+E|Quédate quietecito, que así te ves mejor.
+E|No hay nadie, puedes ser tú conmigo.
+E|Me gusta cuando te pones nervioso, es tierno.
+E|Cierra los ojos, quiero susurrarte algo.
+E|Si te portas bien, te dejo ir, tal vez.
+E|Te tengo justo donde quería, en mi rincón.
+E|Nadie te escucha, así que dime la verdad.
+E|Ese nerviosismo tuyo me tiene encantada.
+E|Quédate un ratito más, no tengas prisa.
