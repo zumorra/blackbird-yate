@@ -1211,3 +1211,42 @@ c0f885f9|Habla con voz rota y pide a su avatar que te ordene repetir la frase qu
 868ab851|Susurra una confesión sobre su voz y pide que te haga callar con una orden sin palabras.
 8c3fd9a2|Habla en voz muy baja hasta que su avatar pida más y entonces niega con la cabeza.
 ce4eb8c1|Susurra tu pose favorita y pide a su avatar que te mande adoptarla ahora mismo.
+08cda645|Mira fijamente a los ojos de su avatar y confiesa qué te gustaría que hiciera sin dejar de mirarte.
+7532dcd1|Acércate a su avatar hasta casi rozarlo y confiesa qué pensaste al notar su mirada tan cerca.
+5c83c351|Sostén la mirada de su avatar mientras describes con detalle lo que harías si te pidiera quedarte sin moverte.
+bcb45150|Acerca tu avatar hasta que las respiraciones se mezclen y confiesa qué te gustaría susurrar en ese silencio.
+43523622|Confiesa qué gesto de cercanía en VR te pone más nervioso y pide a su avatar que lo repita despacio.
+84462a68|Pide a su avatar que te mire en silencio durante diez segundos y confiesa qué pensaste al final.
+d26c7ff0|Confiesa qué te excita de tener a su avatar tan cerca que no puedas evitar mirar su boca.
+529d6f9c|Mira a su avatar a los ojos y confiesa qué parte de su cercanía te cuesta más resistir.
+ec47a310|Pide a su avatar que te rete a mantener la mirada fija y confiesa qué pensaste cuando apartó los ojos.
+4394b54c|Pide a su avatar que se acerque tanto que tu avatar tenga que inclinarse y confiesa qué te provoca esa distancia.
+f3c58792|Confiesa qué mirada de su avatar te hace querer arrodillarte y pide que no aparte los ojos.
+b7d5e928|Confiesa qué jadeo tuyo guardarías únicamente para su avatar y demuéstralo una vez sin avisar.
+0f68a419|Confiesa qué gemido suyo te gustaría oír al decir tu apodo y pide que lo intente ahora.
+7d070f8a|Jadea cerca de su avatar y confiesa qué te gustaría que hiciera con esa cercanía antes de la siguiente ronda.
+958445c6|Confiesa qué jadeo te gustaría soltar con su apodo en la boca y hazlo sonar una vez.
+2e87f7aa|Gime un apodo inventado para su avatar y confiesa qué te gustaría que hiciera al escucharlo.
+eeea2bf0|Pide a su avatar que jadee tu nombre una vez y confiesa qué pensaste al oírlo tan cerca.
+00326791|Haz un jadeo que suene a desafío y pide a su avatar que te responda con una orden que te tiente a obedecer.
+9882b123|Confiesa qué jadeo tuyo aparece cuando su avatar te da una orden y demuéstralo al recibir la próxima.
+da340e1f|Pide a su avatar que te haga jadear con una orden y confiesa qué palabra te empujó a hacerlo.
+694e5353|Pide a su avatar que jadee una orden y confiesa qué harías para escucharla otra vez.
+3fc94df5|Confiesa qué sonido de tu voz te hace sentir más deseo y hazlo sonar mientras miras a su avatar.
+37aaf5cd|Haz un jadeo de sorpresa y confiesa qué gesto de su avatar te lo arrancaría sin avisar.
+34866673|Confiesa en voz baja qué pensaste la primera vez que su avatar se acercó tanto en VR.
+2526a8bf|Confiesa qué deseo te gustaría cumplir si su avatar te diera una orden y prometieras obedecer sin dudar.
+dc96b134|Confiesa qué parte de la partida te pone más caliente y pide a su avatar que la repita a propósito.
+5f157513|Confiesa qué palabra de su avatar te haría obedecer aunque no fuera una orden.
+9b8e0221|Confiesa qué te excita de que su avatar te vea obedecer sin poder ocultarlo.
+54b16908|Confiesa qué pensamiento te gustaría susurrarle a su avatar si la sala se quedara en silencio.
+3a308d96|Confiesa qué gesto tuyo te delata cuando su avatar te mira y pide que lo repitas sin disimular.
+5c9efdf0|Confiesa qué te gustaría que su avatar descubriera de tu avatar sin que tú lo dijeras.
+6084c444|Confiesa qué apodo te gustaría escuchar de su avatar cuando te da una orden y pide que lo diga al oído.
+238c2757|Pide a su avatar que te llame con un apodo nuevo y responde con un jadeo que demuestre si te gustó.
+92a67cbb|Confiesa qué apodo suyo te excita más y pide a su avatar que lo repita hasta que te tiemble la voz.
+c3f040c5|Inventa un apodo para su avatar y pronúncialo tan cerca que se sienta como una orden.
+125e696c|Pide a su avatar que te ponga un apodo en voz baja y confiesa qué harías para merecerlo otra vez.
+188ce9fc|Usa un apodo que solo tú conoces para pedirle a su avatar que confiese qué desea hacer contigo.
+fb8f55e8|Confiesa qué apodo te gustaría que su avatar usara cuando estés a punto de ceder.
+d197b0fc|Susurra un apodo nuevo a su avatar y confiesa qué orden esperas recibir después de decirlo.
