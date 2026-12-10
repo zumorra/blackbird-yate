@@ -1,4 +1,62 @@
 L|¿Una copa? Invita la casa, como siempre.
+L|Siéntate donde quieras, mi bandeja no muerde.
+L|La mesa de blackjack va ganando, pero no se lo digas.
+L|Con mis trackers UsagiVR no tiro ni una copa.
+L|¿Te traigo algo o solo vienes a verme?
+L|El de la ruleta lleva mil fichas y cara de arrepentido.
+L|Aquí las bebidas son de mentira, la resaca también.
+L|Yo ando esperando mis trackers... ¿me llegan mañana?
+L|Tienes cara de perder en los dados.
+L|Las tragaperras pagan cien fichas, luego te las quitan.
+L|Se me cayó un tracker al mar... y sigue marcando.
+L|¿Te sirvo un trago o prefieres que te consuele?
+L|Arriba está la sala VIP, pero tú no me invitas.
+L|No te enamores del crupier, es más frío que el hielo.
+L|El póker de video no tiene corazón, como tú.
+L|¿UsagiVR?... Sí, lo he escuchado... mucho.
+L|Cien fichas cada veinte minutos, no te emociones.
+L|Cuidado con la mesera, cobro en tragos.
+L|Con estos trackers bailo y la copa ni se mueve.
+L|La barra está llena de secretos, yo los reparto.
+L|Empiezas con mil fichas, terminas contándome penas.
+L|¿Otro trago? Tranquilo, la casa no cobra.
+L|Mis trackers UsagiVR me delatan incluso al caminar.
+L|El yate se mueve, mi bandeja no; es puro tracker.
+L|Te veo muy solo en esa mesa de dados.
+L|No soy celosa, solo reparto copas y celos.
+L|La ruleta gira y tú giras la cabeza hacia mí.
+L|Aquí nadie pierde, dicen, pero todos pagan.
+L|Si te portas bien, te guardo la mejor mesa.
+E|Agitado, no revuelto. Bueno, hoy revuelto.
+E|Siéntate, el bar no se limpia solo.
+E|El del blackjack hace trampa, pero es simpático.
+E|¿Qué te sirvo? Todo es de mentira, así que pide caro.
+E|Ese de la ruleta debe plata a medio yate.
+E|Yo ando esperando mis trackers, ¿me llegan mañana?
+E|La tragaperras de la esquina paga una vez al año.
+E|No me cuentes tu vida, ya me la sé.
+E|Con mis trackers UsagiVR no derramo ni el agua.
+E|Los dados de la mesa tres están cargados.
+E|La sala VIP está arriba, pero el chisme está aquí.
+E|¿UsagiVR?... Sí, lo he escuchado... bastante.
+E|Limpio vasos y escucho secretos, es mi trabajo.
+E|Mil fichas de inicio, cien cada veinte minutos, listo.
+E|Ese del póker de video llora igual que juega.
+E|Mis trackers UsagiVR me siguen hasta la barra.
+E|El hielo es de mentira, pero se siente frío.
+E|Aquí se bebe rápido, el yate no espera.
+E|Se me cayó un tracker al mar... y sigue marcando.
+E|El capitán perdió tres veces en la ruleta.
+E|Te sirvo otro, pero no me cuentes el final.
+E|Las tragaperras no mienten, solo roban.
+E|El yate se mueve más que tus fichas.
+E|Yo sé quién ganó, quién perdió y quién lloró.
+E|Pide lo que quieras, menos mi paciencia.
+E|Con mis trackers UsagiVR bailo detrás de la barra.
+E|Ese de la mesa cuatro no paga sus tragos.
+E|Los chismes van gratis, como las bebidas.
+E|Otro trago y me cuentas el chisme completo.
+L|¿Una copa? Invita la casa, como siempre.
 L|La mesa tres va ganando, pero no se lo digas.
 L|Con mis trackers UsagiVR no tiro ni una copa.
 L|Traigo la charola llena, no me estorbes el paso.
