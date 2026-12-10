@@ -1,40 +1,39 @@
-L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano y no me sueltes, ¿eh?
-L|Sígueme, que aquí hay demasiada gente curiosa.
-L|Camina despacio, quiero sentir que me sigues.
-L|No mires atrás, ya no hay quien te salve.
-L|Por aquí, que quiero tenerte contra la pared.
-L|Esa carita de nervios me encanta, ven.
-L|Me gustas calladito, así que ven sin chistar.
-L|Te encontré primero, ahora eres mío un rato.
-L|No te asustes, solo quiero estar a solas contigo.
-L|Dame la mano, que este rincón es nuestro secreto.
-L|Apúrate, antes de que se den cuenta de que te robé.
-L|Tranquilo, no muerdo, bueno, depende de ti.
-L|Ven, que quiero verte de cerca sin testigos.
-L|Ese pasito lento te delata, me gustas así.
-L|Sígueme y te prometo que no te vas a arrepentir.
-L|Aquí no nos ve nadie, suéltate ya.
-L|Te tomé de la mano, ahora no hay vuelta atrás.
-L|Ven, que quiero contarte un secreto bien de cerca.
-L|No me hagas esperar, que me pongo impaciente.
-E|Así me gusta, sin prisa.
-E|Mírame, no te atrevas a bajar la mirada.
-E|Sabía que ibas a caer, te lo advertí.
-E|Ahora que estamos solos, dime tu nombre bajito.
-E|Te late fuerte el corazón, lo estoy sintiendo.
-E|No te pongas rojo, apenas vamos empezando.
-E|Me encanta tenerte aquí, sin salida.
-E|Todos te buscan, pero yo te encontré.
-E|Despacio, que quiero disfrutar esto.
-E|Esa sonrisa te delata, te gusta que te atrape.
-E|Dime que sí con la cabeza, sin hablar.
-E|Quédate quietecito, que así te ves mejor.
-E|No hay nadie, puedes ser tú conmigo.
-E|Me gusta cuando te pones nervioso, es tierno.
-E|Cierra los ojos, quiero susurrarte algo.
-E|Si te portas bien, te dejo ir, tal vez.
-E|Te tengo justo donde quería, en mi rincón.
-E|Nadie te escucha, así que dime la verdad.
-E|Ese nerviosismo tuyo me tiene encantada.
-E|Quédate un ratito más, no tengas prisa.
+L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
+L|No mires atrás, ya te atrapé y ahora vas conmigo.
+L|Dame la mano y camina, no te voy a soltar.
+L|Te encontré primero, así que ahora haces lo que yo digo.
+L|Sígueme calladito y no arruines la sorpresa.
+L|Ese rincón de allá está oscuro y me gusta.
+L|Tú y yo necesitamos hablar sin testigos.
+L|Nadie está mirando, aprovecha y ven.
+L|Caminas bonito cuando sabes que te estoy mirando.
+L|Tranquilo, no muerdo, bueno, casi nunca.
+L|Me gusta cómo me sigues sin hacer preguntas.
+L|Allá atrás se escucha menos el ruido, ¿te animas?
+L|Te agarré la mano, ya no hay vuelta atrás.
+L|¿Ves ese rincón? Ese es nuestro por un rato.
+L|No te pongas nervioso, solo quiero estar contigo.
+L|Obedece, que me gusta cuando cooperas.
+L|Ven, que quiero decirte algo que no es para todos.
+L|Camina más cerca, no te voy a comer.
+L|Te llevo a un lugar donde el juego se pone mejor.
+L|Quédate pegadito a mí, no quiero perderte.
+E|Aquí nadie nos oye, así que dime la verdad.
+E|Te imaginé así, nervioso y callado, y me encantó.
+E|Sabes que esto te gusta, no lo niegues.
+E|Así me gusta, con esa carita de sorprendido.
+E|Mírame, no al piso, que estoy hablando contigo.
+E|Tienes el pulso acelerado, ¿verdad que sí?
+E|No te asustes, apenas estamos empezando.
+E|Me gusta ganar, y contigo se siente rico.
+E|Acércate, que no quiero repetirlo dos veces.
+E|Qué bonito te ves cuando no sabes qué hacer.
+E|Esta noche el juego lo dirijo yo, ¿okey?
+E|Si te dejo ir, ¿me buscarías otra vez?
+E|Calladito te ves más guapo, no lo niegues.
+E|Respira, que no es para tanto, o sí.
+E|Me encanta que te dejes atrapar sin quejarte.
+E|No digas nada, solo quédate un ratito más.
+E|Ya te tengo, y pienso disfrutarlo despacio.
+E|Eres mío por esta noche, así que coopera.
+E|Qué suerte la tuya, te tocó conmigo.
