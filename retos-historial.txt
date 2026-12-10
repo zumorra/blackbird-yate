@@ -1250,3 +1250,42 @@ c3f040c5|Inventa un apodo para su avatar y pronúncialo tan cerca que se sienta 
 188ce9fc|Usa un apodo que solo tú conoces para pedirle a su avatar que confiese qué desea hacer contigo.
 fb8f55e8|Confiesa qué apodo te gustaría que su avatar usara cuando estés a punto de ceder.
 d197b0fc|Susurra un apodo nuevo a su avatar y confiesa qué orden esperas recibir después de decirlo.
+f49f55a9|Apuesta a que, si pierdes la próxima partida, obedeces cada orden de su avatar durante cinco minutos seguidos.
+8509cade|Propón una apuesta para la siguiente ronda y deja que su avatar elija qué orden recibirás si pierdes.
+483b0f45|Pide a su avatar que apueste una orden tuya para la próxima partida y acéptala sin poner condiciones.
+a18e3e1f|Reta a su avatar a que, si ganas la próxima partida, te deba una orden que cumplirá en voz baja.
+f88552f5|Apuesta tu obediencia durante la próxima canción de la sala y confiesa qué orden temes recibir.
+2d98500e|Pide a su avatar que fije una orden de castigo para la próxima derrota y repítela como promesa.
+29ec64dc|Deja que su avatar apueste cuántos jadeos tendrás que soltar si pierdes la siguiente ronda.
+65918180|Pide a su avatar que apueste contigo a la próxima partida y adelanta una obediencia ahora mismo.
+644b50eb|Confiesa qué apostarías con su avatar para la siguiente partida y pide que suba la apuesta.
+49fd8965|Pide a su avatar que elija un reto de obediencia para después de la partida y acéptalo mirándolo.
+61454267|Pide a su avatar que te ordene obedecer durante un minuto entero y cumple sin quejarte.
+18f862a5|Deja que su avatar te dé una orden que dure hasta que termine la próxima ronda y confiesa qué te cuesta.
+b07b84ef|Pide a su avatar una orden para los próximos tres minutos y obedécela aunque te provoque gemir.
+fd09f8ae|Pide a su avatar que te imponga silencio obediente durante medio minuto y rómpelo con un jadeo.
+6e737d49|Deja que su avatar te ordene no mover tu avatar hasta que cuente diez y confiesa qué pensaste.
+424d696c|Pide a su avatar que te ordene mantener las manos quietas mientras describe lo que te haría.
+31100c15|Pide a su avatar que te ordene bajar la voz y obedecer hasta que te dé permiso para gemir.
+0cbdc22f|Pide a su avatar tres órdenes encadenadas y ejecútalas con tu avatar sin pedir explicación.
+41c735f1|Deja que su avatar te ordene dónde mirar y obedece hasta que te permita desviar los ojos.
+fb82c32d|Pide a su avatar que te ordene acercarte y detenerte a un paso de su avatar, y espera ahí.
+b938352c|Pide a su avatar que te ordene inclinar la cabeza y confiesa qué orden esperas después.
+56b9658f|Deja que su avatar te ordene una pose con las manos y otra con la cadera, y alterna sin hablar.
+763a9ad5|Pide a su avatar que te ordene algo que solo puedas cumplir con la boca de tu avatar.
+1a68182a|Pide a su avatar que te dé una orden de sumisión sin palabras y obedécela con una reverencia.
+2dc44665|Deja que su avatar te ordene repetir su apodo hasta que tu voz suene entregada.
+54b84d57|Gime bajito al oído de su avatar y pide que te diga qué orden merece ese sonido.
+f75e42b2|Pide a su avatar que te mire y contén el jadeo hasta que no puedas; luego, confiesa qué lo rompió.
+52264aac|Pide a su avatar que te ordene gemir sin moverte y obedece con un sonido que te delate.
+b14aae98|Pide a su avatar que adivine qué jadeo tuyo nace del deseo y suéltalo para confirmarlo.
+f4e2c5e3|Pide a su avatar que cuente hasta tres y gime justo en el tres con la voz entregada.
+e38a9e3d|Obedece una orden de su avatar jadeando y pide que te diga si debes repetirla más lento.
+4d0b6f46|Pide a su avatar que te prohíba gemir y entonces deja escapar uno para que te castigue.
+56f9d3f8|Describe con voz temblorosa el gemido que su avatar te obligaría a dar y no lo sueltes aún.
+a8148e4b|Pide a su avatar que te ordene gemir su apodo cada vez que gane una ronda y practica ahora.
+4b2b0d56|Gime la orden de su avatar con la voz rota y pide que te diga si obedeciste bien.
+44f0f5fa|Suelta un jadeo de rendición y pide a su avatar que lo convierta en una orden para la próxima partida.
+fe063f66|Pide a su avatar que te rete a gemir sin palabras y responde con un sonido que invite a su avatar a seguir.
+7c96c532|Pide a su avatar que te prohíba jadear y confiesa cuánto crees que podrás resistir antes de fallar.
+8850fbc3|Pide a su avatar que te ordene respirar hondo y deja un jadeo largo al exhalar sin dejar de mirar su avatar.
