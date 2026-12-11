@@ -1,40 +1,40 @@
-L|Ven conmigo, que aquí hay mucha gente.
-L|Toma mi mano y no me sueltes.
-L|Conozco un rincón donde nadie nos ve.
-L|Camina tranquilo, yo te llevo.
-L|No mires atrás, ya te tengo.
-L|Ese rincón es nuestro, nadie más entra.
-L|Te agarré de la mano, no te me escapes.
-L|Sígueme, quiero tenerte cerquita.
-L|Aquí ya no hay público, solo tú y yo.
-L|Entra al rincón y no hagas preguntas.
-L|Te llevo a un lugar donde puedo jugar.
-L|No te pongas nervioso, vas conmigo.
-L|Me gusta cómo te dejas llevar de la mano.
-L|Ese huequito está hecho para nosotros.
-L|Tranquilo, no muerdo, bueno, poquito.
-L|Ven, que quiero decirte algo al oído.
-L|No te sueltes, apenas empieza la diversión.
-L|Te tengo atrapado y ni lo notaste.
-L|Aquí nadie va a venir a rescatarte.
-L|Quietecito, que ya estamos a solas.
-E|Así me gusta, cerquita y sin testigos.
-E|Ahora sí, mírame a los ojos.
-E|No te muevas, quiero verte bien.
-E|Me encanta tenerte tan cerca.
-E|¿Ves? No era tan difícil obedecer.
-E|Bajita la voz, que esto es entre tú y yo.
-E|Tienes cara de que vas a portarte bien.
-E|No me mires así, me estás provocando.
-E|Quédate quieto y déjame provocarte.
-E|Te prometo que te va a gustar.
-E|Aquí mando yo, ¿quedó claro?
-E|No te vayas a asustar, apenas empiezo.
-E|Me gusta cuando te pones colorado.
-E|Dime que sí con esa carita de nervios.
-E|Si te sueltas, te vuelvo a atrapar.
-E|Cierra los ojos, quiero susurrarte algo.
-E|Estás temblando y eso me encanta.
-E|No hay salida, mi amor, solo yo.
-E|Pórtate bien y te dejo quedarte.
-E|Qué rico se siente tenerte a mi merced.
+L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
+L|No mires atrás, ya te tengo justo donde quería.
+L|Camina despacio, quiero disfrutar cada paso contigo.
+L|Esa puerta es solo para nosotros, entra sin miedo.
+L|Deja de resistirte, sabemos que esto te gusta.
+L|Toma mi mano, que no pienso soltarte tan pronto.
+L|Allá atrás hay un lugar perfecto para ponerte así.
+L|No me hagas esperar, que se me acaba la paciencia.
+L|Te elegí desde que entraste, ahora vienes conmigo.
+L|Silencio, y sígueme, que esto se pone interesante.
+L|Ese rincón está libre y tú también, ¿o no?
+L|Vamos, que quiero verte intentar escaparte de mí.
+L|No te asustes, solo voy a jugar un rato contigo.
+L|Ya te agarré, así que coopera y camina bonito.
+L|Aquí nadie te va a salvar, así que relájate.
+L|Me gusta cuando te pones así, bien obediente.
+L|Un paso más y quedas a solas conmigo, ¿va?
+L|No me sueltes la mano, no quiero perderte.
+L|Te llevo a mi rincón favorito, no preguntes.
+L|Ya casi llegamos, no me falles ahora.
+E|Así me gusta, sin prisa y bien cerquita de mí.
+E|Nadie nos escucha, así que dime la verdad.
+E|No te pongas así, que apenas empiezo contigo.
+E|Te tengo contra la pared y no pienso moverme.
+E|¿Ves? No era tan difícil quedarte a solas conmigo.
+E|Me encanta cómo te tiembla la voz cuando te hablo.
+E|Si quieres irte, tendrás que convencerme muy bien.
+E|No mires a otro lado, que aquí estoy yo contigo.
+E|Baja la voz, que esto es solo para tus oídos.
+E|Sabía que ibas a caer, siempre caen conmigo.
+E|No te muevas, quiero memorizar tu carita.
+E|Qué rápido cambiaste de opinión, me gusta.
+E|Estás temblando, y eso me hace sentir poderosa.
+E|Dime mi nombre, pero bajito y sin mentir.
+E|No hay salida, solo yo, tú y este rinconcito.
+E|Te advertí que si te atrapaba, no te soltaba.
+E|Me gusta tenerte aquí, sin testigos y sin excusas.
+E|Cierra los ojos, que quiero susurrarte un secreto.
+E|Tranquilo, solo voy a jugar con tu paciencia.
+E|Quédate quietecito, que apenas voy a empezar.

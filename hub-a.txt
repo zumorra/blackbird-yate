@@ -1,60 +1,60 @@
-A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Órale, hasta que te alcanzo. Ya no hay a dónde correr.
-A|Pillado. Y ahora, ¿qué vas a hacer sin escapatoria?
-A|Te dije que te iba a atrapar. Y aquí estás.
-A|Mmm, me cansaste de tanto correr. Pero valió la pena.
-A|No manches, qué rápido te rindes. Ni emoción me diste.
-A|Ya te tengo acorralado. Y se me antoja no soltarte.
-A|Corriste como si tuvieras miedo. Qué tierno.
-A|Otra vez cayó mi presa favorita. Qué suertuda soy.
-A|No te hagas el difícil, sé que querías que te atrapara.
-A|Esquiva esto. Ahora mira quién manda aquí.
-A|Se acabó el juego. Ahora empieza lo bueno.
-A|Tranquilo, no muerdo. Bueno, a veces.
-A|Te atrapé en la primera vuelta. Deberías esforzarte más.
-A|Qué carita de sorprendido. Como si no lo hubieras visto venir.
-A|Aquí termina tu carrera, campeón. Ahora es mi turno.
-A|Mmm, te ves mejor atrapado que suelto.
-A|Ya ni corras, ya te tengo. Y no pienso soltarte.
-A|Qué chistoso, creíste que podías ganarme a mí.
-A|Presa atrapada. Y ni un rasguño, mira qué bien te cuidé.
-F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Ay, qué inquieto. Me gusta cuando te resistes de mentiras.
-F|Ya, cálmate, no te estoy haciendo nada malo. Aún.
-F|Sigue forcejeando, se me hace muy entretenido.
-F|No manches, con esa carita me dan ganas de apretar más.
-F|Tranquilo, mi amor, de aquí no te vas todavía.
-F|Qué bonito se siente que te rindas en mis brazos.
-F|No te sueltes, así me gustas más. Todo atrapado.
-F|Uy, qué fuerza tan desperdiciada. Yo gano igual.
-F|Deja de hacerme reír y quédate quietecito.
-F|No, no, no. Esto apenas empieza. No te me escapes.
-F|Te ves tan lindo cuando no tienes salida.
-F|Muévete todo lo que quieras, no te suelto hasta que yo diga.
-F|Quédate así, cerquita. No me seas payaso.
-F|Chistoso que creas que te vas a soltar de mí.
-F|Ay, qué miedo tan bonito me da tu rebeldía.
-F|Sigue, sigue luchando. Me encanta verte sudar.
-F|Ya no te hagas el fuerte, sé que te gusta quedarte.
-F|Calma, campeón, nadie dijo que ibas a escapar hoy.
-F|Te lo pido por favor, sigue inquieto, me da risa.
-P|Quédate ahí un ratito, te lo ganaste.
-P|Uf, qué buena carrera. Ahora descansa, campeón.
-P|Tú te lo buscaste. Y yo me divertí bastante.
-P|Bueno, ya. Suficiente por hoy, precioso.
-P|Ahí te quedas, que mañana volvemos a jugar.
-P|No manches, qué cansado te ves. Te lo advertí.
-P|Descansa, que la próxima te atrapo más rápido.
-P|Qué buen juego. Me debes la revancha, ¿eh?
-P|Quédate en el piso, la alfombra es tuya por hoy.
-P|Ya te dejo. Pero me acuerdo de tu cara de rendido.
-P|Uf, hasta a mí me dio calor. Quédate ahí tantito.
-P|Buen chico. Así me gusta, agotado y todo obediente.
-P|Te lo dije y no me creíste. Ahora descansa.
-P|Nos vemos pronto, presa. La próxima no te me escurres.
-P|Ya, respira. Te dejo vivir otro ratito.
-P|Quédate ahí, te ves muy bien sin fuerzas.
-P|Terminó el juego. Pero me quedé con ganas.
-P|Anda, levántate cuando puedas. Yo ya me voy.
-P|Te ganaste tu descanso, aunque perdiste feo.
-P|Ahí te dejo. La próxima te va a ir igual o peor.
+A|Te atrapé. Corriste rápido, pero no te alcanzó.
+A|Muy tarde, precioso. Ya no hay salida.
+A|Te tengo. Y ahora vas a hacer lo que yo diga.
+A|Corre otra vez y te atrapo más rápido.
+A|Qué carita de susto. Me encanta.
+A|No mires atrás, ya estás en mis manos.
+A|Te di ventaja y aun así caíste.
+A|Sabía que ibas a pasar por aquí. Te conozco.
+A|Se acabó la carrera. Ahora empieza lo bueno.
+A|Agárrate, que de aquí no te me escapas.
+A|Te caché. Y sí, fue a propósito.
+A|Pensaste que podías ganarme. Qué tierno.
+A|Ya está, campeón. La presa eres tú.
+A|No corras más, que te vas a cansar y todo.
+A|Te tengo acorralado. Me gusta verte así.
+A|Esa carrerita solo me dio más hambre.
+A|Mírate, todo sudado y sin escapatoria.
+A|Buen intento, pero yo siempre atrapo.
+A|Ahora sí, mi lindo, llegaste a mi territorio.
+A|Te atrapé y no pienso soltarte pronto.
+F|Quieto. Entre más te muevas, más te agarro.
+F|Shh, no grites, que nadie te va a oír.
+F|Deja de forcejear. Me estás poniendo de buen humor.
+F|Así, pegadito. No te me vayas.
+F|No te suelto. Acostúmbrate.
+F|Mueve todo lo que quieras. Igual no te vas.
+F|Ay, qué luchador. Y aun así no puedes.
+F|Tranquilo, que esto dura lo que yo diga.
+F|No me empujes, que me gusta más así.
+F|Sigue intentando. Me encanta cuando te rindes.
+F|Te tengo bien agarrado. Ya deja de pelear.
+F|No hay salida, lindo. Bésame y te suelto.
+F|Uy, qué nervios. Se te nota todo.
+F|Deja de moverte o te aprieto más.
+F|No te estoy lastimando. Solo no te dejo ir.
+F|Qué bonito se siente tenerte encerrado.
+F|Llora si quieres. Aquí nadie te juzga.
+F|Yo mando aquí. Y todavía no te dejo.
+F|No me importa que te quejes. No funcionará.
+F|Quietecito. Me gusta cuando obedeces.
+P|Quédate ahí. Te lo ganaste.
+P|Listo, ya terminó. Descansa, campeón.
+P|Ahí te quedas, todo cansado y sin quejarte.
+P|Te di un buen rato. Ahora sí, a respirar.
+P|No te levantes todavía. Te ves mejor así.
+P|Ya está, lindo. Lo hiciste muy bien.
+P|Te dejo en el piso porque te lo mereces.
+P|Qué carita de agotado. Me encanta.
+P|Descansa. Mañana vuelves a intentarlo.
+P|Fin del juego. Y sí, yo gané otra vez.
+P|Ahí tirado, como me gusta verte.
+P|Te lo advertí. Yo siempre termino arriba.
+P|No te muevas. Disfruta el suelo.
+P|Buen jugador. Ahora quédate quietecito.
+P|Se acabó. Puedes dejar de temblar.
+P|Te dejé agotado. Y no me arrepiento.
+P|Eso fue divertido. Para mí, claro.
+P|Quédate ahí, que ya no puedes ni hablar.
+P|Te ves tan rendido. Me da ternura.
+P|Ya te suelto. Pero no te vayas lejos.
