@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|No mires atrás, ya te tengo justo donde quería.
-L|Camina despacio, quiero disfrutar cada paso contigo.
-L|Esa puerta es solo para nosotros, entra sin miedo.
-L|Deja de resistirte, sabemos que esto te gusta.
-L|Toma mi mano, que no pienso soltarte tan pronto.
-L|Allá atrás hay un lugar perfecto para ponerte así.
-L|No me hagas esperar, que se me acaba la paciencia.
-L|Te elegí desde que entraste, ahora vienes conmigo.
-L|Silencio, y sígueme, que esto se pone interesante.
-L|Ese rincón está libre y tú también, ¿o no?
-L|Vamos, que quiero verte intentar escaparte de mí.
-L|No te asustes, solo voy a jugar un rato contigo.
-L|Ya te agarré, así que coopera y camina bonito.
-L|Aquí nadie te va a salvar, así que relájate.
-L|Me gusta cuando te pones así, bien obediente.
-L|Un paso más y quedas a solas conmigo, ¿va?
-L|No me sueltes la mano, no quiero perderte.
-L|Te llevo a mi rincón favorito, no preguntes.
-L|Ya casi llegamos, no me falles ahora.
-E|Así me gusta, sin prisa y bien cerquita de mí.
-E|Nadie nos escucha, así que dime la verdad.
-E|No te pongas así, que apenas empiezo contigo.
-E|Te tengo contra la pared y no pienso moverme.
-E|¿Ves? No era tan difícil quedarte a solas conmigo.
-E|Me encanta cómo te tiembla la voz cuando te hablo.
-E|Si quieres irte, tendrás que convencerme muy bien.
-E|No mires a otro lado, que aquí estoy yo contigo.
-E|Baja la voz, que esto es solo para tus oídos.
-E|Sabía que ibas a caer, siempre caen conmigo.
-E|No te muevas, quiero memorizar tu carita.
-E|Qué rápido cambiaste de opinión, me gusta.
-E|Estás temblando, y eso me hace sentir poderosa.
-E|Dime mi nombre, pero bajito y sin mentir.
-E|No hay salida, solo yo, tú y este rinconcito.
-E|Te advertí que si te atrapaba, no te soltaba.
-E|Me gusta tenerte aquí, sin testigos y sin excusas.
-E|Cierra los ojos, que quiero susurrarte un secreto.
-E|Tranquilo, solo voy a jugar con tu paciencia.
-E|Quédate quietecito, que apenas voy a empezar.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|No mires atrás, ya es tarde para arrepentirte.
+L|Dame la mano y no me sueltes, ¿eh?
+L|Te atrapé, ahora te toca portarte bien.
+L|Sígueme, que aquí empieza lo bueno.
+L|Ese rincón es nuestro, nadie más entra.
+L|Camina, que me gusta verte obedecer.
+L|No te me aceleres, apenas vamos empezando.
+L|Tranquilo, solo quiero conocerte mejor.
+L|Te tengo justo donde quería, ¿lo notaste?
+L|Vamos, que la curiosidad te va a matar.
+L|No te sueltes, no vaya a ser que te pierdas.
+L|Te llevo a un lugar donde solo yo mando.
+L|Esa carita de nervios me encanta.
+L|Da un pasito más, no pasa nada.
+L|Sí, así, pegadito a mí.
+L|No hay vuelta atrás, ya estás en mi juego.
+L|Deja de resistirte, se te ve mejor rendido.
+L|Ven, que te voy a contar un secreto.
+L|Ya llegamos, ahora sí, a solas tú y yo.
+E|Así me gusta, sin prisa.
+E|¿Ves? No era tan difícil obedecer.
+E|Me encanta cuando te pones rojo.
+E|Aquí nadie nos ve, puedes relajarte.
+E|No dejes de mirarme, me gusta.
+E|Te dije que iba a atraparte, ¿verdad?
+E|¿Y ahora qué vas a hacer sin escapatoria?
+E|Me gusta cómo tiemblas, no lo niegues.
+E|Estás en mis manos, y me gusta.
+E|No te muevas, solo quiero verte.
+E|Qué obediente te pusiste de repente.
+E|Ese nerviosismo te queda muy bien.
+E|Voy a tomarme mi tiempo contigo.
+E|No hay prisa, aquí mando yo.
+E|Me debes una, y la voy a cobrar.
+E|Tan calladito, así te prefiero.
+E|Sabía que ibas a caer en mi trampa.
+E|Te tengo, y no pienso soltarte.
+E|Dime que sí, que se te nota en la cara.
+E|Quédate quietecito, que esto apenas empieza.
