@@ -1329,3 +1329,43 @@ e92be81f|Baila con los ojos cerrados y deja que su avatar te guíe solo con la v
 e624daf9|Invita a su avatar a bailar y, al terminar, confiesa qué parte de su avatar te tentó más.
 86ecf78a|Adopta una pose provocativa y pide a su avatar que te diga cuánto tiempo debes mantenerla.
 d151abb1|Pide a su avatar que te enseñe un paso de baile y ejecútalo con un gemido al final de cada vuelta.
+0f0591ea|Pide a su avatar que te dicte una pose contando hasta tres y cambia de postura solo al llegar al tres.
+96e2aaad|Cuando su avatar cuente hasta dos, adopta una pose provocativa y no te muevas hasta que cuente el resto.
+40faf915|Pide a su avatar que te asigne una pose para cada ronda y cúmplela hasta que te ordene cambiar.
+2a70b602|Haz que tu avatar mantenga una pose de sumisión mientras su avatar te describe la siguiente sin tocarte.
+b12768d9|Pide a su avatar que te señale con la mirada una parte de tu avatar y muéstrala sin decir palabra.
+3fb0c6ff|Posa tu avatar con la espalda arqueada y pide a su avatar que te diga cuánto resistes así.
+32b9cf1f|Adopta la pose más descarada que puedas y pide a su avatar que te la cambie por otra más exigente.
+3b472da3|Pide a su avatar que te ponga una pose exigente y quédate así hasta que suene el siguiente disparo.
+18596bf4|Pide a su avatar que te imponga una pose y confiesa qué parte de tu avatar queda expuesta a su mirada.
+d10322d6|Pide a su avatar que te indique con la mirada qué pose quiere y cúmplela en silencio.
+1595379b|Baja la voz hasta que su avatar tenga que acercarse y confiesa qué pose te gustaría que te impusiera.
+53e1005a|Pide a su avatar que te hable con voz de mando y responde solo con un susurro que prometa obediencia.
+073bce89|Cuenta al oído de su avatar tres formas de dominarte con la voz y pide que elija una para probarla.
+6d71e7ff|Habla muy despacio sobre lo que te excita de su avatar y pide que te mande callar con una orden.
+3842c431|Pide a su avatar que te diga al oído una sola palabra y guárdala hasta que te ordene decirla.
+8ee7c218|Pide a su avatar que te dé una orden con un tono nuevo y obedécela sin pedir explicaciones.
+edb4f413|Describe al oído de su avatar una orden que te cueste obedecer y pide que te la repita con calma.
+7ebd6283|Pide a su avatar que te dé una orden con la voz más neutra y descubre qué palabra la delata.
+0f09bbdb|Pide a su avatar que te diga qué volumen de voz te hace obedecer y habla así hasta que te mande parar.
+f96b7ef1|Pide a su avatar que te mande callar con una voz distinta y obedece con una pose que hable por ti.
+194ca10a|Propón que su avatar sea una autoridad que te revise la pose y empieza respondiendo con la voz de sumisión.
+f89635f8|Pide a su avatar que invente una norma para la partida y empieza a romperla con una pose lenta.
+0c39200d|Propón una escena donde su avatar es tu superior y tú debes ganarte una orden con una pose.
+dc1c2538|Pide a su avatar que finja leer tu deseo y responde con una pose que lo confirme sin palabras.
+680d5f17|Pide a su avatar que te asigne una identidad para la partida y preséntate con una pose que la contradiga.
+b5eb8b76|Empieza un rol donde tú intentas dominar y su avatar te corrige con una sola orden hasta que aceptes la derrota.
+842c6aaf|Pide a su avatar que te ponga a prueba con una orden ambigua y responde con la pose que creas correcta.
+d18f261b|Interpreta una escena donde su avatar te da una orden difícil y negóciala con susurros hasta ceder.
+3ccd854f|Pide a su avatar que te enseñe una seña de sumisión y úsala en silencio para pedir permiso.
+29500e28|Haz que su avatar te describa como un personaje obediente y empieza a actuar con una mirada de sumisión.
+56d730ea|Pide a su avatar que te guíe con la mirada por la sala y sigue sus ojos como si fueran órdenes.
+dd8b6a64|Pide a su avatar que te rete a mantener la mirada mientras describe lo que te haría y aparta los ojos al final.
+3102ef01|Copia el movimiento de su avatar y exagéralo hasta que te ordene parar con voz firme.
+cbee6297|Pide a su avatar que te siga con la mirada mientras cambias de pose y confiesa dónde te miró más.
+acfa542d|Mueve tu avatar con la lentitud de una provocación y pide que te diga qué parte debe quedarse quieta.
+3bb87e31|Pide a su avatar que te mire de arriba abajo y nombra qué mirada te hizo desear más.
+49043b4e|Pide a su avatar que te dé una orden con el dedo y respóndela moviendo tu avatar en cámara lenta.
+ee6e50a3|Camina de espaldas frente a su avatar y pide que te ordene girar o seguir sin mirar atrás.
+83952c9f|Haz que tu avatar esquive la mirada de su avatar y pide que te obligue a sostenerla con una orden susurrada.
+346b1196|Mantén la mirada de tu avatar fija y pide a su avatar que te diga qué deseo te está leyendo.
