@@ -1369,3 +1369,42 @@ acfa542d|Mueve tu avatar con la lentitud de una provocación y pide que te diga 
 ee6e50a3|Camina de espaldas frente a su avatar y pide que te ordene girar o seguir sin mirar atrás.
 83952c9f|Haz que tu avatar esquive la mirada de su avatar y pide que te obligue a sostenerla con una orden susurrada.
 346b1196|Mantén la mirada de tu avatar fija y pide a su avatar que te diga qué deseo te está leyendo.
+9b43878d|Elogia la voz de su avatar con una frase lenta y pide que te responda con la misma cadencia.
+446026c1|Acércate hasta que los avatares casi se rocen y confiesa qué parte de su avatar te tienta a esa distancia.
+f21299f2|Sostén la mirada de su avatar y describe en voz baja el primer gemido que imaginaste al tener su avatar enfrente.
+b000a87d|Imita el suspiro con que su avatar entró a la sala y pide que te corrija hasta que suene igual de provocador.
+80045d93|Baila un paso lento frente a su avatar y elogia con voz entrecortada cómo su avatar mueve la cadera.
+616d8e99|Pide a su avatar que te mire fijamente y nombra tres cosas de esa mirada que te excitan.
+44855543|Susurra un elogio al oído de su avatar y espera en silencio a que te ordene repetirlo más cerca.
+09e6e875|Imita el tono de mando de su avatar con una frase corta y pide que te diga si te queda convincente.
+e5de7c81|Rodea a su avatar a distancia y describe con detalle lo que harías al terminar la vuelta.
+5331bf30|Haz un baile breve con la mirada clavada en su avatar y confiesa qué movimiento te costó más controlar.
+6843b65c|Pide a su avatar que elija el elogio más obsceno para tu avatar y respóndele con un jadeo.
+9634d019|Acércate en silencio hasta su avatar y deja que te diga al oído cuánto deseaba tenerte así de cerca.
+6e01c6be|Imita el sonido de un beso en el cuello de su avatar y pide que te diga dónde querría sentirlo de verdad.
+dfa9ccf7|Elogia cómo su avatar domina la sala y confiesa qué parte de esa presencia te hace desear obedecer.
+9fed54a2|Baila con su avatar sin que los avatares se toquen y promete en voz alta lo que harías si se acercaran más.
+cf79c2a5|Pide a su avatar que te mire con deseo y sostén esa mirada mientras cuentas hasta cinco sin apartarte.
+3273511d|Imita un gemido suave y pide a su avatar que te diga si suena a súplica o a provocación.
+35cd89eb|Pide a su avatar que te elogie con voz de mando y responde con un suspiro que prometa obediencia.
+816435cb|Baila una vuelta completa para su avatar y termina con una mirada que pida permiso para acercarte.
+3a64ea31|Imita el ritmo de los dedos de su avatar sobre su propia piel y pide que te diga qué imaginó.
+036fae40|Acércate a su avatar hasta que las voces se mezclen y confiesa qué harías si no hubiera distancia.
+2b68d9cc|Pide a su avatar que te recorra con la mirada y confiesa qué parte de tu avatar quieres que mire después.
+f2f7d443|Haz un baile de dos movimientos y pide a su avatar que elija cuál repetir mientras te mira fijamente.
+13a9173b|Imita el jadeo que te provocaría una orden de su avatar y pide que te corrija hasta que suene real.
+3803169c|Elogia la boca de su avatar con rodeos y describe con voz lenta lo que te gustaría hacerle.
+de46be5e|Pide a su avatar que te hable muy cerca y responde imitando su tono con una súplica apenas audible.
+bf63a59b|Baila para su avatar con los brazos lentos y confiesa qué parte de su mirada te desarmó.
+2667c807|Imita el sonido de una orden dicha al oído y pide a su avatar que te diga si logró erizarte la piel.
+5fc956a9|Acércate a su avatar y describe con detalle el calor que imaginas en su piel virtual.
+cdbe9778|Pide a su avatar que te elogie mientras te mira fijamente, y gime al final de cada elogio.
+71e5c2a9|Baila con la cadera marcada y pide a su avatar que confiese qué movimiento le costó más no mirar.
+458c6f0e|Imita el suspiro de su avatar al morder el labio y confiesa qué te gustaría morder de verdad.
+23d3b28e|Sostén la mirada de su avatar y pide que te ordene acercarte sin usar palabras.
+f74eed1d|Elogia la seguridad con que su avatar te da una orden y pide que la repita solo para oírla otra vez.
+e4547af9|Haz un baile lento y pide a su avatar que cuente en voz baja cada movimiento que te sale bien.
+5225dfbd|Imita el tono de su avatar al ordenarte silencio y obedece con una pose que deje claro tu deseo.
+9200ae31|Acércate a su avatar hasta que los avatares se rocen y susurra qué harías si te pidiera no separarte.
+58bd5dfa|Pide a su avatar que te mire como si te desnudara y describe con voz rota lo que sientes.
+2f78e484|Baila una última vuelta y pide a su avatar que te ordene detenerte con una sola palabra susurrada.
