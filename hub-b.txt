@@ -1,40 +1,40 @@
 L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|No mires atrás, ya es tarde para arrepentirte.
 L|Dame la mano y no me sueltes, ¿eh?
-L|Te atrapé, ahora te toca portarte bien.
-L|Sígueme, que aquí empieza lo bueno.
-L|Ese rincón es nuestro, nadie más entra.
-L|Camina, que me gusta verte obedecer.
-L|No te me aceleres, apenas vamos empezando.
-L|Tranquilo, solo quiero conocerte mejor.
-L|Te tengo justo donde quería, ¿lo notaste?
-L|Vamos, que la curiosidad te va a matar.
-L|No te sueltes, no vaya a ser que te pierdas.
-L|Te llevo a un lugar donde solo yo mando.
-L|Esa carita de nervios me encanta.
-L|Da un pasito más, no pasa nada.
-L|Sí, así, pegadito a mí.
-L|No hay vuelta atrás, ya estás en mi juego.
-L|Deja de resistirte, se te ve mejor rendido.
-L|Ven, que te voy a contar un secreto.
-L|Ya llegamos, ahora sí, a solas tú y yo.
-E|Así me gusta, sin prisa.
-E|¿Ves? No era tan difícil obedecer.
-E|Me encanta cuando te pones rojo.
-E|Aquí nadie nos ve, puedes relajarte.
-E|No dejes de mirarme, me gusta.
-E|Te dije que iba a atraparte, ¿verdad?
-E|¿Y ahora qué vas a hacer sin escapatoria?
-E|Me gusta cómo tiemblas, no lo niegues.
-E|Estás en mis manos, y me gusta.
-E|No te muevas, solo quiero verte.
-E|Qué obediente te pusiste de repente.
-E|Ese nerviosismo te queda muy bien.
-E|Voy a tomarme mi tiempo contigo.
-E|No hay prisa, aquí mando yo.
-E|Me debes una, y la voy a cobrar.
-E|Tan calladito, así te prefiero.
+L|Ese rincón está libre y tú ya eres mío.
+L|No mires atrás, que te vas a distraer.
+L|Camina tranquilo, solo quiero hablar a solas.
+L|Te llevo aparte porque me caes bien. Mucho.
+L|Allá atrás se escucha mejor lo que quiero decirte.
+L|¿Ves ese rincón? Es nuestro por un rato.
+L|Sígueme y no hagas preguntas incómodas.
+L|Con esa cara, cualquiera te llevaría a un rincón.
+L|No te asustes, solo voy a susurrarte algo.
+L|Tú y yo tenemos que hablar sin testigos.
+L|Ese rincón tiene tu nombre escrito.
+L|Ven, que afuera hay demasiado ruido.
+L|Me gusta cómo te pones cuando te tomo la mano.
+L|No te me escapes, que me gusta la persecución.
+L|Ya llegamos. Ahora sí, mírame a los ojos.
+L|Un paso más y estás justo donde quiero.
+L|No pongas esa cara de inocente conmigo.
+L|Te traje aquí porque me debes una confesión.
+E|Así me gusta, sin prisa y sin testigos.
+E|No te pongas nervioso, solo quiero mirarte.
 E|Sabía que ibas a caer en mi trampa.
-E|Te tengo, y no pienso soltarte.
-E|Dime que sí, que se te nota en la cara.
-E|Quédate quietecito, que esto apenas empieza.
+E|Te queda esa cara de sorpresa.
+E|Aquí nadie nos ve, así que relájate.
+E|Me encanta tenerte tan cerca.
+E|No mires la salida, mírame a mí.
+E|¿Y ahora quién persigue a quién?
+E|Te atrapé y pienso disfrutarlo.
+E|No digas nada, solo escúchame.
+E|Eres más fácil de atrapar de lo que creí.
+E|Me gusta cuando te pones rojo.
+E|Tranquilo, no voy a contarle a nadie.
+E|Podríamos quedarnos aquí un buen rato.
+E|No te sueltes, que apenas empiezo.
+E|Tienes una carita que da ganas de burlarme.
+E|Si te portas bien, te dejo ir después.
+E|Me debes una respuesta y la quiero aquí.
+E|No te hagas el fuerte, que ya te tengo.
+E|Quédate quietecito y déjame admirarte.
