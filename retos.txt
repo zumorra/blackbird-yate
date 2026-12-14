@@ -1,45 +1,3 @@
-e624daf9|Invita a su avatar a bailar y, al terminar, confiesa qué parte de su avatar te tentó más.
-86ecf78a|Adopta una pose provocativa y pide a su avatar que te diga cuánto tiempo debes mantenerla.
-d151abb1|Pide a su avatar que te enseñe un paso de baile y ejecútalo con un gemido al final de cada vuelta.
-0f0591ea|Pide a su avatar que te dicte una pose contando hasta tres y cambia de postura solo al llegar al tres.
-96e2aaad|Cuando su avatar cuente hasta dos, adopta una pose provocativa y no te muevas hasta que cuente el resto.
-40faf915|Pide a su avatar que te asigne una pose para cada ronda y cúmplela hasta que te ordene cambiar.
-2a70b602|Haz que tu avatar mantenga una pose de sumisión mientras su avatar te describe la siguiente sin tocarte.
-b12768d9|Pide a su avatar que te señale con la mirada una parte de tu avatar y muéstrala sin decir palabra.
-3fb0c6ff|Posa tu avatar con la espalda arqueada y pide a su avatar que te diga cuánto resistes así.
-32b9cf1f|Adopta la pose más descarada que puedas y pide a su avatar que te la cambie por otra más exigente.
-3b472da3|Pide a su avatar que te ponga una pose exigente y quédate así hasta que suene el siguiente disparo.
-18596bf4|Pide a su avatar que te imponga una pose y confiesa qué parte de tu avatar queda expuesta a su mirada.
-d10322d6|Pide a su avatar que te indique con la mirada qué pose quiere y cúmplela en silencio.
-1595379b|Baja la voz hasta que su avatar tenga que acercarse y confiesa qué pose te gustaría que te impusiera.
-53e1005a|Pide a su avatar que te hable con voz de mando y responde solo con un susurro que prometa obediencia.
-073bce89|Cuenta al oído de su avatar tres formas de dominarte con la voz y pide que elija una para probarla.
-6d71e7ff|Habla muy despacio sobre lo que te excita de su avatar y pide que te mande callar con una orden.
-3842c431|Pide a su avatar que te diga al oído una sola palabra y guárdala hasta que te ordene decirla.
-8ee7c218|Pide a su avatar que te dé una orden con un tono nuevo y obedécela sin pedir explicaciones.
-edb4f413|Describe al oído de su avatar una orden que te cueste obedecer y pide que te la repita con calma.
-7ebd6283|Pide a su avatar que te dé una orden con la voz más neutra y descubre qué palabra la delata.
-0f09bbdb|Pide a su avatar que te diga qué volumen de voz te hace obedecer y habla así hasta que te mande parar.
-f96b7ef1|Pide a su avatar que te mande callar con una voz distinta y obedece con una pose que hable por ti.
-194ca10a|Propón que su avatar sea una autoridad que te revise la pose y empieza respondiendo con la voz de sumisión.
-f89635f8|Pide a su avatar que invente una norma para la partida y empieza a romperla con una pose lenta.
-0c39200d|Propón una escena donde su avatar es tu superior y tú debes ganarte una orden con una pose.
-dc1c2538|Pide a su avatar que finja leer tu deseo y responde con una pose que lo confirme sin palabras.
-680d5f17|Pide a su avatar que te asigne una identidad para la partida y preséntate con una pose que la contradiga.
-b5eb8b76|Empieza un rol donde tú intentas dominar y su avatar te corrige con una sola orden hasta que aceptes la derrota.
-842c6aaf|Pide a su avatar que te ponga a prueba con una orden ambigua y responde con la pose que creas correcta.
-d18f261b|Interpreta una escena donde su avatar te da una orden difícil y negóciala con susurros hasta ceder.
-3ccd854f|Pide a su avatar que te enseñe una seña de sumisión y úsala en silencio para pedir permiso.
-29500e28|Haz que su avatar te describa como un personaje obediente y empieza a actuar con una mirada de sumisión.
-56d730ea|Pide a su avatar que te guíe con la mirada por la sala y sigue sus ojos como si fueran órdenes.
-dd8b6a64|Pide a su avatar que te rete a mantener la mirada mientras describe lo que te haría y aparta los ojos al final.
-3102ef01|Copia el movimiento de su avatar y exagéralo hasta que te ordene parar con voz firme.
-cbee6297|Pide a su avatar que te siga con la mirada mientras cambias de pose y confiesa dónde te miró más.
-acfa542d|Mueve tu avatar con la lentitud de una provocación y pide que te diga qué parte debe quedarse quieta.
-3bb87e31|Pide a su avatar que te mire de arriba abajo y nombra qué mirada te hizo desear más.
-49043b4e|Pide a su avatar que te dé una orden con el dedo y respóndela moviendo tu avatar en cámara lenta.
-ee6e50a3|Camina de espaldas frente a su avatar y pide que te ordene girar o seguir sin mirar atrás.
-83952c9f|Haz que tu avatar esquive la mirada de su avatar y pide que te obligue a sostenerla con una orden susurrada.
 346b1196|Mantén la mirada de tu avatar fija y pide a su avatar que te diga qué deseo te está leyendo.
 9b43878d|Elogia la voz de su avatar con una frase lenta y pide que te responda con la misma cadencia.
 446026c1|Acércate hasta que los avatares casi se rocen y confiesa qué parte de su avatar te tienta a esa distancia.
@@ -118,3 +76,45 @@ f94c51fe|Pide a su avatar que te dé una orden y pregúntale si prefiere verte d
 1a9d7558|Imita un ronroneo de gusto después de una orden de su avatar y pregúntale si suena bien.
 fe6aa1ef|Imita un tarareo lento y pide a su avatar que lo use como señal para darte una orden.
 fe08e970|Imita la respiración entrecortada de su avatar y pide que te diga qué la provocó.
+f19c7aa5|Pide a su avatar un apodo que solo use cuando quiera verte obedecer y repítelo con voz sumisa.
+ff616e2b|Inventa un apodo para su avatar que imponga y pronúncialo mientras tu avatar se arrodilla.
+595bc612|Pide a su avatar que te ponga un apodo y gime al escucharlo como si fuera una orden.
+369c2cbe|Repite el apodo que te dio su avatar con voz quebrada y pide que corrija tu entonación.
+301603ab|Pide a su avatar que cambie tu apodo por uno más provocador y actúa como si te dominara.
+b66c1d87|Susurra al oído de su avatar un apodo que te excite y pide que decida si lo mereces.
+9ab3d9f6|Pide a su avatar que cambie el apodo cariñoso por uno que imponga respeto y obedece al oírlo.
+885fc7bd|Pide a su avatar que te bautice con un apodo al oído y responde con un jadeo de aceptación.
+af798fd1|Di el apodo de su avatar con voz de súplica y pide que te haga repetirlo hasta sonar convincente.
+8954687e|Pide a su avatar que invente un apodo para tu avatar y úsalo solo cuando quieras provocar.
+a5b19929|Pide a su avatar que ajuste una prenda frente a ti y describe en voz baja qué te provoca.
+a86b0925|Pide a su avatar que se suba una manga muy lento y confiesa qué harías para bajarla con los dientes.
+9a7569ff|Pide a su avatar que se desabroche una prenda virtual y confiesa qué te provoca ver ese gesto.
+ca265569|Pide a su avatar que se ponga una prenda que marque su cintura y gime al ver cómo se ajusta.
+2ef36a69|Pide a su avatar que te deje elegir una prenda virtual y describe cómo se la quitarías con la mirada.
+18f4ef33|Recorre con la mirada la ropa de su avatar y pide que confiese qué prenda de tu avatar imagina en el suelo.
+b3f1bce4|Pide a su avatar que se quite un accesorio muy despacio y suspira cuando lo deje caer.
+57185088|Pide a su avatar que juegue con el cuello de su prenda y confiesa qué te hace desear acercarte.
+e2e63fc1|Pide a su avatar que te muestre cómo se pone una prenda y describe con voz ronca lo que imaginas.
+cb5933f7|Pide a su avatar que te ordene bajarle una prenda virtual y obedece muy lento sin dejar de mirar.
+6444ad76|Pide a su avatar que adivine la fantasía que te hace gemir y confiesa un detalle por cada intento fallido.
+777181cb|Pide a su avatar que te cuente una fantasía y elige el papel que tomarías para provocar.
+e7d48e92|Confiesa a su avatar una fantasía que te da vergüenza y pide que la use para provocarte en la sala.
+7a0c3892|Pide a su avatar que te asigne un papel en su fantasía y adopta una pose que resulte provocadora.
+f52bec5e|Cuéntale a su avatar una fantasía con ropa y pide que elija qué prenda virtual sobra en la escena.
+9f314bad|Pide a su avatar que describa una fantasía donde tú obedeces y responde con un suspiro largo.
+99179338|Pide a su avatar que cuente la fantasía que no se atreve a decir y promete cumplirla en la sala.
+04ff2c3d|Confiesa a su avatar una fantasía que solo dirías al oído y pide que te obligue a repetirla más alto.
+bc4b468b|Pide a su avatar que invente una fantasía con las voces mezcladas y jadea con el final que prefieras.
+ed29b002|Acerca tu avatar hasta que las miradas se crucen y pide que te diga cuándo sientes que cedes.
+27956982|Sostén la mirada de su avatar mientras tu avatar se inclina y confiesa qué te cuesta no acercarte.
+de6324bb|Pide a su avatar que mantenga la mirada mientras describes la pose de su avatar que más te excita.
+8437b4b2|Pide a su avatar que te sostenga la mirada mientras retrocedes y confiesa cuánto deseas volver.
+0d6b63ee|Pide a su avatar que describa el espacio entre ambos avatares y gime al oír cuánto desea cerrarlo.
+cc0429cd|Pide a su avatar que te diga qué gesto de tu avatar delata tus ganas cuando se acerca.
+0cf10dfd|Pide a su avatar que desvíe la mirada y confiesa qué harías para provocar que te mire otra vez.
+9fbee85b|Pide a su avatar que cierre la distancia sin hablar y responde con una pose que invite a seguir.
+68642a2c|Pide a su avatar que te roce la cara virtual y gime como si pudieras sentirlo de verdad.
+8a71fb5e|Pide a su avatar que te llame con un apodo exigente y responde obedeciendo sin dudar.
+83238559|Confiesa a su avatar una fantasía que te da vergüenza y pide que la convierta en una orden.
+1936638b|Pide a su avatar que te cuente una fantasía nueva y gime en la parte que te haga cerrar los ojos.
+b0a7fc4b|Pide a su avatar que parpadee muy lento y confiesa qué imaginas en esa pausa antes de acercarte.

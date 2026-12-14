@@ -1446,3 +1446,45 @@ f94c51fe|Pide a su avatar que te dé una orden y pregúntale si prefiere verte d
 1a9d7558|Imita un ronroneo de gusto después de una orden de su avatar y pregúntale si suena bien.
 fe6aa1ef|Imita un tarareo lento y pide a su avatar que lo use como señal para darte una orden.
 fe08e970|Imita la respiración entrecortada de su avatar y pide que te diga qué la provocó.
+f19c7aa5|Pide a su avatar un apodo que solo use cuando quiera verte obedecer y repítelo con voz sumisa.
+ff616e2b|Inventa un apodo para su avatar que imponga y pronúncialo mientras tu avatar se arrodilla.
+595bc612|Pide a su avatar que te ponga un apodo y gime al escucharlo como si fuera una orden.
+369c2cbe|Repite el apodo que te dio su avatar con voz quebrada y pide que corrija tu entonación.
+301603ab|Pide a su avatar que cambie tu apodo por uno más provocador y actúa como si te dominara.
+b66c1d87|Susurra al oído de su avatar un apodo que te excite y pide que decida si lo mereces.
+9ab3d9f6|Pide a su avatar que cambie el apodo cariñoso por uno que imponga respeto y obedece al oírlo.
+885fc7bd|Pide a su avatar que te bautice con un apodo al oído y responde con un jadeo de aceptación.
+af798fd1|Di el apodo de su avatar con voz de súplica y pide que te haga repetirlo hasta sonar convincente.
+8954687e|Pide a su avatar que invente un apodo para tu avatar y úsalo solo cuando quieras provocar.
+a5b19929|Pide a su avatar que ajuste una prenda frente a ti y describe en voz baja qué te provoca.
+a86b0925|Pide a su avatar que se suba una manga muy lento y confiesa qué harías para bajarla con los dientes.
+9a7569ff|Pide a su avatar que se desabroche una prenda virtual y confiesa qué te provoca ver ese gesto.
+ca265569|Pide a su avatar que se ponga una prenda que marque su cintura y gime al ver cómo se ajusta.
+2ef36a69|Pide a su avatar que te deje elegir una prenda virtual y describe cómo se la quitarías con la mirada.
+18f4ef33|Recorre con la mirada la ropa de su avatar y pide que confiese qué prenda de tu avatar imagina en el suelo.
+b3f1bce4|Pide a su avatar que se quite un accesorio muy despacio y suspira cuando lo deje caer.
+57185088|Pide a su avatar que juegue con el cuello de su prenda y confiesa qué te hace desear acercarte.
+e2e63fc1|Pide a su avatar que te muestre cómo se pone una prenda y describe con voz ronca lo que imaginas.
+cb5933f7|Pide a su avatar que te ordene bajarle una prenda virtual y obedece muy lento sin dejar de mirar.
+6444ad76|Pide a su avatar que adivine la fantasía que te hace gemir y confiesa un detalle por cada intento fallido.
+777181cb|Pide a su avatar que te cuente una fantasía y elige el papel que tomarías para provocar.
+e7d48e92|Confiesa a su avatar una fantasía que te da vergüenza y pide que la use para provocarte en la sala.
+7a0c3892|Pide a su avatar que te asigne un papel en su fantasía y adopta una pose que resulte provocadora.
+f52bec5e|Cuéntale a su avatar una fantasía con ropa y pide que elija qué prenda virtual sobra en la escena.
+9f314bad|Pide a su avatar que describa una fantasía donde tú obedeces y responde con un suspiro largo.
+99179338|Pide a su avatar que cuente la fantasía que no se atreve a decir y promete cumplirla en la sala.
+04ff2c3d|Confiesa a su avatar una fantasía que solo dirías al oído y pide que te obligue a repetirla más alto.
+bc4b468b|Pide a su avatar que invente una fantasía con las voces mezcladas y jadea con el final que prefieras.
+ed29b002|Acerca tu avatar hasta que las miradas se crucen y pide que te diga cuándo sientes que cedes.
+27956982|Sostén la mirada de su avatar mientras tu avatar se inclina y confiesa qué te cuesta no acercarte.
+de6324bb|Pide a su avatar que mantenga la mirada mientras describes la pose de su avatar que más te excita.
+8437b4b2|Pide a su avatar que te sostenga la mirada mientras retrocedes y confiesa cuánto deseas volver.
+0d6b63ee|Pide a su avatar que describa el espacio entre ambos avatares y gime al oír cuánto desea cerrarlo.
+cc0429cd|Pide a su avatar que te diga qué gesto de tu avatar delata tus ganas cuando se acerca.
+0cf10dfd|Pide a su avatar que desvíe la mirada y confiesa qué harías para provocar que te mire otra vez.
+9fbee85b|Pide a su avatar que cierre la distancia sin hablar y responde con una pose que invite a seguir.
+68642a2c|Pide a su avatar que te roce la cara virtual y gime como si pudieras sentirlo de verdad.
+8a71fb5e|Pide a su avatar que te llame con un apodo exigente y responde obedeciendo sin dudar.
+83238559|Confiesa a su avatar una fantasía que te da vergüenza y pide que la convierta en una orden.
+1936638b|Pide a su avatar que te cuente una fantasía nueva y gime en la parte que te haga cerrar los ojos.
+b0a7fc4b|Pide a su avatar que parpadee muy lento y confiesa qué imaginas en esa pausa antes de acercarte.
