@@ -1,39 +1,40 @@
 L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano y no me sueltes, no te vayas a arrepentir.
-L|Por aquí, que ya me cansé de compartirte con todos.
-L|Sígueme, que este lugar es solo para los valientes.
-L|Nada de excusas, te llevo yo y punto.
-L|Te encontré, ahora eres mío hasta que yo diga.
-L|Caminito, no mires atrás, no hay salida.
-L|Qué lentitud, ¿quieres que te cargue yo?
-L|Al rincón del fondo, ahí se habla bajito.
-L|No te pongas nervioso, solo vamos a platicar.
-L|Me gusta cómo corres, pero me gustas más quietecito.
-L|Agarra fuerte mi mano, no quiero que te pierdas.
-L|Ya te atrapé, ahora sígueme sin chistar.
-L|Tú y yo, a solas, lejos de los mirones.
-L|No te me escondas, que ya sé dónde te metes.
-L|Por acá, mi valiente, que se te ve muy confiado.
-L|Camina más pegadito, no muerdo... mucho.
-L|Ese rincón es nuestro, no dejes que lo ocupen.
-L|Tranquilo, solo quiero tenerte un ratito a solas.
-E|Así me gusta, sin prisa y mirándome a los ojos.
-E|Ya que estamos solos, dime qué te trajo hasta aquí.
-E|No te pongas rojo, que se te ve mejor así.
-E|Me encanta cuando no sabes dónde meter las manos.
-E|Sabía que ibas a caer, siempre caen conmigo.
-E|Aquí nadie nos escucha, así que habla sin miedo.
-E|No te alejes, que apenas empezamos a jugar.
-E|Te ves tan serio, ¿te estoy poniendo nervioso?
-E|Dime la verdad, ¿me buscabas o te buscaba yo?
-E|No te creas tan listo, yo decidí que vinieras.
-E|Qué calladito, ¿te comí la lengua?
-E|Me gusta tenerte cerca, se siente rico.
-E|Si te portas bien, te dejo quedarte otro rato.
-E|Te estás mordiendo el labio, no disimules.
-E|Uy, qué rápido se te acelera el corazón.
-E|No me culpes, tú entraste al juego solito.
-E|Quédate quieto, que quiero verte bien la cara.
-E|Sabes que podrías irte, pero no lo haces.
-E|Me encanta ganar, y contigo es muy fácil.
-E|Prométeme que vas a volver a que te atrape.
+L|Dame la mano y no me hagas esperar, ¿sale?
+L|Te atrapé, ahora me toca llevarte a mi lugarcito.
+L|Por aquí, que la curiosidad se te nota en la cara.
+L|No te sueltes, que este rincón es solo para dos.
+L|Camina despacio, quiero disfrutar el camino contigo.
+L|Deja de mirar atrás, el juego ya lo gané yo.
+L|Sígueme y te prometo que no te vas a arrepentir.
+L|Ese rincón está libre, y tú también, ¿no?
+L|Te llevo yo, que a mí sí me gusta mandar.
+L|Agarra bien mi mano, no quiero que te pierdas.
+L|Ya que te tengo, vamos a platicar sin testigos.
+L|Por acá, el ruido no deja escuchar mis secretos.
+L|No pongas esa cara, solo vamos a estar a solas.
+L|Te encontré, te atrapé y ahora te llevo conmigo.
+L|Vamos, que el mejor escondite lo guardo para ti.
+L|Tú y yo tenemos algo pendiente en ese rincón.
+L|Sí, yo mando; tú solo sígueme y sonríe.
+L|Quietecito, que te estoy llevando a mi territorio.
+L|Última oportunidad para escaparte, ¿la tomas?
+E|Así me gusta, sin prisa y bien cerquita de mí.
+E|No estés nervioso, que me estás dando ternura.
+E|Mírame, que mis ojos no muerden, solo avisan.
+E|Te tengo a solas y no pienso soltarte tan pronto.
+E|¿Ves qué fácil fue caer en mi trampa?
+E|Respira, que apenas empieza lo bueno de la noche.
+E|Me gusta cuando te pones rojo, se te nota rico.
+E|Aquí nadie nos oye, así que di lo que callas.
+E|No te hagas el duro, que ya te agarré el ritmo.
+E|Susúrrale algo bonito y te dejo ir, ¿o no quieres?
+E|Eres más distraído de lo que pensé, me encanta.
+E|Quédate quieto, que quiero verte de cerca un rato.
+E|Te atrapé, ahora me debes una confesión.
+E|No mires a los lados, aquí estoy yo y basta.
+E|Hueles rico, te lo juro, hasta se me antoja morderte.
+E|Tranquilo, que yo sé muy bien hasta dónde llevar esto.
+E|Me gusta ganar, pero contigo se siente mejor.
+E|¿A poco creías que no te iba a encontrar?
+E|Pórtate bien y te dejo quedarte un ratito más.
+E|Dime algo coqueto, que me estoy portando paciente.
