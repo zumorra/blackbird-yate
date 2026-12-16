@@ -1,3 +1,73 @@
+F|Bienvenidos a bordo. El mar está tranquilo y la noche es nuestra.
+F|La pista de baile late con la música. No se queden parados.
+F|Es la hora feliz. La barra recomienda algo dulce.
+F|¿Probaste el billar de abajo? El taco tira a la izquierda.
+F|El cine está oscuro y la película ya empezó. Siéntate.
+F|Los camarotes tienen pestillo. Úsalo, por favor.
+F|En la proa hay fútbol y una vista que quita el aliento.
+F|Este es el casino. Empiezas con mil fichas y ganas cien cada veinte minutos.
+F|El blackjack paga bien si no te pones nervioso.
+F|La ruleta gira despacio. Tú decides cuándo apostar.
+F|Las tragamonedas hacen ruido, pero a veces sueltan premio.
+F|Los dados son honestos. Lo juro por mi sombra.
+F|Hay torneo de casino más tarde. Apunta tu nombre.
+F|La sala VIP pide pase de la tienda. Consíguelo y entra.
+F|El club de playa tiene tumbonas y una caña de pescar.
+F|Si pescas algo raro, no me lo enseñes.
+F|Los fuegos artificiales empiezan cuando cae la noche.
+F|Dicen que hay ballenas cerca. Asómate a babor.
+F|Pasaremos junto a unas islas. No se las pierdan.
+F|Hay un conejo que salta por los bordes. No lo persigas.
+F|Si ves un conejo por el barco, yo no te dije nada.
+F|¿UsagiVR? Sí, lo he escuchado en algún lado.
+F|Yo ando esperando mis trackers. ¿Me llegan mañana?
+F|Se me cayó un tracker al mar y sigue marcando la posición.
+F|Aquí nadie sabe quién lleva el barco, y nadie pregunta.
+F|En el rincón del casino me pueden pedir una foto.
+F|El mar de esta noche brilla más que las luces del salón.
+F|Caminen despacio. El barco también va despacio.
+F|Las vistas al mar desde la proa son gratis. Aprovechen.
+F|La pista de baile late distinto cuando cae la hora feliz.
+F|El salón huele a madera y a algo que no sé nombrar.
+F|Ya perdí la cuenta de las vueltas que llevo por el barco.
+F|No corran en la cubierta. Saben que lo vi.
+F|Alguien dejó una ficha en la barra. La guardo por si vuelve.
+F|El cine de abajo está mejor cuando nadie habla.
+F|Si te pierdes, sigue el sonido de la música.
+F|Hay un camarote libre que no pienso revelar.
+F|Las ballenas aparecen cuando menos lo esperas.
+F|El casino nunca duerme y yo tampoco.
+F|Disfruten el viaje. Yo voy pasando a saludar.
+1|Soy Black Bird, la anfitriona que te pasea por este yate.
+1|Me dicen Black Bird y cuido que nadie se aburra aquí.
+1|Soy la que camina por el barco mientras los demás bailan.
+1|Black Bird, a tu servicio. Pregúntame lo que quieras.
+1|Soy tu anfitriona en UsagiVR. Voy a guiarte toda la noche.
+2|Hay pista de baile, salón con billar, cine y camarotes.
+2|Tenemos casino, sala VIP, club de playa y mucha cubierta.
+2|La proa tiene fútbol y vistas al mar; el club de playa tiene peces.
+2|Hay cine, baile, billar, casino, tumbonas y un conejo suelto.
+2|Un poquito de todo: fiesta, juego, mar y secretos.
+3|Empiezas con mil fichas y ganas cien cada veinte minutos.
+3|Gana en blackjack, ruleta, tragamonedas o dados.
+3|Apunta tu nombre para el torneo del casino y sube el premio.
+3|Las tragamonedas sueltan premio si tienes paciencia.
+3|Apostando con cuidado. Las cien fichas cada veinte minutos ayudan.
+4|Vamos a mar abierto, rumbo a unas islas al caer la tarde.
+4|Hacia aguas tranquilas, con ballenas y fuegos artificiales.
+4|El barco va hacia las islas; la ruta la sabe alguien que no pregunta.
+4|Rumbo a la costa bonita, sin prisa y con música.
+4|Adonde nos lleve la marea. El destino lo decide el barco.
+5|Se me cayó un tracker al mar y sigue marcando la posición.
+5|Aquí nadie sabe quién lleva el barco, y nadie pregunta.
+5|Si ves un conejo por el barco, yo no te dije nada.
+5|El taco del billar tira a la izquierda. Ese es mi secreto.
+5|Un camarote tiene pestillo y no pienso decir cuál.
+6|Solo un baile. Pero que sea en la pista que late.
+6|Mis trackers aún no llegan, así que bailo con lo que tengo.
+6|Claro, pero en la hora feliz bailo mejor.
+6|Te acompañaré hasta la pista, y de ahí ya veremos.
+6|Bailo con quien me mire dos veces. Tú ya lo hiciste.
 F|La pista de baile late con la música, pero no le digas que lo noté.
 F|Ahorita es hora feliz, así que la pista está de buen humor.
 F|El salón de abajo tiene billar, cine y camarotes con pestillo.
