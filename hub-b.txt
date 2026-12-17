@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a interrumpir.
-L|Toma mi mano y no me sueltes, que ya te tengo.
-L|Sígueme, quiero enseñarte algo lejos de miradas.
-L|Camina pegadito a mí, así no te me escapas.
+L|Ven conmigo, que este rincón es solo para nosotros dos.
+L|Toma mi mano y no me sueltes, te voy a llevar lejos.
+L|Ya te atrapé, ahora caminamos juntos sin quejarte.
+L|Sígueme calladito, conozco un lugar sin testigos.
+L|Dame la mano, que ahí atrás nadie nos va a molestar.
+L|Te gané la carrera, y ahora cobro mi premio.
+L|No te me escapes, que ya te tengo de la manita.
+L|Camina despacio, que quiero disfrutar el camino.
 L|Ese rincón está libre, y tú vienes conmigo.
-L|No mires atrás, solo a mí y a donde te llevo.
-L|Dame la mano, que este lugar ya me lo sé de memoria.
-L|Te agarré, ahora me toca llevarte a mi escondite.
-L|Por aquí, mi amor, que allá afuera hay mucha gente.
-L|Ven, que quiero presumirte un lugarcito muy privado.
-L|Agarra fuerte, que voy a caminar despacito por ti.
-L|Ya te atrapé, y ahora te llevo a un lugar más callado.
+L|Agarra fuerte, no quiero que te arrepientas ahora.
+L|Te llevo a un lugar donde solo mando yo, ¿va?
+L|Qué carita de nervios, y apenas vamos empezando.
+L|Por acá, mi niño, que tengo algo que mostrarte.
+L|No mires atrás, que lo interesante está adelante.
+L|Ya sé dónde escondernos, solo falta que confíes.
+L|Tu manita tiembla, pero igual me sigues, ¿verdad?
 L|Este pasillo es perfecto para desaparecer un rato.
-L|Sí, tú y yo, solos, y sin testigos que se metan.
-L|No preguntes, solo ven y confía en tu captora.
-L|Te llevo de la manita, que es lo único que te voy a pedir.
-L|Vuélvete mi sombra, que allá atrás nadie nos ve.
-L|Ese rincón me llama la atención, y tú me llamas más.
-L|Ven, que ya perdiste, y a los perdedores los llevo yo.
-L|Caminito corto, lugar privado, y tú de mi mano.
-E|Así me gusta, solitos y sin que nadie nos oiga.
-E|Mírame cuando te hablo, no te andes escondiendo.
-E|¿Sabes lo que pasa cuando te atrapo? Lo vas a descubrir.
-E|Tan callado te pones, y apenas empiezo.
-E|Respira, mi amor, que apenas soy yo la que manda.
-E|Aquí nadie nos ve, así que relájate y disfruta.
-E|Te dije que ibas a caer, y mira dónde estás.
-E|Me gusta cuando te pones nervioso, se te nota bonito.
-E|No me mires así, que me dan ganas de quedarme más.
-E|Todo este rato lo llevo esperando para mí sola.
-E|Ven acá, que quiero decirte algo al oído.
-E|Si te portas bien, te prometo una sorpresa.
-E|No hay prisa, que la noche es larga para los dos.
-E|Te tengo acorralado y ni siquiera has dicho nada.
-E|Así que este era tu plan, dejarte atrapar por mí.
-E|Habla bajito, que tu voz me gusta demasiado.
-E|Cierra los ojos un segundo, confía en mí.
-E|Podrías resistirte más, pero se nota que te gusta.
-E|Lo que empieza en un rincón no tiene por qué terminar.
-E|Me quedo contigo aunque el juego ya haya terminado.
+L|Te atrapé, te tomé y ahora te llevo a mi rincón.
+L|Quietecito, que la que manda aquí soy yo.
+L|Ven, que ya me cansé de compartirte con todos.
+E|Así me gusta, sin prisa y sin testigos.
+E|Mírame a los ojos cuando te hable, ¿sí?
+E|Hueles rico, y eso me está distrayendo mucho.
+E|Ahora respira despacio, que apenas empiezo a jugar.
+E|Te pones rojo tan bonito que me dan ganas de más.
+E|Shh, calladito, que nadie debe oír lo que sigue.
+E|Sabes que no vas a irte, aunque te lo propongas.
+E|Me gusta tenerte aquí contra la pared, quietecito.
+E|Tu corazón va rapidísimo, ¿qué te pone así?
+E|Si me miras de nuevo así, no respondo por mí.
+E|Qué obediente te ves cuando hablo bajito, mmm.
+E|No te muevas, que quiero verte de cerquita.
+E|Esta noche yo decido, y tú me sigues a mí.
+E|¿Ves lo fácil que es ponerte así con una palabra?
+E|Me encanta cuando te da pena y aun así te quedas.
+E|Te tengo atrapado, y no pienso abrir la jaula.
+E|Trae acá esa carita, que me debes una miradita.
+E|Te dije que era un rincón tranquilo, ¿tranquilo, eh?
+E|Confiesa, te está gustando esto más que a mí.
+E|Prométeme que te acordarás de mí toda la semana.

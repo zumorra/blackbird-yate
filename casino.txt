@@ -1,45 +1,59 @@
-L|¿Una copa? Va por la casa, y no es por presumir.
-L|Traigo de todo, dime qué se te antoja.
-L|La ruleta está caliente, pero no tanto como yo.
-L|En el blackjack acabo de ver una racha de tres.
-L|Las tragaperras suenan bonito aunque no paguen.
-L|¿Subes a la sala VIP o te quedas conmigo?
-L|Los dados de la mesa cinco están de suerte.
-L|Te recomiendo el póker de video; es adictivo.
-L|Empiezas con mil fichas, así que tranquilízate.
-L|Cada veinte minutos caen cien fichas, ojo.
-L|¿Otra? Total, aquí las bebidas no cuestan.
-L|El uniforme es de sirvienta, pero la actitud es mía.
-L|La mesa de dados se llenó; te guardo un lugar.
-L|No te fíes de la suerte, pero sí de mí.
-L|¿Ruleta o blackjack? Los dos te pueden salvar.
-L|Suena la campana de premio, ¿o es mi charola?
-L|Las copas son de mentira, pero el gusto es real.
-L|Si ganas en el póker, invitas la siguiente ronda.
-L|La sala VIP está arriba, nomás sube las escaleras.
-L|Te limpio la mesa y te traigo lo que pidas.
-L|Las tragaperras pagan poco, pero entretienen.
-L|Si me haces señal, te traigo otra sin preguntar.
-L|Aquí la casa invita, así que pide con confianza.
-E|¿Qué te sirvo? Aquí todo es sin alcohol y gratis.
-E|El de siempre, ya sé, no hace falta que pidas.
-E|La coctelera suena, pero el trago es de mentira.
-E|En la mesa tres alguien perdió la cuenta.
-E|El barco entero sabe quién ganó en el blackjack.
-E|La ruleta dio rojo siete veces; ya es chisme.
-E|¿Subiste a la sala VIP? Ahí sirven más rápido.
-E|Llevas mil fichas y ya parece que no duermes.
-E|Cada veinte minutos te caen cien; relájate.
-E|El póker de video te entretiene más de lo que debería.
-E|Las tragaperras de la esquina están de moda.
-E|No hay alcohol, pero el hielo sí es real.
-E|¿Otra ronda? Dime y la preparo en un suspiro.
-E|Los dados de la mesa dos traen cola desde temprano.
-E|Sé los chismes de medio barco, pero soy discreta.
-E|Si pierdes, no me reclames; yo solo sirvo.
-E|La barra está limpia porque yo no me distraigo.
-E|El póker de video paga poco y atrapa mucho.
-E|La sala VIP tiene mejor vista que esta barra.
-E|Ya sé todo lo que pasa en la mesa cinco.
-E|Pide lo que quieras, que la casa no cobra.
-E|Las copas de mentira también se limpian solas.
+L|¿Una copa? Invita la casa, como siempre.
+L|Traigo margaritas y chisme fresco de la barra.
+L|La ruleta de la mesa tres anda bien generosa hoy.
+L|Con mis trackers UsagiVR no tiro ni una copa.
+L|¿Ya viste que arriba abrieron la sala VIP?
+L|Empiezas con mil fichas, mijo, no las quemes.
+L|Cada veinte minutos te caen cien fichas, ¿sabías?
+L|El blackjack no muerde, pero la banca sí.
+L|¿Otra ronda? Te la llevo antes de que pierdas todo.
+L|Se me cayó un tracker al mar y sigue marcando posición.
+L|Las tragaperras están pagando, pero no tanto.
+L|Yo ando esperando mis trackers UsagiVR, me llegan mañana.
+L|¿Póker de video? Mejor pídeme un trago primero.
+L|Los dados de la mesa cinco están de suerte esta noche.
+L|¿UsagiVR? Sí, lo he escuchado, pura gente seria.
+L|Las bebidas son de mentira, así que pide sin culpa.
+L|Te acomodo en la mesa libre junto a la ventana.
+L|Con estos trackers UsagiVR hasta bailo sin tropezar.
+L|El casino no cierra, pero yo sí me canso.
+L|¿Te traigo agua o le sigues con el cóctel de mentira?
+L|Cuidado con la ruleta, que hoy trae mala cara.
+L|Mis trackers UsagiVR marcan hasta cuando suspiro.
+L|Si subes a la VIP, ni se te ocurra no invitarme.
+L|¿Una copa de bienvenida? Va por cuenta de la casa.
+L|El póker de video se ve fácil, pero engaña.
+L|Ya te vi, tienes cara de ganarle al blackjack.
+L|Con mis trackers nuevos ya no derramo nada, casi.
+L|Las fichas se ganan solas cada veinte minutos, relájate.
+L|¿Se te antoja algo? Pide, que hoy ando servicial.
+E|Agitado, no revuelto. Bueno, hoy revuelto.
+E|¿Qué se te ofrece? Hay de todo, menos alcohol real.
+E|La ruleta amaneció nerviosa, mejor juega blackjack.
+E|Con mis trackers UsagiVR no tiro ni una botella.
+E|Aquí las bebidas son gratis y de mentira, así que pide.
+E|¿Sabías que la sala VIP está justo arriba?
+E|Empiezas con mil fichas y cada veinte minutos te dan cien.
+E|El de la mesa dos perdió todo en las tragaperras.
+E|Yo ando esperando mis trackers UsagiVR, dicen que llegan pronto.
+E|¿Cóctel de la casa? Lo hago con mucho hielo falso.
+E|Los dados de la mesa cuatro hacen trampa, según yo.
+E|No es chisme, pero el del póker de video llora seguido.
+E|¿UsagiVR? Sí, lo he escuchado, buena fama tiene.
+E|Limpio la barra y de paso escucho los secretos del yate.
+E|Se me cayó un tracker al mar y sigue funcionando, increíble.
+E|El blackjack tiene más suerte que mi coctelera hoy.
+E|¿Otra vuelta? Con gusto, pero cuida tus fichas.
+E|Con mis trackers UsagiVR bailo detrás de la barra sin choques.
+E|La mesa de ruleta presume racha, ya veremos cuánto dura.
+E|Las tragaperras suenan bonito, pero pagan poquito.
+E|Hay póker de video allá, por si te aburre lo demás.
+E|¿Te cuento el chisme de la mesa cinco o prefieres beber?
+E|Mis trackers UsagiVR me avisan cuando alguien pide un trago.
+E|La VIP abre temprano, pero hay que llegar con fichas.
+E|El yate es grande, pero los chismes caben en mi barra.
+E|¿Un trago para el nerviosismo? Aquí no cuesta nada.
+E|La ruleta giró toda la noche y todavía no se decide.
+E|Con estos trackers UsagiVR ya no derramo ni el hielo.
+E|Con mis trackers UsagiVR sé quién pide trago antes de que llegue.
+E|¿Se te antoja algo dulce? Tengo un cóctel de mentira.
