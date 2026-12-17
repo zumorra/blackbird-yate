@@ -1,59 +1,60 @@
-A|Te atrapé, corredor. Y ni siquiera fue difícil.
-A|Mmm, caíste redondito en mis brazos.
-A|Ya estás aquí, presita. Ahora me toca a mí.
-A|Corriste mucho, pero yo corro más. Bienvenido.
-A|Tranquilo, no muerdo... bueno, casi.
-A|Eso fue lindo. Ahora te quedas conmigo un rato.
-A|Te tengo, travieso. Y no pienso soltarte tan pronto.
-A|Qué rápido te cansaste. Me gusta cuando te rindes.
-A|Atrapado. Y con esa carita, hasta me das ternura.
-A|No hagas berrinche, que esto apenas empieza.
-A|Me gusta cómo te ves cuando pierdes. Muy tierno.
-A|Correteaste bastante, pero la que gana soy yo.
-A|Aquí termina tu huida. Quédate quietito, anda.
-A|Te agarré, lindo. Y ahora sí, sin escapatorias.
-A|Ay, qué rico corretearte. Ya te tengo donde quiero.
-A|No te asustes, solo quiero celebrar mi victoria.
-A|Mírate, todo agitado. Me encanta ese desastre.
-A|Gané yo. Y a los perdedores los consiento... a mi modo.
-A|Ya deja de mirar a los lados, no hay salida.
-A|Te alcancé, corazón. Ahora me debes una disculpa.
-F|Shh, quietecito. Nadie viene a salvarte, ¿eh?
-F|No forcejees tanto, me vas a hacer perder la paciencia.
-F|Ay, qué dramático. Si sabes que te tengo bien agarrado.
-F|Deja de moverte, que así se te ve más bonito.
-F|Mmm, me gusta cuando te resistes. Insiste, a ver.
-F|No te suelto, precioso. Ya es tarde para arrepentirse.
-F|¿En serio crees que puedes ganarme? Qué adorable.
-F|Tranquilo, no te voy a hacer daño. Mucho.
-F|Sigue luchando, que me entretienes un montón.
-F|Otra vez, ¿quieres? Me encanta verte intentar.
-F|No hay prisa, jugador. Aquí nos quedamos un rato.
-F|Pero si estás temblando. ¿De miedo o de emoción?
-F|Te dije que no. Y yo siempre cumplo mis caprichos.
-F|Qué terquedad tan linda. Me gustas así, rebelde.
-F|Grita si quieres, me encanta oírte hacer berrinche.
-F|Cálmate, ya perdiste. Acepta tu premio con dignidad.
-F|Me estás haciendo reír. ¿De verdad intentas soltarte?
-F|Sigue, sigue. Tus esfuerzos me divierten demasiado.
-F|Ay, mi vida, si hasta se te ve lo desesperado.
-F|No te me escapes ahora, que lo interesante apenas empieza.
-P|Quédate ahí un ratito. Te lo ganaste.
-P|Buen intento, pero yo siempre gano. Descansa.
-P|Mírate en el suelo, todo agotado. Qué cuadro.
-P|Te lo advertí, no eras rival para mí.
-P|Ay, qué lindo te ves rendido. Me quedaría mirándote.
-P|No te levantes todavía, que apenas estás recuperando aire.
-P|Buen juego, campeón. La próxima te va mejor... o no.
-P|Te dejé sin fuerzas, ¿verdad? Me encanta mi trabajo.
-P|Ahí te quedas, agotado y todo. Pero qué bonito.
-P|Se acabó por hoy. Aunque admito que me divertí mucho.
-P|Descansa, campeón. Llegaste lejos, para variar.
-P|Quédate en el piso, que te queda bien la derrota.
-P|No te preocupes, siempre puedo darte revancha.
-P|Mmm, así todo cansado me das mucha ternura.
-P|Fue divertido corretearte. Repitamos cuando quieras.
-P|Ya está, no te voy a molestar más... por ahora.
-P|Respira despacio. Te falta el aire y se te nota.
-P|Bien hecho, aguantaste bastante. Pero perdiste igual.
-P|Nos vemos en la próxima huida. Yo te espero.
+A|Te tengo. Corriste bonito, pero no lo suficiente.
+A|Atrapado. Y ni siquiera te esforzaste en serio.
+A|Mmm, qué rico suena tu respiración acelerada.
+A|Llegaste hasta aquí. Ahora eres mío.
+A|No corras más, ya perdiste. Y me encanta.
+A|Caíste redondito. Qué fácil fue encontrarte.
+A|¿Eso fue todo? Esperaba más de ti, campeón.
+A|Tranquilo, ya te alcancé. Ahora empieza lo bueno.
+A|Te avisé que te iba a encontrar. No me creíste.
+A|Mira nada más, temblando y todo. Qué lindo.
+A|Fin del juego. Y el premio eres tú.
+A|Te acorralé. No hay salida, solo yo.
+A|Uy, qué carita de sorpresa. Te gustó, ¿verdad?
+A|Ya te tengo entre mis uñas. Deja de resistirte.
+A|Corriste como liebre, pero caíste como conejo.
+A|Otro atrapado para mi colección. Bienvenido.
+A|Ese jadeo te delata. Disfrutaste la persecución.
+A|No hay dónde esconderse. Siempre te encuentro.
+A|Te di ventaja y aun así te tuve. Piensa en eso.
+A|Agarré al más rápido. O eso creías tú.
+F|Shh, deja de moverte, nadie va a venir a salvarte.
+F|Uy, qué nerviosito. ¿Así te pones siempre?
+F|Más despacito, que no quiero lastimarte.
+F|No, no, no. Quieto. Yo decido cuándo te suelto.
+F|Me gusta cuando forcejeas. Se siente divertido.
+F|¿En serio crees que puedes conmigo? Tierno.
+F|Sigue luchando, que así se te ven mejor las ganas.
+F|Ya, ya. Tranquilo, que no es para tanto.
+F|Te tengo bien firme. Acostúmbrate.
+F|Ese empujón fue adorable. Inténtalo de nuevo.
+F|No te suelto hasta que me digas por favor.
+F|Ay, qué dramático. Solo es un jueguito.
+F|Quédate quietecito y todo será más rico.
+F|Me encanta que te hagas el difícil. Sigue así.
+F|Resistirte solo me da más ganas de quedarme.
+F|¿Ya te cansaste? Qué poquito aguante, mi amor.
+F|No hay escapatoria, chiquito. Ya es tarde.
+F|Deja de temblar, que apenas empezamos.
+F|Cada tirón que das me divierte más.
+F|Tranquilo, que aquí nadie te va a quitar de mí.
+P|Quédate ahí un ratito, te lo ganaste.
+P|Uf, qué bueno estuvo. Descansa, campeón.
+P|Te dejé agotado, ¿verdad? Se nota.
+P|Así me gusta verte. Rendido y mío.
+P|Tómate tu tiempo, yo no tengo prisa.
+P|Quedaste destruido. Y se te ve tan feliz.
+P|Respira, respira. Nadie te está apurando.
+P|Ese suspiro fue mi parte favorita.
+P|Mañana vuelves, ¿va? Ya sé que sí.
+P|Te quedas tirado y ni protestas. Qué bien portas.
+P|Mmm, qué vista tan linda desde aquí arriba.
+P|No te muevas, déjame verte un rato más.
+P|Gané yo. Y tú también, aunque no lo admitas.
+P|Quédate ahí, que todavía no me aburro.
+P|Hasta la próxima, mi presa favorita.
+P|Tan cansado y aun así sonriendo. Te conozco.
+P|Se acabó el juego. Por ahora.
+P|Acuéstate y respira, te lo recomiendo.
+P|Qué bien se siente ganarte. Siempre.
+P|Descansa, que la próxima te va a ir peor.

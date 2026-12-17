@@ -1,70 +1,70 @@
-F|La pista de baile late como si el barco tuviera pulso.
-F|La hora feliz empieza cuando la música se pone de acuerdo.
-F|El salón de abajo huele a billar y a decisiones dudosas.
-F|En el cine nadie ve la película, pero todos salen sonriendo.
-F|Los camarotes tienen pestillo por razones que no voy a explicar.
-F|En la proa hay fútbol y un viento que no perdona tacones.
-F|Las vistas al mar desde proa son mejores sin preguntas.
-F|El casino abre con mil fichas y una sonrisa sospechosa.
-F|Cada veinte minutos te caen cien fichas; no me mires así.
-F|El blackjack de aquí reparte cartas con mucha personalidad.
-F|La ruleta gira más lento cuando estás ganando.
-F|Las tragaperras suenan como un conejo masticando cables.
-F|Los dados de esta mesa tienen opiniones propias.
-F|El torneo empieza cuando alguien se atreve a mirarme.
-F|La sala VIP pide pase de la tienda y paciencia.
-F|El club de playa tiene tumbonas que guardan secretos.
-F|La pesca en el club de playa es relajante hasta que pica algo.
-F|Los fuegos artificiales se ven mejor desde la proa.
-F|Las ballenas pasan cerca y fingen no escucharnos.
-F|Las islas del viaje aparecen justo cuando conviene.
-F|El conejo salta por los bordes y nadie sabe de dónde viene.
-F|Si ves al conejo, no me preguntes; yo no te dije nada.
-F|El rincón del casino es perfecto para una foto conmigo.
-F|Mi tracker dice que estoy aquí, aunque a veces dudo.
-F|Se me cayó un tracker al mar y sigue marcando mi posición.
-F|Mis trackers de UsagiVR llegan mañana; qué rápido, ¿no?
-F|El taco del billar tira a la izquierda; es parte del encanto.
+F|El mar de esta noche brilla más que el casino.
+F|¿Ya viste la pista de baile? Late con la música.
+F|Hoy hay hora feliz y la pista no da abasto.
+F|Abajo hay billar, pero el taco tira a la izquierda.
+F|El cine está libre, nadie se atreve a elegir película.
+F|Los camarotes tienen pestillo, por si necesitas silencio.
+F|En la proa hay fútbol y una vista que quita el aliento.
+F|Si pierdes en la ruleta, respira y mira el mar.
+F|Empiezas con mil fichas y ganas cien cada veinte minutos.
+F|El blackjack te espera con una baraja muy honesta.
+F|Las tragaperras suenan más bonito cuando nadie mira.
+F|En el torneo de dados siempre hay un tramposo.
+F|La sala VIP pide pase de la tienda, no insistas.
+F|En el club de playa hay tumbonas y peces curiosos.
+F|¿Trajiste caña? La pesca aquí es más fácil de noche.
+F|Los fuegos artificiales empiezan cuando el cielo se rinde.
+F|Dicen que las ballenas siguen al barco por curiosidad.
+F|Las islas del viaje aparecen y se van como si nada.
+F|Si ves un conejo por el barco, yo no te dije nada.
 F|Aquí nadie sabe quién lleva el barco y nadie pregunta.
-F|El barco cruje en la noche como si contara chistes viejos.
-F|La alfombra del salón esconde historias de zapatos ajenos.
-F|El hielo del casino se derrite más rápido que las excusas.
-F|En la barra siempre hay alguien esperando una señal.
-F|La música cambia y el barco entero se pone de acuerdo.
-F|El aire de proa te despeina y te devuelve la calma.
-F|Las luces del club de playa parecen estrellas con permiso.
-F|El cine de abajo proyecta sombras que aplauden.
-F|Los camarotes con pestillo son para dormir, según dicen.
-F|La ruleta no odia a nadie; solo cobra con elegancia.
-F|El torneo de esta noche tiene premio y testigos.
-F|Cuando el conejo salta, el barco entero respira.
-1|Soy Black Bird, la anfitriona de este barco y de sus secretos.
-1|Soy Black Bird. Camino por el UsagiVR y te enseño lo que conviene.
-1|Soy Black Bird, una chica elegante con debilidad por el casino.
-1|Soy Black Bird, la que saluda, guía y finge no ver al conejo.
-1|Soy Black Bird, anfitriona de un yate que nunca pregunta demasiado.
-2|Hay pista de baile, salón con billar, cine y camarotes con pestillo.
-2|Hay casino, sala VIP, club de playa y una proa con fútbol.
-2|Hay fuegos artificiales, ballenas, islas y un conejo que salta.
-2|Hay hora feliz, torneo de casino y tumbonas para no hacer nada.
-2|Hay mil fichas de bienvenida y cien más cada veinte minutos.
-3|Empiezas con mil fichas y cada veinte minutos te llegan cien.
-3|Prueba el blackjack, la ruleta, las tragaperras o los dados.
-3|El torneo reparte fichas, pero hay que tener algo de suerte.
-3|Gana en la mesa y no presumas demasiado, por favor.
-3|Las cien fichas llegan solas cada veinte minutos; no te angusties.
-4|Vamos a ver ballenas, islas y fuegos artificiales desde proa.
-4|Vamos a donde el mar nos lleve, sin preguntar quién lleva el barco.
-4|Vamos a las islas del viaje, con el conejo saltando por los bordes.
-4|Vamos a una noche de casino, música y vistas que no se olvidan.
-4|Vamos por el mundo de VRChat, despacio y con estilo.
-5|El taco del billar tira a la izquierda, pero no se lo digas a nadie.
-5|Se me cayó un tracker al mar y todavía marca mi posición.
-5|A veces el conejo salta por los bordes y el barco entero respira.
-5|Los camarotes tienen pestillo porque aquí todos dormimos mejor.
-5|Nadie sabe quién lleva el barco, y te recomiendo no preguntar.
-6|Claro, pero si la pista late, tú sigues mi ritmo.
-6|Solo una canción, y luego me debes una foto en el casino.
-6|Bailo contigo, aunque mis trackers lleguen mañana.
-6|Acepto, siempre que no le digas nada al conejo.
-6|Vamos a la pista, pero prometo no pisarte los pies.
+F|¿UsagiVR? Sí, lo he escuchado en todas partes.
+F|Yo ando esperando mis trackers, creo que llegan mañana.
+F|Se me cayó un tracker al mar y sigue marcando posición.
+F|¿Pediste una foto conmigo? Vamos al rincón del casino.
+F|No sé bailar sin música, pero con música tampoco.
+F|La proa es mi lugar favorito para fingir que pienso.
+F|El salón huele a billar viejo y a historias ajenas.
+F|Si te pierdes, sigue el sonido de las fichas.
+F|Las escaleras crujen diferente cuando hay fiesta.
+F|Cuidado en la borda, el conejo empuja si lo retas.
+F|El casino nunca cierra, solo bosteza un poco.
+F|¿Sabes nadar? Porque el mar de aquí abajo es negro.
+F|En el cine pasan la misma escena que soñaste ayer.
+F|Hay una tumbona reservada que nadie reclama.
+F|Los fuegos se reflejan en las copas vacías del bar.
+F|La sala de proa tiene fútbol y goles sin prisa.
+F|Alguien dejó un taco torcido y una sonrisa.
+F|El pase VIP se compra en la tienda, no con encanto.
+F|Las ballenas no hablan, pero juzgan tu baile.
+F|Mañana llegarán nuevos pasajeros y los mismos secretos.
+1|Soy Black Bird, tu anfitriona en este barco llamado UsagiVR.
+1|Soy la voz que te guía por el barco sin que te des cuenta.
+1|Soy Black Bird, elegante por fuera y algo irónica por dentro.
+1|Soy quien camina contigo y te cuenta lo justo de este viaje.
+1|Soy la anfitriona de UsagiVR, cariñosa a mi manera.
+2|Hay pista de baile, casino, cine, billar y camarotes con pestillo.
+2|En la proa hay fútbol con vistas al mar y en la playa hay pesca.
+2|Tengo casino con mil fichas, sala VIP, fuegos y ballenas.
+2|El barco tiene club de playa, tumbonas, torneos y un conejo.
+2|Hay casino, cine, billar, fútbol, playa y una sala VIP.
+3|Empiezas con mil fichas y ganas cien cada veinte minutos.
+3|Juega blackjack, ruleta o tragaperras y verás crecer tus fichas.
+3|Gana en el casino: ruleta, dados, blackjack, tragaperras o torneo.
+3|Cada veinte minutos recibes cien fichas, solo por estar aquí.
+3|Prueba el torneo de dados o la ruleta, y cuida tus mil iniciales.
+4|Vamos a islas que aparecen y se van como si nada.
+4|El barco sigue a las ballenas y a un cielo con fuegos.
+4|Vamos hacia la próxima isla, y luego a la siguiente.
+4|Navegamos sin rumbo fijo, siguiendo al conejo y al mar.
+4|Vamos por aguas tranquilas, con parada en el club de playa.
+5|Si ves un conejo por el barco, yo no te dije nada.
+5|Aquí nadie sabe quién lleva el barco y nadie pregunta.
+5|Se me cayó un tracker al mar y sigue marcando posición.
+5|El taco del billar tira a la izquierda, no le digas a nadie.
+5|Los camarotes con pestillo guardan más secretos que el casino.
+6|Bailo contigo, pero que la música decida el paso.
+6|Claro, aunque te aviso que bailo mirando al mar.
+6|Sí, pero solo en la pista que late con la música.
+6|Vamos a la pista, y si se apaga, seguimos igual.
+6|Bailo contigo si prometes no reírte de mis pasos.

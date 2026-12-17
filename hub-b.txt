@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde no nos interrumpan.
-L|Toma mi mano y no me sueltes, ¿me oyes?
-L|Camina despacio, quiero que sientas la tensión.
-L|No mires atrás, ya nadie nos va a seguir.
-L|Esta puerta solo se abre para quien se deja llevar.
-L|Te gusta que te manden, ¿verdad? Vamos.
-L|Yo conozco el lugar perfecto, sígueme sin chistar.
-L|Cierra la boca y dame la mano, anda.
-L|¿Ves ese rincón? Ahí se cumplen los caprichos.
-L|Primero yo paso, luego tú, pero sin soltarme.
-L|Te tomo de la mano porque eres mío por ahora.
-L|Nadie te va a rescatar, así que disfruta el paseo.
-L|Allá no hay testigos, solo tú y mis ocurrencias.
-L|Vamos, no seas tímido, el rincón es seguro.
-L|Si te suelto te pierdes, así que no me sueltes.
-L|Te llevo yo, que tengo ganas de jugar contigo.
-L|Camina con calma, ya te dije que mando yo.
-L|Ese rinconcito es nuestro, no lo comparto con nadie.
-L|No hay cámaras allá, solo mi voz y tu paciencia.
-L|Dame la mano y sígueme, que el juego apenas empieza.
-E|Así me gusta, sin prisa y con la mirada baja.
-E|Mmm, llegaste hasta acá, qué valiente te ves.
-E|¿Y ahora quién te salva de mí? Nadie, corazón.
-E|Me gusta cómo se te acelera la respiración.
-E|No te pongas nervioso, solo quiero divertirme.
-E|Tan callado ahora y hace rato bien valiente.
-E|Mírame a los ojos, a ver si puedes sostenerlo.
-E|Tengo planes para ti y todos incluyen obedecer.
-E|Qué rico es tenerte acá cerquita y sin testigos.
-E|Shhh, no hables, déjame admirar la vista.
-E|Sabía que ibas a caer, era cuestión de tiempo.
-E|Te tiemblan las manos, ¿ya te estoy poniendo nervioso?
-E|Tranquilo, nada más es un juego entre nosotros.
-E|Me encanta cuando te pones rojo sin que te toque.
-E|Aquí mando yo, y tú obedeces con gusto.
-E|No me mires así o me voy a emocionar más.
-E|Quédate quieto y disfruta que te dedique tiempo.
-E|Hace tiempo quería tenerte solito para mí.
-E|Prométeme que vas a recordar cada palabra mía.
-E|Este secreto se queda entre tú y yo, ¿sale?
+L|Ven conmigo, conozco un rincón donde nadie nos va a interrumpir.
+L|Toma mi mano y no me sueltes, que ya te tengo.
+L|Sígueme, quiero enseñarte algo lejos de miradas.
+L|Camina pegadito a mí, así no te me escapas.
+L|Ese rincón está libre, y tú vienes conmigo.
+L|No mires atrás, solo a mí y a donde te llevo.
+L|Dame la mano, que este lugar ya me lo sé de memoria.
+L|Te agarré, ahora me toca llevarte a mi escondite.
+L|Por aquí, mi amor, que allá afuera hay mucha gente.
+L|Ven, que quiero presumirte un lugarcito muy privado.
+L|Agarra fuerte, que voy a caminar despacito por ti.
+L|Ya te atrapé, y ahora te llevo a un lugar más callado.
+L|Este pasillo es perfecto para desaparecer un rato.
+L|Sí, tú y yo, solos, y sin testigos que se metan.
+L|No preguntes, solo ven y confía en tu captora.
+L|Te llevo de la manita, que es lo único que te voy a pedir.
+L|Vuélvete mi sombra, que allá atrás nadie nos ve.
+L|Ese rincón me llama la atención, y tú me llamas más.
+L|Ven, que ya perdiste, y a los perdedores los llevo yo.
+L|Caminito corto, lugar privado, y tú de mi mano.
+E|Así me gusta, solitos y sin que nadie nos oiga.
+E|Mírame cuando te hablo, no te andes escondiendo.
+E|¿Sabes lo que pasa cuando te atrapo? Lo vas a descubrir.
+E|Tan callado te pones, y apenas empiezo.
+E|Respira, mi amor, que apenas soy yo la que manda.
+E|Aquí nadie nos ve, así que relájate y disfruta.
+E|Te dije que ibas a caer, y mira dónde estás.
+E|Me gusta cuando te pones nervioso, se te nota bonito.
+E|No me mires así, que me dan ganas de quedarme más.
+E|Todo este rato lo llevo esperando para mí sola.
+E|Ven acá, que quiero decirte algo al oído.
+E|Si te portas bien, te prometo una sorpresa.
+E|No hay prisa, que la noche es larga para los dos.
+E|Te tengo acorralado y ni siquiera has dicho nada.
+E|Así que este era tu plan, dejarte atrapar por mí.
+E|Habla bajito, que tu voz me gusta demasiado.
+E|Cierra los ojos un segundo, confía en mí.
+E|Podrías resistirte más, pero se nota que te gusta.
+E|Lo que empieza en un rincón no tiene por qué terminar.
+E|Me quedo contigo aunque el juego ya haya terminado.
