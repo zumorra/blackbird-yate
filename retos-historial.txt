@@ -1568,3 +1568,39 @@ aadb46d2|Confiesa a su avatar qué harías cuando el juego termine y la sala que
 9249ea34|Confiesa a su avatar qué pensaste cuando te miró por encima de la mesa y pide que te hable con la voz más baja.
 f4dc7ae5|Confiesa a su avatar qué movimiento de su avatar te gustaría ver otra vez en la mesa y pide que lo haga despacio.
 95be9f64|Confiesa a su avatar qué te hace desear perder la ronda y pide que te lo demuestre con la voz.
+03aca747|Confiesa a su avatar qué parte de su cuerpo mirarías primero si te diera permiso para elegir.
+c3c1b742|Cuenta a su avatar con voz entrecortada la fantasía que tuviste durante la última ronda.
+67c7b793|Confiesa a su avatar qué gesto suyo te obligó a apretar los muslos virtuales y por qué.
+d36d2833|Susúrrale a su avatar la confesión que nunca le has dicho y jadea al terminarla.
+a1ec797c|Confiesa a su avatar qué pensamiento te hizo perder el ritmo de la partida y descríbelo.
+aba603d5|Cuéntale a su avatar qué te gustaría que te hiciera si ganaras la próxima ronda.
+c78da46b|Confiesa a su avatar qué palabra suya te desarma y pide que la repita despacio.
+51938510|Revela a su avatar qué te provoca de su forma de callar y pide que lo haga otra vez.
+22339d52|Confiesa a su avatar qué sentiste cuando su voz bajó de tono y pide que lo repita.
+e2e03ea0|Admite ante su avatar qué parte de tu avatar tocaste a escondidas al oír su risa.
+e95a7255|Baila para su avatar una sola vuelta de cadera y pide que te ordene repetirla más lento.
+a8156d14|Pide a su avatar que cuente hasta tres y baila un paso distinto por cada número.
+4e960ddf|Pide a su avatar que marque el compás con un chasquido y sigue el ritmo con la cintura.
+66e3512b|Baila marcando cada tiempo con un golpe de cadera y pide que elija el más obsceno.
+ee3349f8|Pide a su avatar que te ordene bailar solo con los hombros y obedece sin mover los pies.
+908446a7|Baila al ritmo que su avatar marque con la voz y sube la intensidad cuando suba el tono.
+f2b82b54|Baila con los ojos cerrados frente a su avatar y pide que te diga qué movimiento delató tu deseo.
+c4def506|Pide a su avatar que te ordene bailar contra una pared virtual y obedece despacio.
+d2dac7b8|Gime el nombre de su avatar en tres tonos distintos y pide que elija el que más le provoque.
+016277d8|Jadea como si su avatar te acabara de ordenar algo prohibido y pide que lo haga realidad.
+8d657567|Deja escapar un jadeo largo y pide a su avatar que describa lo que ese sonido le provoca.
+00547cf6|Pide a su avatar que te haga gemir con una sola mirada y obedece sin apartar los ojos.
+c2c24455|Jadea una sílaba por cada prenda virtual que su avatar nombre y pide que siga.
+fecbc305|Gime al oído de su avatar una frase de entrega y pide que te la repita para obedecerla.
+fedf40e1|Pide a su avatar que te haga jadear describiendo lo que haría y responde con la voz temblorosa.
+479c48a8|Suelta un jadeo corto por cada palabra provocadora de su avatar y pide que no se detenga.
+7d441c81|Interpreta a un personaje sumiso y pide a su avatar que te dé la primera orden en personaje.
+5bc30dc1|Propón a su avatar un papel de mando y responde en personaje a su primer gesto.
+18d1b3de|Pide a su avatar que finja indiferencia y ruégale en personaje que te mire.
+b0416963|Interpreta a quien acaba de entrar a la sala y pide a su avatar que te reciba en personaje.
+fe9b596c|Pide a su avatar que actúe como si te descubriera desobedeciendo y responde con culpa fingida.
+5278a711|Inventa con su avatar un papel de pareja imposible y haz tu primera confesión en personaje.
+6bfb2357|Pide a su avatar que te asigne un papel y actúa la primera escena sin salir del personaje.
+4785f523|Interpreta a quien suplica clemencia y pide a su avatar que decida tu castigo en personaje.
+213fdf36|Pide a su avatar que finja que la partida sigue y actúa como si te hubiera ganado de nuevo.
+5d7c419b|Cierra los ojos y, en personaje, confiesa a su avatar que llevas toda la partida deseando perder.
