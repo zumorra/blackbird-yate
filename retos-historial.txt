@@ -1528,3 +1528,43 @@ a1891f55|Pide a su avatar que te ordene besarle la mano virtual y obedece mirán
 f26290df|Pide a su avatar que te ordene llamarlo con un título que imponga y úsalo con voz de entrega.
 7db7cffc|Pide a su avatar que te ordene esperar de pie sin hablar hasta que decida tocarte la cara virtual.
 21eb752f|Pide a su avatar que te ordene confesar qué orden suya te excita más y cúmplela después.
+1bea1367|Pide a su avatar que te prohíba sonreír mientras esa persona te provoca con la mirada y obedece en silencio.
+cf1c5b4c|Ofrece la espalda de tu avatar a su avatar y pide que te ordene no girar hasta recibir permiso.
+115b4026|Pide a su avatar que te ordene cerrar los ojos y adivinar con un jadeo qué parte de tu avatar mira.
+d419508c|Pide a su avatar que te ordene mantener las manos detrás de la espalda y confiesa qué te cuesta más.
+734a9e59|Pide a su avatar que te ordene sentarte en el regazo virtual de su avatar y confiesa qué te excita de esa orden.
+ac0931d3|Pide a su avatar que te ordene susurrarle un secreto y gime antes de decir la primera palabra.
+f77816eb|Pide a su avatar que te ordene besar el aire frente a su boca virtual y sostén la pose.
+0aebbd12|Pide a su avatar que te ordene caminar hacia esa persona y detenerte a un paso sin dejar de mirar.
+87a7674b|Pide a su avatar que te ordene quitar una prenda virtual de tu avatar si tu avatar lo permite y gime al hacerlo.
+74e6f0db|Pide a su avatar que te ordene mantener la mirada en su avatar sin parpadear hasta que diga alto.
+5574d306|Pide a su avatar que te ordene repetir con un jadeo el apodo que te dio y hazlo tres veces más bajo.
+d3f81fbc|Pide a su avatar que te ordene seguir su dedo virtual con la mirada y gime cuando lo baje despacio.
+ac819e37|Baila frente a su avatar con movimientos muy lentos y pide que te ordene girar de espaldas.
+66ce7c2a|Pide a su avatar que marque el ritmo con la voz y baila moviendo la cadera virtual a cada golpe.
+f49ce631|Baila de espaldas a su avatar y baja la cadera al ritmo de las palmas virtuales de esa persona.
+adcbb35a|Pide a su avatar que te ordene bailar sin música y gime cuando esa persona diga basta.
+3a848362|Baila alrededor de su avatar con pasos cortos y detente de frente con la espalda arqueada.
+63fc9dc7|Pide a su avatar que te mire bailar y diga en voz alta qué movimiento te hace desear más.
+b3a6d7c0|Pide a su avatar que te ordene bajar el ritmo con cada palabra y termina el baile de rodillas.
+b8bd4870|Baila con las manos en la cintura y pide a su avatar que diga si ese movimiento le provoca darte una orden.
+5f00e2a8|Pega tu avatar al de su avatar y baila sin mover los pies mientras confiesas lo que deseas.
+bd5033e2|Pide a su avatar que te ordene bailar lento con los brazos arriba y arquea la espalda al final.
+5217d94a|Pide a su avatar que te imponga un apodo de sumisión y preséntate con ese apodo ante esa persona.
+857b9b72|Pide a su avatar que elija un apodo para tu avatar y da una vuelta de baile cada vez que lo diga.
+ebb0f179|Pide a su avatar que te cambie el apodo según tu obediencia y confiesa cuál te calienta más.
+213b4148|Pide a su avatar que te dé un apodo secreto y úsalo en cada jadeo hasta que te ordene callar.
+eb1bf871|Pide a su avatar que te ponga un apodo provocador y contéstale moviendo la cadera al ritmo de sus sílabas.
+537ed138|Pide a su avatar que te llame con un apodo de mando y confiesa qué parte de tu cuerpo reacciona al oírlo.
+e4d81081|Pide a su avatar que te ordene alargar un jadeo hasta que esa persona te dé permiso de parar.
+80cd19f2|Pide a su avatar que te ponga un apodo de respeto y contéstale con una reverencia virtual.
+a91d623b|Elige un apodo para esa persona y susúrralo cada vez que te mire fijamente.
+a171138c|Confiesa a su avatar qué pensaste cuando apuntó con la escopeta virtual y pide que te lo recuerde con la voz.
+ad85f81f|Confiesa a su avatar qué te distrajo del juego cuando su avatar se inclinó sobre la mesa y descríbelo con detalle.
+b39be618|Confiesa a su avatar lo que deseaste hacer al recibir la escopeta virtual y pide que te ordene hacerlo en la ficción.
+7f511cc2|Confiesa a su avatar qué pensaste al ver su avatar ganar la ronda y gime al confesar tu reacción.
+aadb46d2|Confiesa a su avatar qué harías cuando el juego termine y la sala quede para ustedes dos y descríbelo sin prisa.
+7381aa35|Confiesa a su avatar qué te provoca su forma de sostener la escopeta virtual y pide que te ordene acercarte.
+9249ea34|Confiesa a su avatar qué pensaste cuando te miró por encima de la mesa y pide que te hable con la voz más baja.
+f4dc7ae5|Confiesa a su avatar qué movimiento de su avatar te gustaría ver otra vez en la mesa y pide que lo haga despacio.
+95be9f64|Confiesa a su avatar qué te hace desear perder la ronda y pide que te lo demuestre con la voz.
