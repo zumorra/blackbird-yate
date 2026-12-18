@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|No te sueltes, que te me pierdes.
-L|Camina, que aquí atrás hay algo que quiero mostrarte.
-L|Tranquilo, solo voy a llevarte a un lugar más privado.
-L|Deja de resistirte, ya te tengo de la mano.
-L|Sígueme y no hagas preguntas.
-L|Ese rincón está solo para nosotros dos.
-L|Te agarré, ahora vienes conmigo.
-L|No mires atrás, mírame a mí.
-L|Un pasito más, no seas tímido.
-L|Aquí es donde nadie nos ve.
-L|Te prometo que te va a gustar.
-L|Ya sé de qué escapabas, pero te atrapé.
-L|No hay salida, así que disfruta el paseo.
-L|Dame la mano, que te llevo a mi rincón favorito.
-L|Te tengo, no te me escapes ahora.
-L|Ven, que quiero hablar contigo a solas.
-L|Ese rincón está oscuro, perfecto para los dos.
-L|No te pongas nervioso, solo somos tú y yo.
-L|Ya casi llegamos, aguanta las ganas.
-E|Así me gusta, sin testigos.
-E|¿Ves? Aquí nadie nos va a interrumpir.
-E|No te pongas rojo, que se te nota.
-E|Te atrapé, ahora tienes que portarte bien.
-E|Me encanta cuando te pones nervioso.
-E|No hay escapatoria, ¿lo ves?
-E|Baja la voz, que es un secreto.
-E|Estás temblando, ¿o me equivoco?
-E|Me gusta tenerte tan cerca.
-E|No te muevas, que apenas empezamos.
-E|¿Tanto miedo me tienes?
-E|Aquí puedo hacer lo que quiera contigo.
-E|Te tengo justo donde quería.
-E|No mires a otro lado, mírame.
-E|Se te nota que estabas esperando esto.
-E|Tranquilo, no muerdo, o tal vez sí.
-E|Ese gesto tuyo me encanta.
-E|Estás a mi merced, ¿qué vas a hacer?
-E|Me debes una, por dejarte atrapar.
-E|Quédate quieto, que quiero mirarte bien.
+L|Toma mi mano, que el rincón de allá se ve muy solito.
+L|No te sueltes, no quiero que te me escapes ahora.
+L|Ven, que atrás hay un lugar donde nadie nos va a molestar.
+L|Camina derecho y no voltees, que me pones nerviosa.
+L|Te llevo a mi rincón favorito, pero no me hagas esperar.
+L|Sígueme calladito, que esto es solo entre tú y yo.
+L|Ese rincón está oscuro y por eso me gusta más.
+L|Agarra bien mi mano, no quiero que te pierdas.
+L|Ven conmigo, que ya te toca estar a solas conmigo.
+L|No mires atrás, mi amor, que aquí empieza lo bueno.
+L|Te tengo, te tengo, y ahora te llevo a mi escondite.
+L|Caminito al rincón, y tú bien pegadito a mí.
+L|Quietecito, que te llevo a donde nadie nos vea.
+L|Ven, que ese rincón guarda secretos muy bonitos.
+L|No me sueltes la mano, que me gusta sentirte cerca.
+L|Allá atrás hay una pared que te va a gustar.
+L|Ya te atrapé, ahora sígueme sin hacer preguntas.
+L|Ven a mi rincón, que ahí nadie te va a salvar.
+L|Despacito, que quiero disfrutar el camino contigo.
+L|Te llevo a un lugar tranquilo, pero no tan tranquilo.
+E|Así me gusta, cerquita y sin testigos.
+E|Nadie nos escucha, así que dime qué quieres.
+E|No te me acorrales, que todavía no empiezo.
+E|Quédate quieto, que yo llevo el ritmo.
+E|Te ves tan lindo cuando no sabes qué hacer.
+E|Aquí solitos, y tú todo nervioso.
+E|No te vayas a sonrojar, que apenas empiezo.
+E|Me gusta cuando te pones así de calladito.
+E|Ese rincón es nuestro, y nadie más entra.
+E|Te susurro al oído y tú te pones rojo.
+E|No corras, mi cielo, que ya estás en mi territorio.
+E|Qué carita la tuya, y yo aquí tan cerca.
+E|Ahora sí, dime por qué te dejaste atrapar.
+E|No te muevas, que quiero verte bien de cerca.
+E|Solo tú y yo, y todo lo que quieras confesar.
+E|Me encanta que seas tan fácil de provocar.
+E|Bajito, que nadie necesita saber lo nuestro.
+E|Te tengo contra la pared y no pienso soltarte.
+E|Quédate calladito, que me gusta mandar aquí.
+E|Ya estás a solas conmigo, y eso me pone feliz.
