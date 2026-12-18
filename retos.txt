@@ -1,43 +1,3 @@
-3cf7b842|Pide a su avatar que te ordene algo que solo puedas cumplir con un gesto y hazlo mirándolo a los ojos.
-a1891f55|Pide a su avatar que te ordene besarle la mano virtual y obedece mirándolo a los ojos con hambre.
-286dbc78|Pide a su avatar que te ordene pedir permiso para acercarte y hazlo con voz de súplica.
-9ef173f7|Pide a su avatar que te dé una orden y repítela antes de cumplirla para demostrar que obedeces.
-f26290df|Pide a su avatar que te ordene llamarlo con un título que imponga y úsalo con voz de entrega.
-7db7cffc|Pide a su avatar que te ordene esperar de pie sin hablar hasta que decida tocarte la cara virtual.
-21eb752f|Pide a su avatar que te ordene confesar qué orden suya te excita más y cúmplela después.
-1bea1367|Pide a su avatar que te prohíba sonreír mientras esa persona te provoca con la mirada y obedece en silencio.
-cf1c5b4c|Ofrece la espalda de tu avatar a su avatar y pide que te ordene no girar hasta recibir permiso.
-115b4026|Pide a su avatar que te ordene cerrar los ojos y adivinar con un jadeo qué parte de tu avatar mira.
-d419508c|Pide a su avatar que te ordene mantener las manos detrás de la espalda y confiesa qué te cuesta más.
-734a9e59|Pide a su avatar que te ordene sentarte en el regazo virtual de su avatar y confiesa qué te excita de esa orden.
-ac0931d3|Pide a su avatar que te ordene susurrarle un secreto y gime antes de decir la primera palabra.
-f77816eb|Pide a su avatar que te ordene besar el aire frente a su boca virtual y sostén la pose.
-0aebbd12|Pide a su avatar que te ordene caminar hacia esa persona y detenerte a un paso sin dejar de mirar.
-87a7674b|Pide a su avatar que te ordene quitar una prenda virtual de tu avatar si tu avatar lo permite y gime al hacerlo.
-74e6f0db|Pide a su avatar que te ordene mantener la mirada en su avatar sin parpadear hasta que diga alto.
-5574d306|Pide a su avatar que te ordene repetir con un jadeo el apodo que te dio y hazlo tres veces más bajo.
-d3f81fbc|Pide a su avatar que te ordene seguir su dedo virtual con la mirada y gime cuando lo baje despacio.
-ac819e37|Baila frente a su avatar con movimientos muy lentos y pide que te ordene girar de espaldas.
-66ce7c2a|Pide a su avatar que marque el ritmo con la voz y baila moviendo la cadera virtual a cada golpe.
-f49ce631|Baila de espaldas a su avatar y baja la cadera al ritmo de las palmas virtuales de esa persona.
-adcbb35a|Pide a su avatar que te ordene bailar sin música y gime cuando esa persona diga basta.
-3a848362|Baila alrededor de su avatar con pasos cortos y detente de frente con la espalda arqueada.
-63fc9dc7|Pide a su avatar que te mire bailar y diga en voz alta qué movimiento te hace desear más.
-b3a6d7c0|Pide a su avatar que te ordene bajar el ritmo con cada palabra y termina el baile de rodillas.
-b8bd4870|Baila con las manos en la cintura y pide a su avatar que diga si ese movimiento le provoca darte una orden.
-5f00e2a8|Pega tu avatar al de su avatar y baila sin mover los pies mientras confiesas lo que deseas.
-bd5033e2|Pide a su avatar que te ordene bailar lento con los brazos arriba y arquea la espalda al final.
-5217d94a|Pide a su avatar que te imponga un apodo de sumisión y preséntate con ese apodo ante esa persona.
-857b9b72|Pide a su avatar que elija un apodo para tu avatar y da una vuelta de baile cada vez que lo diga.
-ebb0f179|Pide a su avatar que te cambie el apodo según tu obediencia y confiesa cuál te calienta más.
-213b4148|Pide a su avatar que te dé un apodo secreto y úsalo en cada jadeo hasta que te ordene callar.
-eb1bf871|Pide a su avatar que te ponga un apodo provocador y contéstale moviendo la cadera al ritmo de sus sílabas.
-537ed138|Pide a su avatar que te llame con un apodo de mando y confiesa qué parte de tu cuerpo reacciona al oírlo.
-e4d81081|Pide a su avatar que te ordene alargar un jadeo hasta que esa persona te dé permiso de parar.
-80cd19f2|Pide a su avatar que te ponga un apodo de respeto y contéstale con una reverencia virtual.
-a91d623b|Elige un apodo para esa persona y susúrralo cada vez que te mire fijamente.
-a171138c|Confiesa a su avatar qué pensaste cuando apuntó con la escopeta virtual y pide que te lo recuerde con la voz.
-ad85f81f|Confiesa a su avatar qué te distrajo del juego cuando su avatar se inclinó sobre la mesa y descríbelo con detalle.
 b39be618|Confiesa a su avatar lo que deseaste hacer al recibir la escopeta virtual y pide que te ordene hacerlo en la ficción.
 7f511cc2|Confiesa a su avatar qué pensaste al ver su avatar ganar la ronda y gime al confesar tu reacción.
 aadb46d2|Confiesa a su avatar qué harías cuando el juego termine y la sala quede para ustedes dos y descríbelo sin prisa.
@@ -118,3 +78,43 @@ ebc4bcc4|Apuesta con su avatar que obedecerás cada orden suya durante la próxi
 b7d46267|Pide a su avatar que te asigne un papel de servicio y responde en personaje con un jadeo de entrega.
 f0cd4fc8|Interpreta a quien teme desobedecer y pide a su avatar que te calme con una orden dicha al oído.
 708636f8|Pide a su avatar que te elogie como si fueras su debilidad y confiesa qué elogio te hace gemir más despacio.
+51e5d978|Cuenta de diez a uno con un jadeo en cada número y pide a su avatar que elija el más desesperado.
+c72faff3|Camina en círculos alrededor de su avatar y suelta un gemido corto cada vez que quedes frente a su mirada.
+0fe4eb86|Elogia la pose de su avatar con tres frases y deja que la voz se te quiebre en la última.
+6f35f414|Pide a su avatar que te ordene adoptar una pose y aguanta un jadeo hasta que esa orden termine.
+ecea463b|Haz que tu avatar dé varios pasos lentos hacia tu pareja y gime una sílaba por cada paso.
+2069f76c|Pide a su avatar que te ponga en una pose y cambia a otra solo cuando te elogie con voz firme.
+45d87adc|Susurra a su avatar que su voz te desarma y gime cuando te ordene repetirlo más alto.
+87ba7a7b|Haz que tu avatar se incline hacia tu pareja y deja escapar un suspiro largo al final del movimiento.
+70c3d3fa|Pide a su avatar que te corrija la postura con una orden y gime cuando diga que ya está bien.
+d3d1663d|Recorre con la mirada el avatar de tu pareja y nombra en voz baja la pose que más te provoca.
+79858ce7|Pregunta a su avatar qué orden te daría si temblaras de deseo y gime cuando te la diga.
+5c9e6ccb|Pide a su avatar que congele tu avatar a mitad de un movimiento y gime al quedar inmóvil.
+1dc01964|Pide a su avatar que te muestre su pose favorita y descríbele en voz baja lo que te hace sentir.
+2a6c1230|Adopta una pose desafiante y pide a su avatar que te ordene bajarla con una sola palabra.
+ca2022b2|Haz que tu avatar esconda las manos tras la espalda y gime cuando su avatar te elogie por lograrlo.
+a6cf6409|Copia la pose de su avatar y deja escapar un gemido cada vez que la iguales por completo.
+42cf9d67|Gira tu avatar muy despacio y elogia cada ángulo con una palabra dicha entre dientes.
+b637d874|Pide a su avatar que te haga arquear la espalda virtual con una orden y responde con un jadeo largo.
+47a6fba3|Pide a su avatar que te ponga una prenda virtual si se puede y agradece la orden con un gemido contenido.
+21252071|Describe la pose que adoptarías si su avatar te la pidiera con voz de mando, aun sin moverte.
+4e486553|Pide a su avatar que mueva un dedo virtual muy despacio y sigue ese ritmo con un gemido continuo.
+76b6df1a|Pide a su avatar que te mueva como marioneta con órdenes y jadea en cada tirón que marque.
+dfb8892c|Pide a su avatar que te obligue a callar con un gesto y suelta un gemido ahogado cuando lo haga.
+cbe61bef|Imita la entonación de mando de su avatar y gime cuando te diga que suene convincente.
+bca6dfd8|Pide a su avatar que te haga repetir un elogio hasta que tu voz suene entregada y jadea al lograrlo.
+6df50839|Haz que su avatar te diga una orden en voz muy baja y respóndele con un jadeo que no se corte.
+e65a3f47|Pide a su avatar que te elogie con una sola palabra y repítela hasta que se vuelva un gemido.
+319d5522|Nombra tres poses con voz temblorosa y pide a su avatar que elija la que más te hará gemir.
+9e2beb39|Haz una pose y pide a su avatar que la elogie mientras contienes las ganas de gemir.
+e21af9a2|Pide a su avatar que te ordene bajar la mirada y gime cuando te permita levantarla.
+3769f611|Pide a su avatar que te ordene adoptar una pose de entrega y repítela con un gemido en cada palabra.
+51356144|Haz que tu avatar se acerque hasta casi tocar a tu pareja y jadea cuando te detenga.
+03c0f644|Pide a su avatar que te ordene inclinar la cabeza y te susurre una orden desde arriba.
+4f1a4bfb|Gime mientras tu avatar cambia de postura y pide a su avatar que no aparte la vista hasta que termines.
+f80dddcd|Pide a su avatar que marque con palmadas virtuales el ritmo de tus jadeos y sigue cada golpe.
+d65984f8|Pide a su avatar que te sujete la barbilla y te obligue a mirarlo mientras jadeas.
+24e5ab5e|Haz que tu avatar te dé la espalda y pide a su avatar que te ordene girar solo cuando te elogie.
+43ea9fbd|Haz que tu avatar se siente frente a tu pareja y pide a su avatar que te ordene abrir las piernas de tu avatar despacio.
+221a86e4|Haz que su avatar te ordene no mover ni un dedo y gime cuando te elogie por cumplirlo.
+1c0ae779|Pide a su avatar que te haga posar como trofeo y agradece cada elogio con un jadeo corto.
