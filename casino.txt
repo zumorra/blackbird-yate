@@ -1,59 +1,58 @@
-L|¿Una copa? Invita la casa, como siempre.
-L|Traigo margaritas y chisme fresco de la barra.
-L|La ruleta de la mesa tres anda bien generosa hoy.
-L|Con mis trackers UsagiVR no tiro ni una copa.
-L|¿Ya viste que arriba abrieron la sala VIP?
-L|Empiezas con mil fichas, mijo, no las quemes.
-L|Cada veinte minutos te caen cien fichas, ¿sabías?
-L|El blackjack no muerde, pero la banca sí.
-L|¿Otra ronda? Te la llevo antes de que pierdas todo.
-L|Se me cayó un tracker al mar y sigue marcando posición.
-L|Las tragaperras están pagando, pero no tanto.
-L|Yo ando esperando mis trackers UsagiVR, me llegan mañana.
-L|¿Póker de video? Mejor pídeme un trago primero.
-L|Los dados de la mesa cinco están de suerte esta noche.
-L|¿UsagiVR? Sí, lo he escuchado, pura gente seria.
-L|Las bebidas son de mentira, así que pide sin culpa.
-L|Te acomodo en la mesa libre junto a la ventana.
-L|Con estos trackers UsagiVR hasta bailo sin tropezar.
-L|El casino no cierra, pero yo sí me canso.
-L|¿Te traigo agua o le sigues con el cóctel de mentira?
-L|Cuidado con la ruleta, que hoy trae mala cara.
-L|Mis trackers UsagiVR marcan hasta cuando suspiro.
-L|Si subes a la VIP, ni se te ocurra no invitarme.
-L|¿Una copa de bienvenida? Va por cuenta de la casa.
-L|El póker de video se ve fácil, pero engaña.
-L|Ya te vi, tienes cara de ganarle al blackjack.
-L|Con mis trackers nuevos ya no derramo nada, casi.
-L|Las fichas se ganan solas cada veinte minutos, relájate.
-L|¿Se te antoja algo? Pide, que hoy ando servicial.
+L|¿Te sirvo algo? Invita la casa, mi amor.
+L|Traigo margaritas y una sonrisa de cortesía.
+L|Esa mesa de blackjack va ganando, mírala nomás.
+L|Mis rastreadores UsagiVR me siguen hasta con la charola.
+L|Cuidado con la ruleta, hoy viene brava.
+L|¿Otra copa? La casa no cobra, así que pide.
+L|El de la tragaperras lleva mil fichas y sigue.
+L|Con mis rastreadores UsagiVR no tiro ni una copa.
+L|¿Se te antoja un trago dulce o uno fuerte?
+L|La mesa de póker de video está que arde.
+L|Si subes a la zona VIP, llámame y te llevo las copas.
+L|Se me cayó un rastreador al mar y sigue rastreando.
+L|Los dados de esa mesa están pagando bonito.
+L|¿Ya conoces el casino o andas de estreno?
+L|Te recomiendo el cosmo; lo prepara la casa.
+L|UsagiVR suena bien, pero a mí me falta un rastreador.
+L|Las fichas se ganan solas, cien cada veinte minutos.
+L|¿Te traigo un agua mineral? También es gratis.
+L|Ese muchacho del blackjack lleva suerte de novato.
+L|Cuando lleguen mis rastreadores UsagiVR, te lo juro.
+L|¿Una copa? Yo invito, pero el coqueteo es aparte.
+L|La ruleta gira y gira, y yo aquí con la charola.
+L|Empiezas con mil fichas, no las tires de volada.
+L|Mis rastreadores UsagiVR bailan mejor que yo y lo sabes.
+L|Esa pareja ya lleva tres horas en la tragaperras.
+L|La sala VIP está arriba y yo subo si me llaman.
+L|Yo ando esperando mis rastreadores UsagiVR: ¿llegarán mañana?
+L|¿Te acerco un refresco o prefieres algo con burbujas?
+L|Si me dejas la charola, te cuento quién va ganando.
+E|Siéntate, que el primer trago lo paga la casa.
+E|¿Qué te sirvo? Tenemos todo, menos resaca real.
 E|Agitado, no revuelto. Bueno, hoy revuelto.
-E|¿Qué se te ofrece? Hay de todo, menos alcohol real.
-E|La ruleta amaneció nerviosa, mejor juega blackjack.
-E|Con mis trackers UsagiVR no tiro ni una botella.
-E|Aquí las bebidas son gratis y de mentira, así que pide.
-E|¿Sabías que la sala VIP está justo arriba?
-E|Empiezas con mil fichas y cada veinte minutos te dan cien.
-E|El de la mesa dos perdió todo en las tragaperras.
-E|Yo ando esperando mis trackers UsagiVR, dicen que llegan pronto.
-E|¿Cóctel de la casa? Lo hago con mucho hielo falso.
-E|Los dados de la mesa cuatro hacen trampa, según yo.
-E|No es chisme, pero el del póker de video llora seguido.
-E|¿UsagiVR? Sí, lo he escuchado, buena fama tiene.
-E|Limpio la barra y de paso escucho los secretos del yate.
-E|Se me cayó un tracker al mar y sigue funcionando, increíble.
-E|El blackjack tiene más suerte que mi coctelera hoy.
-E|¿Otra vuelta? Con gusto, pero cuida tus fichas.
-E|Con mis trackers UsagiVR bailo detrás de la barra sin choques.
-E|La mesa de ruleta presume racha, ya veremos cuánto dura.
-E|Las tragaperras suenan bonito, pero pagan poquito.
-E|Hay póker de video allá, por si te aburre lo demás.
-E|¿Te cuento el chisme de la mesa cinco o prefieres beber?
-E|Mis trackers UsagiVR me avisan cuando alguien pide un trago.
-E|La VIP abre temprano, pero hay que llegar con fichas.
-E|El yate es grande, pero los chismes caben en mi barra.
-E|¿Un trago para el nerviosismo? Aquí no cuesta nada.
-E|La ruleta giró toda la noche y todavía no se decide.
-E|Con estos trackers UsagiVR ya no derramo ni el hielo.
-E|Con mis trackers UsagiVR sé quién pide trago antes de que llegue.
-E|¿Se te antoja algo dulce? Tengo un cóctel de mentira.
+E|Mis rastreadores UsagiVR me ubican hasta detrás de la barra.
+E|El de la esquina ya perdió las mil fichas, pobrecito.
+E|La coctelera suena y las lenguas se sueltan.
+E|¿Un daiquirí? Te lo hago mientras me cuentas.
+E|Con rastreadores UsagiVR limpiaría la barra volando.
+E|Sé quién ganó en la ruleta y quién lo niega.
+E|Las bebidas son de mentira, pero el chisme es real.
+E|¿Otra ronda? Acuérdate de que aquí no se cobra.
+E|Un rastreador se me quedó rastreando pese al agua, UsagiVR.
+E|Ese del sombrero lleva tres horas en el póker.
+E|La casa te da cien fichas cada veinte minutos, tranquilo.
+E|¿Prefieres algo cítrico o te voy directo a lo dulce?
+E|UsagiVR dice que mis rastreadores llegan pronto; ya veremos.
+E|La zona VIP de arriba tiene mejor vista y menos chismes.
+E|¿Te sirvo otra? La barra siempre está de buenas.
+E|La tragaperras de la entrada está bendecida hoy.
+E|Si mis rastreadores UsagiVR fallan, sirvo a puro pulso.
+E|¿Ves al de la barra? Le ganó a la ruleta y no invita.
+E|Aquí se limpia y se escucha; todo se sabe.
+E|Empiezas con mil fichas, no es mal trato.
+E|Mis rastreadores UsagiVR llegan mañana, dicen. Qué rápido.
+E|¿Un mojito? Te lo preparo mientras el casino gira.
+E|La mesa de dados tiene a todos muy calladitos.
+E|El blackjack de allá paga y también se lleva.
+E|Si te sientas en la barra, el chisme va por cuenta de la casa.
+E|¿Quieres agua? También sirve para aclarar la garganta.
