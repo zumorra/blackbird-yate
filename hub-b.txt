@@ -1,40 +1,40 @@
-L|Ven conmigo, que aquí hay mucho ruido.
-L|Te llevo a un rincón donde nadie nos vea.
-L|No te sueltes, ya te tengo de la mano.
-L|Camina despacio, quiero disfrutar el camino.
-L|Ese rincón es nuestro, nadie más entra.
-L|No mires atrás, que ya te atrapé.
-L|Te tomé la mano por algo, ¿eh?
-L|Tranquilo, no muerdo... todavía.
-L|Me gusta más cuando te pones nervioso.
-L|Sígueme, que esto se pone bueno.
-L|No es una trampa, es una invitación.
-L|Aquí a solas se habla más claro.
-L|Ya te tengo, y no pienso soltarte.
-L|Esa carita de susto me encanta.
-L|Obedece tantito y verás que te gusta.
-L|No me gusta que me hagan esperar.
-L|Mírame cuando te hablo, por favor.
-L|Te agarré la mano, ahora es personal.
-L|¿Ves? Nadie nos está viendo.
-L|Este rincón tiene tu nombre escrito.
+L|Ven conmigo, no te voy a morder... todavía.
+L|Sígueme y no mires atrás, ¿eh?
+L|Ese rincón es nuestro, nadie nos va a ver.
+L|Dame la mano, no quiero perderte.
+L|Tú y yo tenemos algo pendiente, ¿o no?
+L|No pongas esa cara, solo es un ratito.
+L|Andando, que te llevo donde nadie chismea.
+L|Agárrate fuerte, no me gusta que te escapes.
+L|Allá atrás se oye mejor lo que te voy a decir.
+L|¿Ves ese rincón? Es mi lugar favorito.
+L|Tú caminas adelante, pero yo mando.
+L|No te me aceleres, todavía no empezamos.
+L|Ese rincón guarda secretos, ven a verlos.
+L|Te tomé de la mano, ya no hay vuelta atrás.
+L|Quietecito, que te llevo a mi terreno.
+L|Sí, yo decido el lugar y la hora.
+L|Ven, que allá afuera hay mucha gente metiche.
+L|No sueltes mi mano o te me pierdes.
+L|Te llevo a un lugar donde solo mando yo.
+L|Ese rincón es para hablar bajito, ¿me entiendes?
 E|Así me gusta, sin prisa.
-E|Acércate, que esto es entre tú y yo.
-E|No te me hagas el difícil.
-E|Me encanta cuando te pones nervioso.
-E|Tranquilo, aquí mando yo.
-E|¿Y si te quedas un ratito más?
-E|Te ves mucho mejor de cerca.
-E|No me mires así, me dan ideas.
-E|Bájale a tu carita de santo.
-E|Sabes que quieres quedarte, ¿verdad?
-E|No te voy a morder... aún.
-E|Ese suspiro te delató.
-E|Ven, siéntate aquí conmigo.
+E|¿Ves? Aquí nadie nos interrumpe.
+E|Acércate más, que no muerdo... aún.
+E|Me gusta cómo te pones cuando te hablo bajito.
+E|No te pongas nervioso, me da risa.
+E|Tienes cara de que vas a obedecer.
+E|Aquí solo se oye mi voz y tu respiración.
+E|¿Y ahora quién manda, eh?
 E|Te tengo justo donde quería.
-E|No hay prisa, pero no te duermas.
-E|Me encanta que seas tan fácil de leer.
-E|Dime que sí con esa carita.
-E|Aquí nadie nos oye, ¿verdad?
-E|No te sueltes, me gustas así.
-E|Prometo portarme... más o menos.
+E|No mires a otro lado, mírame a mí.
+E|Me encanta cuando te quedas calladito.
+E|¿Celoso? No, tú estás aquí conmigo.
+E|Sabía que ibas a caer, eres muy fácil.
+E|No te vayas a enamorar, ¿eh?
+E|Esa carita tuya me da mucha risa.
+E|Bájale a los nervios, que yo controlo.
+E|Me gustas así, atrapado y sin excusas.
+E|¿Me vas a decir que no? No te creo.
+E|Quédate quieto, que te estoy mirando.
+E|Te lo dije, conmigo no se gana.
