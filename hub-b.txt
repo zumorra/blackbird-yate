@@ -1,40 +1,40 @@
-L|Toma mi mano, que el rincón de allá se ve muy solito.
-L|No te sueltes, no quiero que te me escapes ahora.
-L|Ven, que atrás hay un lugar donde nadie nos va a molestar.
-L|Camina derecho y no voltees, que me pones nerviosa.
-L|Te llevo a mi rincón favorito, pero no me hagas esperar.
-L|Sígueme calladito, que esto es solo entre tú y yo.
-L|Ese rincón está oscuro y por eso me gusta más.
-L|Agarra bien mi mano, no quiero que te pierdas.
-L|Ven conmigo, que ya te toca estar a solas conmigo.
-L|No mires atrás, mi amor, que aquí empieza lo bueno.
-L|Te tengo, te tengo, y ahora te llevo a mi escondite.
-L|Caminito al rincón, y tú bien pegadito a mí.
-L|Quietecito, que te llevo a donde nadie nos vea.
-L|Ven, que ese rincón guarda secretos muy bonitos.
-L|No me sueltes la mano, que me gusta sentirte cerca.
-L|Allá atrás hay una pared que te va a gustar.
-L|Ya te atrapé, ahora sígueme sin hacer preguntas.
-L|Ven a mi rincón, que ahí nadie te va a salvar.
-L|Despacito, que quiero disfrutar el camino contigo.
-L|Te llevo a un lugar tranquilo, pero no tan tranquilo.
-E|Así me gusta, cerquita y sin testigos.
-E|Nadie nos escucha, así que dime qué quieres.
-E|No te me acorrales, que todavía no empiezo.
-E|Quédate quieto, que yo llevo el ritmo.
-E|Te ves tan lindo cuando no sabes qué hacer.
-E|Aquí solitos, y tú todo nervioso.
-E|No te vayas a sonrojar, que apenas empiezo.
-E|Me gusta cuando te pones así de calladito.
-E|Ese rincón es nuestro, y nadie más entra.
-E|Te susurro al oído y tú te pones rojo.
-E|No corras, mi cielo, que ya estás en mi territorio.
-E|Qué carita la tuya, y yo aquí tan cerca.
-E|Ahora sí, dime por qué te dejaste atrapar.
-E|No te muevas, que quiero verte bien de cerca.
-E|Solo tú y yo, y todo lo que quieras confesar.
-E|Me encanta que seas tan fácil de provocar.
-E|Bajito, que nadie necesita saber lo nuestro.
-E|Te tengo contra la pared y no pienso soltarte.
-E|Quédate calladito, que me gusta mandar aquí.
-E|Ya estás a solas conmigo, y eso me pone feliz.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|No te sueltes, ¿eh? Ya te atrapé, ahora eres mío.
+L|Camina despacio, quiero disfrutar el camino.
+L|Aquí está más tranquilo, y tú estás más calladito.
+L|¿Ves? Este rincón es perfecto para dos.
+L|Te llevo de la mano, no porque seas tímido, sino porque me gusta.
+L|No mires atrás, allá están los que pierden.
+L|Qué obediente eres cuando te tomo de la mano.
+L|Sígueme sin quejarte, que ya vas ganando.
+L|Este rincón lo guardo para mis presas favoritas.
+L|Tranquilo, no muerdo... bueno, a veces.
+L|Te agarré la mano, ahora agárrate a la pared.
+L|No hay escapatoria, y lo sabes.
+L|Ven, que solos se disfruta más la plática.
+L|Paso cortito, que no quiero que te me caigas.
+L|Aquí nadie nos ve, ¿te pones nervioso?
+L|Te di la mano, no te la voy a soltar tan fácil.
+L|Qué bonito se ve el escondite desde aquí.
+L|Ya ves, si cooperas hasta se pone divertido.
+L|No me hagas jalarte, que me gusta más empujar.
+E|Así me gusta, sin prisa y con esa cara de nervios.
+E|¿Ves? No era tan difícil quedarte a solas conmigo.
+E|Respira, que apenas empieza lo bueno.
+E|Me gusta cómo te pones cuando te tengo cerca.
+E|No te me acorrales, que el acorralado eres tú.
+E|Dime algo, pero que me guste.
+E|Esa mirada tuya me dice que ya te convencí.
+E|¿Nervios? Se te nota, y me encanta.
+E|Cierra los ojos, confía en mí un segundito.
+E|Te atrapé y ahora ya no hay devoluciones.
+E|Qué carita pones cuando te hablo bajito.
+E|Me gusta ganar, pero me gusta más que te dejes.
+E|No te muevas, estás muy bien así.
+E|Sabía que ibas a caer, solo faltaba el empujoncito.
+E|Aquí solos, ¿a que se siente distinto?
+E|Eres mío hasta que se acabe el juego.
+E|No me mires así o me pongo más atrevida.
+E|Qué silencio tan bonito, solo tú y yo.
+E|Te la pasas huyendo, pero te gusta que te alcancen.
+E|Confiesa, te divertiste más que yo.
