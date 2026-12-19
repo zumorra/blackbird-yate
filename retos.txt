@@ -1,42 +1,3 @@
-6bfb2357|Pide a su avatar que te asigne un papel y actúa la primera escena sin salir del personaje.
-4785f523|Interpreta a quien suplica clemencia y pide a su avatar que decida tu castigo en personaje.
-213fdf36|Pide a su avatar que finja que la partida sigue y actúa como si te hubiera ganado de nuevo.
-5d7c419b|Cierra los ojos y, en personaje, confiesa a su avatar que llevas toda la partida deseando perder.
-7fccea0f|Suplica a su avatar que te obligue a confesar en voz alta cada deseo prohibido antes de la próxima ronda.
-2003db39|Elogia en voz baja la forma en que su avatar te domina y pide que te repita la orden más dura.
-76bcd09f|Pide a su avatar que te dé una orden de sumisión y descríbele con detalle cómo piensas cumplirla.
-454faeea|Actúa como si te hubieran descubierto desobedeciendo y suplica a su avatar que te imponga el castigo en personaje.
-7e411b1f|Describe a su avatar cómo te pondrías de rodillas si su voz te ordenara no levantarte hasta el final.
-3c4b7b26|Elogia la autoridad de su avatar y confiesa qué parte de tu cuerpo responde cuando te da una orden.
-4e5bf81c|Apuesta con su avatar que si pierdes la próxima ronda gemirás su nombre hasta que te haga callar.
-38b12226|Pide a su avatar que te hable como a una propiedad y confiesa en voz baja lo que esa voz te provoca.
-5c6fca2a|Interpreta a quien entrega el control y pide a su avatar que decida cada movimiento de tu avatar.
-91acdf86|Dile a su avatar que te gusta cuando manda y pide que te ordene quitar una prenda virtual si se puede.
-a219a0f4|Sostén la mirada de su avatar y elogia su boca virtual con palabras que te hagan temblar al decirlas.
-74c0e160|Apuesta que la próxima ronda la ganarás sin apartar los ojos de su avatar y pide el premio que deseas.
-df583690|Implora a su avatar que te haga suplicar en personaje antes de concederte el permiso de tocar tu avatar.
-e636904a|Elogia la paciencia de su avatar para dominarte y confiesa cuánto deseas que se agote dominando a tu avatar.
-9cdcf7bf|Pide a su avatar que te ponga una regla de sumisión para la próxima ronda y repítela como juramento.
-019b0898|Interpreta a quien solo obedece si le hablan al oído y pide a su avatar que te pruebe en personaje.
-98767616|Haz que su avatar te elogie con voz de mando y responde con una reverencia lenta mientras jadeas.
-f9c137f4|Propón que quien gane la próxima ronda dicte una pose y que el avatar de quien pierda la ejecute sin quejarse.
-6e775971|Pide a su avatar que te ordene confesar en personaje una fantasía y descríbela con la voz entrecortada.
-2eb222c7|Elogia el tono con que su avatar te controla y pide que te diga qué haría si desobedecieras.
-303785dc|Actúa como quien acaba de entregarse y pide a su avatar que te imponga una marca virtual en tu avatar.
-90df94f1|Apuesta que si pierdes la próxima ronda describirás en voz alta todo lo que harías bajo las órdenes de su avatar.
-c1348778|Pide a su avatar que finja que eres su juguete y confiesa qué orden te gustaría oír primero.
-260adb8a|Elogia a su avatar por lo bien que te hace desear perder y pide que te lo recuerde con una amenaza suave.
-ce1ad5ed|Interpreta a quien suplica una orden más y pide a su avatar que te la niegue hasta que gimas.
-32a8d97c|Reta a su avatar a dominarte con una sola frase y confiesa en voz alta si lo logró o no.
-3938fb89|Pide a su avatar que te ordene actuar como su pareja obediente y prueba una orden en personaje.
-0e72b1ba|Elogia la seguridad con que su avatar te somete y pide que te diga cuánto le gusta verte obedecer.
-ac923163|Propón que la próxima ronda se juegue por una orden de dominación y describe cuál pedirías.
-db0dc0d1|Confiesa a su avatar que te gusta cuando te regaña en personaje y pide que lo haga en voz baja.
-5bba860a|Pide a su avatar que te haga arrodillar en la ficción y elogia su mando mientras obedeces despacio.
-a5526e96|Actúa como si te hubieran descubierto mirando demasiado y pide a su avatar que te interrogue en personaje.
-ebc4bcc4|Apuesta con su avatar que obedecerás cada orden suya durante la próxima ronda y pide que elija la primera.
-87dec4dc|Elogia en voz baja el control que su avatar tiene sobre ti y confiesa qué te hace desear ceder más.
-b7d46267|Pide a su avatar que te asigne un papel de servicio y responde en personaje con un jadeo de entrega.
 f0cd4fc8|Interpreta a quien teme desobedecer y pide a su avatar que te calme con una orden dicha al oído.
 708636f8|Pide a su avatar que te elogie como si fueras su debilidad y confiesa qué elogio te hace gemir más despacio.
 51e5d978|Cuenta de diez a uno con un jadeo en cada número y pide a su avatar que elija el más desesperado.
@@ -118,3 +79,42 @@ f688717b|Actúa como si su avatar estuviera a punto de desvestirse y pídele que
 4b34441a|Describe cómo seducirías a su avatar usando solo la voz durante una canción lenta imaginaria.
 ac263eb0|Haz que su avatar te ponga una orden en forma de pregunta y responde solo con un susurro largo.
 0320b0f6|Pide a su avatar que te despida en personaje con una orden y despídete con un jadeo que suene a promesa.
+ce48a64f|Cuéntale a su avatar qué le quitarías de la ropa primero si su avatar lo permite y gime al describir la última prenda.
+bc2dca3e|Pide a su avatar que te provoque moviendo la ropa de su avatar y responde con un jadeo largo.
+3b2b2fa1|Describe la pose más provocadora de tu avatar y pide a su avatar que la corrija con voz de mando.
+76d864db|Gime mientras su avatar te ordena mantener una pose y sube el tono cuando te elogie.
+3d3f036d|Confiesa qué fantasía te excita más y pídele a su avatar que la repita con voz lenta.
+77f32607|Pide a su avatar que te haga contar una fantasía sin usar la palabra sexo y jadea al lograrlo.
+e22983ed|Haz que su avatar te ordene quitarte una prenda si tu avatar lo permite y gime al ver cómo queda tu avatar.
+13a17079|Pide a su avatar que te ponga en una pose de sumisión y gime cuando diga que te ves bien.
+830f0ed8|Cuenta cómo usarías la ropa de su avatar para provocar y termina con un gemido contenido.
+ce850009|Pide a su avatar que te haga gemir con una sola orden y demuestra que puede lograrlo.
+227991d6|Describe la fantasía de desvestir a su avatar prenda por prenda si su avatar lo permite y jadea en cada pausa.
+564c4813|Pide a su avatar que te rete a posar sin moverte y gime cuando te ordene ceder.
+731384b5|Susurra qué parte de la ropa de su avatar te distrae y pide que la ajuste muy despacio.
+a81d37aa|Haz que su avatar te dicte una pose y gime cada vez que corrija un detalle de tu avatar.
+1c83ae1f|Cuenta una fantasía donde tu avatar domina la escena y pide a su avatar que obedezca en voz baja.
+d6bc3f54|Pide a su avatar que te provoque con una orden breve y responde con tres jadeos distintos.
+a6022e8f|Describe cómo tu avatar se insinúa con la ropa puesta y pide a su avatar que no aparte la vista.
+eb6379ee|Pide a su avatar que te haga confesar qué pose te excita más y demuéstrala con tu avatar.
+0becb633|Gime mientras su avatar te ordena contar una fantasía y sube el volumen al final.
+61afdc76|Pide a su avatar que te quite la ropa virtual con calma si su avatar lo permite y describe cada prenda entre jadeos.
+bf7a96cf|Haz que su avatar te ordene ponerle una prenda virtual si su avatar lo permite y gime al describir cómo se ve.
+8e3602f1|Pide a su avatar que te cuente una fantasía con lujo de detalle y responde con un gemido largo.
+c40f3eb0|Describe la pose en la que tu avatar se siente más deseable y pide a su avatar que la elogie.
+2ca71a17|Pide a su avatar que te haga repetir una fantasía en voz baja y gime al final de cada frase.
+8bda738b|Cuenta qué harías con la ropa de su avatar si tuvieras permiso y jadea al confesarlo.
+bb9dc126|Pide a su avatar que te ordene moverte como en una fantasía y sigue el ritmo con jadeos.
+e3948798|Haz que su avatar te provoque con una pose y responde describiendo lo que te hace sentir.
+3902dd7b|Pide a su avatar que te haga gemir sin tocarte y describe cómo lo lograría con la voz.
+d03912ca|Susurra una fantasía en la que su avatar te desviste muy despacio y gime al llegar al final.
+8a3f21f7|Describe cómo tu avatar se acerca con la ropa ajustada y pide a su avatar que te detenga.
+25d1d6da|Pide a su avatar que te haga contar tres fantasías y deja un jadeo después de cada una.
+b3b6b4ef|Haz que su avatar te ordene gemir con una palabra y cambia el tono cada vez que la repita.
+25a7b4fa|Cuéntale a su avatar qué prenda le pondrías si su avatar lo permite y cómo reaccionarías al verla puesta.
+736ce882|Pide a su avatar que te haga elegir qué prenda dejar puesta y gime al confesar tu elección.
+f9f135fc|Describe una pose de dominación con tu avatar y pide a su avatar que te obedezca sin hablar.
+be8c5565|Pide a su avatar que te haga confesar qué fantasía contarías solo con la voz y gime al hacerlo.
+0c43f67b|Haz que su avatar te ordene posar como si te estuviera desvistiendo y gime al mantenerla.
+6f8024cd|Cuenta cómo usarías tu voz para que su avatar ceda y termina con un jadeo de victoria.
+4011ae4a|Pide a su avatar que te despida con una orden y responde con un gemido que prometa más.
