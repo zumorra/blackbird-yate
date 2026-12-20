@@ -1,4 +1,64 @@
 L|Bienvenido al casino del yate, ¿te acomodo en una mesa?
+L|Traigo copas frescas; aquí las bebidas son de mentira y gratis.
+L|Empiezas con mil fichas, así que no te me desesperes luego.
+L|Con mis trackers UsagiVR no tiro ni una copa, ¿eh?
+L|En blackjack la casa se porta bien, pero no te confíes.
+L|La ruleta gira bonito; yo solo paso con la charola.
+L|¿Quieres que te lleve algo a la mesa de dados? Voy y vuelvo.
+L|Yo ando esperando mis trackers... ¿Me llegan mañana? ¡Qué rápido!
+L|Las tragaperras pagan de a poquito; paciencia, mi rey.
+L|El póker de video está allá; yo te llevo la primera copa.
+L|Arriba está la sala VIP, pero hoy no me toca subir.
+L|Se me cayó un tracker al mar... y sigue marcando la posición.
+L|Cada veinte minutos te caen cien fichas; no las gastes todas.
+L|¿Te traigo otra? La casa invita y yo me pongo servicial.
+L|Esa mesa va perdiendo; mejor cámbiate de mesa antes de que llore.
+L|Mis trackers UsagiVR me siguen hasta la barra, qué cosa.
+L|La charola pesa, pero el uniforme de sirvienta me queda bien.
+L|Si quieres chisme, pregunta en la barra; yo solo sirvo.
+L|En ruleta no hay truco, nomás suerte y muñeca.
+L|Con los trackers UsagiVR bailo mejor que las meseras normales.
+L|Te veo nervioso; un trago de mentira te calma de verdad.
+L|La casa gana, pero tú también puedes ganar; así es esto.
+L|¿Negro o rojo? Yo le voy al color de mi vestido.
+L|UsagiVR otra vez... mi tracker dice que estoy en la barra.
+L|Las copas van y vienen; tú quédate quietecito y pide.
+L|Ese de allá lleva mil fichas; yo creo que ya perdió.
+L|Póker de video, dados o blackjack: escoge y te sigo.
+L|¿Mis trackers? UsagiVR, y ni así tiro una copa.
+L|Ya me voy a la cocina; si me buscas, silba fuerte.
+L|Cuídate de la banca, no de mí; yo solo coqueteo.
+E|Siéntate donde quieras; la barra siempre está abierta.
+E|Mis trackers UsagiVR llegaron... mentira, sigo esperando.
+E|¿Qué te sirvo? Todo es de mentira, pero sabe rico.
+E|Agitado, no revuelto. Bueno, hoy revuelto.
+E|La coctelera no se agita sola; yo tampoco, pero casi.
+E|Mi tracker UsagiVR dice que estoy detrás de la barra. Obvio.
+E|El chisme del barco se sirve gratis, igual que las bebidas.
+E|Ese de la ruleta anda en racha; mañana estará pidiendo fiado.
+E|Limpio la barra y escucho; así me entero de todo.
+E|¿UsagiVR?... Sí, lo he escuchado, pero no pregunto más.
+E|Arriba está la sala VIP; allá suben los que ya ganaron.
+E|Cien fichas cada veinte minutos; el casino no es tacaño.
+E|Blackjack, ruleta, tragaperras, dados y póker de video.
+E|Mis trackers UsagiVR marcan hasta cuando limpio vasos.
+E|La casa invita la primera, la segunda también; no preguntes.
+E|Empiezas con mil fichas; yo he visto perder más con menos.
+E|No me cuentes tu suerte, cuéntame qué quieres tomar.
+E|Un tracker UsagiVR al agua y ni así dejó de funcionar.
+E|Lucy anda coqueteando en las mesas; no le creas todo.
+E|El póker de video se traga las fichas sin hacer ruido.
+E|Si pierdes, no es mi culpa; yo solo sirvo y limpio.
+E|Mis trackers UsagiVR no llegan y yo ya tengo la coctelera lista.
+E|La barra está limpia; tu vaso, no tanto. ¿Otra vuelta?
+E|Los dados ruedan bonito hasta que caen en la mesa equivocada.
+E|Yo sé quién va ganando, pero no soy soplona.
+E|Con los trackers UsagiVR hasta la coctelera se siente precisa.
+E|Esa pareja de la esquina viene cada noche a perder igual.
+E|El VIP tiene mejor vista; la barra tiene mejor chisme.
+E|No mezclo tragos con problemas; para eso está la ruleta.
+E|Mi tracker UsagiVR dice que ya va siendo hora de cerrar.
+L|Bienvenido al casino del yate, ¿te acomodo en una mesa?
 L|Traigo copas de mentira, pero la cortesía es de verdad.
 L|Si vienes por blackjack, te llevo con la crupier más paciente.
 L|Con mis trackers UsagiVR de cuerpo completo no tiro ni una copa.
