@@ -1,30 +1,3 @@
-304c447f|Pide a su avatar que te invite a un baile lento y baja la mano por su espalda virtual mientras le susurras.
-7cc5760a|Pide a su avatar que te tape los ojos virtuales con las manos y describe en voz baja lo que imaginas que hace.
-5d07fecb|Haz que su avatar te guíe con una mirada y gime cada vez que te indique acercarte o retroceder.
-fa20c83a|Pide a su avatar que te diga qué expresión de tu avatar le provoca más y hazla mientras dejas un gemido.
-5598bc97|Describe cómo besarías las palmas virtuales de su avatar mientras le prometes que después habrá más.
-379ef17d|Propón a su avatar un papel de mando y otro de entrega; abre el juego con una orden susurrada.
-281f8328|Describe con voz temblorosa el primer sonido que te gustaría oír de su avatar cuando ceda.
-e1dd2105|Cuenta al oído de su avatar una escena de sometimiento y detente justo antes del final para pedir permiso.
-930e7a75|Pide a su avatar que te prohíba una palabra y responde con un jadeo cada vez que la digas.
-dcf1768a|Haz que su avatar te hable como si fueras parte de su voluntad y responde con un suspiro de entrega.
-92c142c4|Susurra a su avatar qué harías si te diera permiso para tomar la iniciativa durante un minuto.
-c33462e7|Pide a su avatar que te describa una orden con lujo de detalle y gime cuando llegue a la parte que más te excite.
-2b00afd3|Confiesa a su avatar cuál es la orden que más te cuesta pedir y pronúnciala en voz baja.
-a28f2be5|Narra con voz de mando cómo llevarías a su avatar al límite de la obediencia y termina con una orden directa.
-5567b4dc|Describe el premio virtual que inventarías para una obediencia y pide a su avatar que lo apruebe.
-a9ff8462|Haz que su avatar te provoque solo con sonidos y responde con una frase entrecortada por el deseo.
-ff6dc2cf|Pide a su avatar que te ponga un límite para la partida y respétalo mientras describes lo que te provoca.
-85c6dda7|Elige con su avatar una palabra de pausa y úsala al final de una fantasía susurrada para detenerte.
-77ddedc0|Describe a su avatar el ritmo de tus jadeos como si fueran una orden y pide que lo siga con la voz.
-fe772281|Pide a su avatar que te haga repetir una frase de entrega y cambia el volumen en cada repetición.
-bdc7576a|Susurra a su avatar lo que harías si te ordenara esperar sin moverte y gime al imaginar la espera.
-f6f43782|Pide a su avatar que te describa cómo te dominaría con la mirada y responde bajando la voz hasta el susurro.
-2802b6e0|Haz que su avatar te dé una orden al oído y obedece solo después de pedir permiso con un gemido.
-749d689b|Cuenta a su avatar una fantasía de rol donde tú mandas y pide que te interrumpa con una súplica.
-f33d0342|Pide a su avatar que te haga describir lo que sientes al oír su voz de mando y termina con un jadeo.
-620ab487|Susurra a su avatar qué parte de su avatar te hace perder la compostura y pide que la mueva despacio.
-eab67e86|Haz que su avatar te diga qué haría si te tuviera a su merced y responde con una súplica entrecortada.
 a6630432|Pide a su avatar que te dé una orden que dure toda la partida y repítela antes de cada ronda.
 6f2d13e9|Pide a su avatar que te pregunte hasta dónde llegarías y responde con una fantasía susurrada.
 7a1e0263|Ordena a su avatar que se quede de espaldas y describe en voz baja lo que harías sin moverte.
@@ -118,3 +91,30 @@ b3a73c0e|Pide a su avatar que te diga al oído cómo te dominaría sin tocarte y
 7264751d|Haz que su avatar te ordene hablar con voz temblorosa y exagera el temblor mientras obedeces.
 26a79a1c|Haz que su avatar te ordene imitar su tono de mando y gime cuando consigas sonar convincente.
 7e217c45|Pide a su avatar que te ordene retirarte despacio y vuelve solo cuando te llame.
+364478d9|Pide a tu avatar una orden para respirar más rápido y obedece hasta que te delates con un jadeo.
+642c9c8a|Cuenta a tu avatar una fantasía en una pista de baile y describe cómo te dominaría con una orden.
+0d8a664e|Baila para tu avatar con la mirada fija y pide que te ordene bajar el ritmo cuando te acerques.
+117fb10d|Obedece a tu avatar durante una canción completa y agradece cada orden con un gemido corto.
+ee9284b9|Ordena a tu avatar que te dicte una coreografía sensual y ejecútala con la respiración entrecortada.
+6dc5c87c|Describe a tu avatar la fantasía de bailar contigo bajo su mando y pide que marque cada paso.
+f79629ce|Pide a tu avatar una orden para cada movimiento de tu baile y cúmplelas sin decir una palabra.
+b66633df|Confiesa a tu avatar la fantasía de que te someta con una orden susurrada y muestra cómo obedecerías.
+6c015b0c|Haz que tu avatar te ordene bailar junto a tu avatar y gime cuando la orden se vuelva insoportable.
+37d04f17|Haz que tu avatar cuente una fantasía de baile y responde moviendo tu avatar como si ya te dominara.
+5aacb25b|Baila con una mano en la cadera virtual y la otra extendida hacia tu avatar; gime al girar.
+a72a3c4d|Cuenta a tu avatar la fantasía de obedecer cada capricho mientras su voz te provoca durante una canción.
+17a73907|Pide a tu avatar que te ordene señalar con un dedo virtual la parte de tu avatar que deseas y obedece.
+3fe2eabe|Obedece a tu avatar por el tiempo que tarde en describir una fantasía y gime cuando termine.
+54143938|Obedece a tu avatar mientras cuentas hasta veinte y confiesa en voz alta cada orden que te cueste más.
+4d6b196d|Pide a tu avatar que te ordene cambiar de pose cada vez que suene la música y obedece sin dudar.
+229e6135|Haz que tu avatar te invite a bailar y sigue cada paso que invente mientras jadeas al final.
+8fa094bc|Cuenta a tu avatar una fantasía de baile lento donde cada orden te acerque más y pide que la cumpla.
+b47f543c|Obedece a tu avatar durante el tiempo que dure un beso virtual y pide que te avise antes de soltarte.
+f7c0f840|Pide a tu avatar que te dé una orden para cada latido que sientas y cúmplelas con la voz quebrada.
+d7ed26fe|Pide a tu avatar que te ordene inventar un paso nuevo y bautizarlo con una palabra de deseo.
+7b54b120|Pide a tu avatar que te ordene hablar de tu deseo sin usar la palabra amor y obedece con voz ronca.
+c2a03c79|Cuenta a tu avatar una fantasía frente a un espejo virtual y describe cómo te ordenaría mirarte.
+4bb6ae39|Pide a tu avatar que te ordene hacer una reverencia virtual y mantén la postura mientras te mira.
+9029808b|Baila para tu avatar con movimientos lentos y pide que te ordene detenerte justo antes de gemir.
+af5a2970|Obedece a tu avatar durante todo un baile y pide que te haga repetir la orden favorita al final.
+ef8fd923|Pide a tu avatar que te ordene besar el aire cerca de tu avatar y gime como si lo lograras.
