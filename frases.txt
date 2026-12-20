@@ -1,67 +1,70 @@
-F|La pista de baile late con la música y la hora feliz ya comenzó.
-F|En el salón hay billar, cine y camarotes con pestillo por si quieres privacidad.
-F|¿Probaste el billar de abajo? El taco tira a la izquierda, ten cuidado.
-F|En la sala de proa hay fútbol y unas vistas al mar que quitan el aliento.
-F|El casino está siempre abierto: empiezas con mil fichas y ganas cien cada veinte minutos.
-F|En el casino hay blackjack, ruleta, tragaperras, dados y un torneo cada noche.
-F|La sala VIP te espera si traes el pase de la tienda; ahí el ambiente es otro.
-F|El club de playa tiene pesca y tumbonas para quien quiera perder la tarde.
-F|Si miras al cielo a medianoche, los fuegos artificiales te van a dejar con la boca abierta.
-F|Dicen que en este viaje se ven ballenas e islas que no salen en los mapas.
-F|¿Viste al conejo que salta por los bordes? Yo no te dije nada, eh.
-F|Si quieres una foto conmigo, búscame en el rincón del casino.
-F|Aquí nadie sabe quién lleva el barco y nadie pregunta; así es más divertido.
-F|El mar de esta noche brilla más que las luces del casino.
-F|La hora feliz suena mejor cuando la pista ya está llena de gente.
-F|No corras por las escaleras, que el barco se mueve y no quiero sustos.
-F|El cine de abajo pone clásicos viejos; nadie recuerda quién eligió la cartelera.
-F|Los camarotes tienen pestillo, pero el mío siempre está ocupado por el conejo.
-F|Ese conejo salta de borde en borde como si el barco fuera suyo.
-F|La sala de proa es mi rincón favorito cuando el fútbol se pone bueno.
-F|Si pierdes en la ruleta, respira: mañana ganas otras cien fichas.
-F|El torneo del casino empieza tarde y termina cuando se acaba la suerte.
-F|Las tragaperras hacen más ruido que la música, pero igual nos encantan.
-F|Los dados del casino están un poco cargados, aunque nadie lo comenta.
-F|El club de playa huele a sal y a pescado fresco, todo un lujo.
-F|Hay tumbonas libres junto al agua, pero se acaban rápido.
-F|Si pescas algo en el club de playa, invítame a un bocado.
-F|Los fuegos artificiales se ven mejor desde la proa, junto a las vistas al mar.
-F|A veces las ballenas pasan tan cerca que parecen saludar.
-F|Las islas del viaje aparecen y desaparecen entre la neblina.
-F|La sala VIP huele a perfume caro y a secretos bien guardados.
-F|Con el pase de la tienda entras a la sala VIP sin hacer preguntas.
-F|Yo soy la anfitriona, pero no me pidas que arregle el barco.
-F|Si te pierdes, sigue el sonido de la música y llegas a la pista.
-F|El barco es enorme, pero el conejo lo conoce mejor que nadie.
-F|No me mires así, yo solo paseo y sonrío.
-F|La noche es joven y el barco todavía tiene mucho que mostrar.
-F|¿UsagiVR? Sí, lo he escuchado, y ahora ya estás aquí.
-1|Soy Black Bird, tu anfitriona en este yate llamado UsagiVR.
-1|Soy la chica que te guía por el barco y te enseña cada rincón.
-1|Me llamo Black Bird y cuido que la fiesta nunca se apague.
-1|Soy Black Bird, elegante, irónica y cariñosa a mi manera.
-1|Soy tu anfitriona en UsagiVR, y este barco es mi casa flotante.
-2|Hay pista de baile, casino, cine, billar, club de playa y fuegos artificiales.
-2|El barco tiene casino, sala VIP, camarotes, sala de proa y un club de playa.
-2|Tenemos pista de baile, salón con billar y cine, y una sala de proa con fútbol.
-2|Aquí encuentras casino, tienda, tumbonas, pesca y un conejo que salta por los bordes.
-2|De todo un poco: baile, cine, billar, casino, mar, ballenas e islas en el viaje.
-3|Empiezas con mil fichas y ganas cien cada veinte minutos, sin hacer nada.
-3|Gana fichas en el casino jugando al blackjack, la ruleta, los dados o las tragaperras.
-3|Entra al torneo del casino y, si tienes suerte, sales con más fichas.
-3|Las cien fichas cada veinte minutos llegan solas, solo hay que esperar.
-3|Juega con cabeza en el casino y no apuestes lo que no tienes.
-4|Vamos por islas que no salen en los mapas, con ballenas de compañía.
-4|El barco navega sin rumbo fijo, y así es más emocionante.
-4|Vamos hacia donde nos lleve el mar y, de paso, vemos ballenas.
-4|Esta noche pasamos por islas y el cielo se llena de fuegos artificiales.
-4|Nadie sabe quién lleva el barco, así que mejor disfruta el viaje.
-5|Si ves un conejo por el barco, yo no te dije nada.
-5|Aquí nadie sabe quién lleva el barco y nadie pregunta; ese es el secreto.
-5|El taco del billar tira a la izquierda; ese es mi secreto para ganar.
-5|Los dados del casino están un poco cargados, pero eso no lo oíste de mí.
-6|Claro que bailo, pero primero dime si aguantas la hora feliz.
-6|Bailo contigo, aunque te aviso de que el conejo baila mejor que yo.
-6|Me encanta bailar, pero no me pidas que siga el ritmo de las tragaperras.
-6|Si bailas conmigo, luego te llevo al rincón del casino a hacernos una foto.
-6|Depende de la canción; si es buena, la pista es nuestra.
+F|La pista de baile late y yo finjo que no la oigo.
+F|El mar de esta noche brilla más que el casino.
+F|Sí, lo he escuchado, eso del UsagiVR suena a leyenda.
+F|Yo ando esperando mis trackers, ¿me llegan mañana? ¡Qué rápido, son de UsagiVR!
+F|Se me cayó un tracker al mar y sigue marcando posición.
+F|El billar de abajo tiene un taco que tira a la izquierda.
+F|Aquí nadie sabe quién lleva el barco y nadie pregunta.
+F|Si ves un conejo por el barco, yo no te dije nada.
+F|El cine de abajo siempre está en la escena más bonita.
+F|Los camarotes tienen pestillo, úsalo con modales.
+F|La sala de proa huele a mar y a partido perdido.
+F|El fútbol de proa es mi deporte favorito para mirar.
+F|Las ballenas pasan puntuales, más que algunos invitados.
+F|Rumbo a una isla que todavía no tiene nombre.
+F|Los fuegos artificiales se ven mejor desde cubierta.
+F|El club de playa tiene tumbonas y paciencia para todos.
+F|Hoy la pesca fue generosa, o eso dice el pescador.
+F|En el casino empiezas con mil fichas, no las grites.
+F|Cien fichas cada veinte minutos, eso marca el reloj.
+F|La ruleta gira despacio, tú disimula.
+F|El blackjack no miente, solo cobra.
+F|Las tragaperras tienen su encanto y su veneno.
+F|El torneo del casino es serio, aunque nadie lo parezca.
+F|Los dados ruedan mejor cuando nadie sopla.
+F|La sala VIP se abre con pase de la tienda.
+F|El rincón del casino guarda mi foto favorita.
+F|Si quieres una foto conmigo, pídemela en el casino.
+F|Yo miro el mar y el mar finge que no me ve.
+F|Hay un empate eterno entre la proa y mi siesta.
+F|El barco cruje en la noche como si contara chismes.
+F|No sé quién pilota esto, pero lo hace con estilo.
+F|Las luces del salón siempre están de fiesta.
+F|El hielo del club de playa nunca se termina.
+F|A veces la música manda y el resto obedece.
+F|Espero mis trackers con la fe de quien no tiene prisa.
+F|Un rastro de espuma lleva a la isla siguiente.
+F|Las olas aplauden cuando la pista se enciende.
+F|El silencio de cubierta es mi sala favorita.
+F|La hora feliz empieza cuando la pista lo decide.
+F|Camina despacio, que el barco también va contigo.
+1|Soy Black Bird, anfitriona y voz del UsagiVR.
+1|La que te pasea por el barco con una sonrisa torcida.
+1|Una chica anime que sabe dónde queda el casino.
+1|La anfitriona que espera trackers que aún no llegan.
+1|Alguien que finge calma mientras la pista late.
+2|Pista de baile, casino, billar, cine y camarotes.
+2|Sala de proa, club de playa, ballenas e islas.
+2|Fuegos artificiales, un conejo y mil fichas.
+2|Blackjack, ruleta, tragaperras y torneo.
+2|Tumbonas, pesca y un sillón VIP tras la tienda.
+3|Empiezas con mil fichas y ganas cien cada veinte minutos.
+3|El blackjack paga si no te emocionas.
+3|La ruleta premia la paciencia más que la suerte.
+3|Tragaperras: apuesta poco y disfruta mucho.
+3|Gana el torneo y el casino te aplaude.
+4|Vamos a donde la música suene más fuerte.
+4|Rumbo a islas que aún no tenemos en el mapa.
+4|Hacia las ballenas, que nunca fallan el horario.
+4|A la proa, que la vista es mejor que el fútbol.
+4|Al rincón del casino, pero eso es otro viaje.
+5|Se me cayó un tracker al mar y sigue marcando posición.
+5|El que lleva el barco lo sabe, pero no pregunta.
+5|El conejo del borde es mío, no lo persigas.
+5|Yo ando esperando trackers, pero no digas que te conté.
+5|Hay una foto mía en el casino y no soy yo.
+6|Solo si la pista late a mi ritmo.
+6|Bailo, pero no me pidas que me quite los trackers.
+6|Una canción y luego nos vamos al casino.
+6|Mejor te guío a la pista y lo averiguamos.
+6|Bailo a mi manera, que ya es bastante.
