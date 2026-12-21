@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón bien escondido.
-L|Dame la mano y no me sueltes, ¿va?
-L|Por aquí, calladito y sin chistar.
-L|Tú sígueme, que yo sé dónde escondernos.
-L|Mmm, ven, que quiero tenerte cerquita.
-L|Silencio y camina pegadito a mí.
-L|¿Ves ese rincón? Pues ahí te llevo.
-L|No voltees, solo sigue por donde te llevo.
-L|Apúrate, antes de que alguien nos alcance.
-L|Toma mi mano, no quiero que te me escapes.
-L|Nadie mira, nadie escucha, ven conmigo.
-L|Te atrapé, ahora eres mío, sígueme.
-L|Ven, que tengo algo que decirte en privado.
-L|Ese rincón está libre y tú también, ¿no?
-L|Nada de quejidos, solo ven conmigo.
-L|Camina despacito, que luego corremos.
-L|Que nadie sospeche de nosotros, tú ven.
-L|Agarra mi mano y deja de temblar, guapo.
-L|Por aquí, que ya quiero un ratito a solas.
-L|Te gané, ahora me toca cobrarme el premio.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Toma mi mano y no me hagas esperar, ¿sí?
+L|Ya te atrapé, ahora te llevo a un lugar más privado.
+L|No mires atrás, la diversión empieza allá.
+L|Camina junto a mí y déjame llevarte al rincón.
+L|Te tomé de la mano, no pienso soltarte tan fácil.
+L|Sígueme sin chistar, tengo un lugar perfecto para ti.
+L|Ese rincón está vacío y tú ya vienes conmigo.
+L|Nada de excusas, mi mano ya es tuya.
+L|Ven, que quiero susurrarte algo lejos de miradas.
+L|Te llevo a mi rincón favorito, no protestes.
+L|Agarra bien mi mano, que me gusta mandar.
+L|Por aquí, que ya quiero tenerte a solas.
+L|¿Ves ese rincón? Ahí vas a escucharme mejor.
+L|Te encontré, te atrapé y ahora te llevo conmigo.
+L|No te sueltes, que el camino es más divertido.
+L|Vamos a un lugar tranquilo donde yo decido.
+L|Dame la mano y deja que te lleve a mi escondite.
+L|Te juro que ese rincón te va a gustar.
+L|Ya me debes una, y la cobro ahora mismo.
 E|Así me gusta, sin prisa y sin testigos.
-E|¿Nervioso? Qué tierno se te ve cuando callas.
-E|Levanta la cara, quiero verte bien.
-E|Mmm, hueles rico cuando estás nervioso.
-E|No hables, solo mírame a los ojos.
-E|Esta vez te atrapé yo, y no te suelto.
-E|¿Sabes lo que les pasa a los que se esconden?
-E|Te late rapidísimo, se te nota.
-E|Cierra la boca, que se te escapa la risa.
-E|Me gusta cuando te pones así de rojo.
-E|A ver, dime algo bonito o te cobro.
-E|Quédate quietecito, que apenas empiezo.
-E|¿Tanto miedo me tienes? No te muerdo... aún.
-E|Te traje aquí porque me caes muy bien.
-E|No mires el reloj, mírame a mí.
-E|Eres mío por un ratito, ¿te molesta?
-E|Bájale a las ansias, que hay tiempo.
-E|Me encanta ganar, pero contigo es mejor.
-E|Shhh, que tu rubor habla más que tú.
-E|Ya estás aquí, ahora coopera conmigo.
+E|Ahora sí, nadie nos escucha.
+E|Mírame cuando te hablo, no hacia el suelo.
+E|¿Ves cómo te pones cuando estoy cerca?
+E|No me quites los ojos de encima, ¿me oíste?
+E|Te traje hasta aquí porque me caes muy bien.
+E|Me gusta que me sigas sin hacer tanto ruido.
+E|No te escondas, que apenas empiezo a jugar.
+E|Tranquilo, que yo sé hasta dónde llegar.
+E|¿En serio creías que te ibas a escapar de mí?
+E|Te ves mejor cuando estás a mi merced.
+E|Quiero ver cuánto aguantas antes de quejarte.
+E|Dime mi nombre bajito, que quiero oírlo.
+E|Esa carita me dice que ya te rendiste.
+E|No me mires así o me voy a tentar.
+E|Me encanta cuando te pones así conmigo.
+E|Aquí mando yo, y tú te dejas consentir.
+E|Acércate más, que no muerdo tan fuerte.
+E|¿Quieres que te diga lo que pienso hacer contigo?
+E|Solo quedamos tú y yo, y eso me gusta.
