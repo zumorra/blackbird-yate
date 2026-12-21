@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano y no me hagas esperar, ¿sí?
-L|Ya te atrapé, ahora te llevo a un lugar más privado.
-L|No mires atrás, la diversión empieza allá.
-L|Camina junto a mí y déjame llevarte al rincón.
-L|Te tomé de la mano, no pienso soltarte tan fácil.
-L|Sígueme sin chistar, tengo un lugar perfecto para ti.
-L|Ese rincón está vacío y tú ya vienes conmigo.
-L|Nada de excusas, mi mano ya es tuya.
-L|Ven, que quiero susurrarte algo lejos de miradas.
-L|Te llevo a mi rincón favorito, no protestes.
-L|Agarra bien mi mano, que me gusta mandar.
-L|Por aquí, que ya quiero tenerte a solas.
-L|¿Ves ese rincón? Ahí vas a escucharme mejor.
-L|Te encontré, te atrapé y ahora te llevo conmigo.
-L|No te sueltes, que el camino es más divertido.
-L|Vamos a un lugar tranquilo donde yo decido.
-L|Dame la mano y deja que te lleve a mi escondite.
-L|Te juro que ese rincón te va a gustar.
-L|Ya me debes una, y la cobro ahora mismo.
-E|Así me gusta, sin prisa y sin testigos.
-E|Ahora sí, nadie nos escucha.
-E|Mírame cuando te hablo, no hacia el suelo.
-E|¿Ves cómo te pones cuando estoy cerca?
-E|No me quites los ojos de encima, ¿me oíste?
-E|Te traje hasta aquí porque me caes muy bien.
-E|Me gusta que me sigas sin hacer tanto ruido.
-E|No te escondas, que apenas empiezo a jugar.
-E|Tranquilo, que yo sé hasta dónde llegar.
-E|¿En serio creías que te ibas a escapar de mí?
-E|Te ves mejor cuando estás a mi merced.
-E|Quiero ver cuánto aguantas antes de quejarte.
-E|Dime mi nombre bajito, que quiero oírlo.
-E|Esa carita me dice que ya te rendiste.
-E|No me mires así o me voy a tentar.
-E|Me encanta cuando te pones así conmigo.
-E|Aquí mando yo, y tú te dejas consentir.
-E|Acércate más, que no muerdo tan fuerte.
-E|¿Quieres que te diga lo que pienso hacer contigo?
-E|Solo quedamos tú y yo, y eso me gusta.
+L|Toma mi mano, que te llevo a un rincón más privado.
+L|No me sueltes, ya casi llegamos a mi lugar favorito.
+L|Ven conmigo, aquí hay demasiada gente curiosa.
+L|Sígueme sin hacer preguntas, te va a gustar.
+L|Te llevo a un rincón donde nadie nos va a interrumpir.
+L|Dame esa mano, quiero tenerte cerca un rato.
+L|No mires atrás, yo sé bien adónde vamos.
+L|Camina sin quejarte, que yo voy guiando.
+L|Me gusta cómo se siente tu mano entre la mía.
+L|Ven, que quiero susurrarte algo lejos de todos.
+L|Obedece y camina, este rincón es solo para nosotros.
+L|Te agarré la mano, ahora no hay vuelta atrás.
+L|Quietecito, que te estoy llevando a mi escondite.
+L|Sigue mi ritmo y no me hagas esperar.
+L|Ese rincón me llama la atención desde hace rato.
+L|Toma, te llevo yo, que conozco el mejor escondite.
+L|No te pongas nervioso, solo vamos a platicar.
+L|Ven, que quiero verte de cerca sin tanta gente.
+L|Tu mano dice que sí, aunque tú te hagas el tímido.
+L|Por aquí, que ya quiero tenerte a solas conmigo.
+E|Así me gusta, sin prisa y sin que nadie nos vea.
+E|Ya estás aquí conmigo, ¿y ahora quién te salva?
+E|No te me pongas nervioso, se te nota bonito.
+E|Me encanta cuando bajas la mirada así.
+E|Aquí mando yo, pero te prometo que te va a gustar.
+E|Tan calladito y con esas orejas rojas, qué lindo.
+E|Te traje hasta acá porque me caes demasiado bien.
+E|No te voy a soltar, así que relájate tantito.
+E|Quiero ver hasta dónde aguantas mi juego.
+E|Eres más fácil de atrapar de lo que esperaba.
+E|¿Sabes qué es lo mejor de tenerte en mi rincón?
+E|Nadie nos escucha, así que puedes ser sincero.
+E|Me estás gustando más de lo que debería.
+E|No me mires así, me vas a hacer perder la calma.
+E|Yo pongo las reglas y tú te dejas consentir.
+E|Tienes cara de que vas a hacer todo lo que diga.
+E|Chistoso, atrapado y todavía con esa sonrisita.
+E|Tan cerca que hasta puedo oírte respirar.
+E|Respira, que apenas empieza lo bueno.
+E|Al final no eras tan difícil de convencer.
