@@ -1,43 +1,3 @@
-a84bec05|Muerde el aire cerca del oído de su avatar y suelta un jadeo que suene a deseo contenido.
-cd0f16fa|Pide permiso para añadir una prenda virtual a su avatar y elige la que más aumente tu deseo.
-1b974cf5|Pide a su avatar que elija una prenda virtual para tu avatar y póntela aunque te avergüence.
-af754293|Sostén la mirada de su avatar y describe en voz baja qué parte de tu avatar querrías que esa mirada recorriera primero.
-3b15c294|Acerca tu avatar hasta rozar la frente virtual de su avatar y confiesa cuánto te excita esa distancia.
-30fe2f34|Haz una mímica lenta de deseo frente a su avatar y obliga a tu pareja a adivinar cada gesto antes de explicarlo.
-c4cd02e0|Pon las manos de tu avatar en la nuca y pide a tu pareja que te mire fijo mientras confiesas cuánto te excita esa pose.
-bb558ca4|Junta la mejilla virtual de tu avatar a la de su avatar y susurra una orden temblorosa que tu pareja deba obedecer.
-1c2fed44|Pide a tu pareja que te muestre con mímica una caricia y di en voz alta qué parte de tu avatar querrías que tocara.
-6bc95f18|Haz una mímica de atraer a su avatar por la cintura virtual y describe con voz grave lo que harías cuando cediera.
-665bfb24|Pide a tu pareja que elogie tu mirada más provocadora y repite el gesto solo cuando te lo ordene.
-0a373c3c|Cruza los brazos de tu avatar y reta a tu pareja a hacerte bajar la mirada con una frase que te excite.
-52a6c286|Mira fijamente la boca virtual de su avatar y describe con voz ronca lo que harías si pudieras alcanzarla.
-32563229|Pide a tu pareja que te describa mirándote a los ojos y responde a cada frase con un jadeo contenido.
-b4d9a615|Interpreta con mímica cómo besarías el cuello virtual de su avatar y pide a tu pareja que nombre lo que ve.
-afe3ea90|Siéntate frente a su avatar con las piernas cruzadas y confiesa entre jadeos cuánto te cuesta no acercarte a tu pareja.
-19c7beb3|Elogia la voz de tu pareja y pide que repita tu nombre con el mismo tono que te hace gemir y obedecer.
-0e2c51e2|Acerca la boca virtual al oído de su avatar y susurra una orden que tu pareja deba cumplir con la mirada.
-ef2bd3fd|Simula con mímica que sujetas a su avatar contra una pared virtual y describe con voz ronca lo que harías después.
-a66f8458|Pide a tu pareja que elogie tu pose con las manos detrás de la espalda y confiesa cuál elogio te hace temblar.
-4f25e3e8|Mira fijamente a su avatar mientras te inclinas hacia adelante y susurra lo que te excita de esa cercanía.
-184894ee|Representa con mímica una orden que te excitaría recibir y haz que tu pareja la diga antes de obedecer.
-17f8479f|Pide a tu pareja que te mire en silencio y rompe ese silencio con un gemido cuando la mirada se vuelva insoportable.
-1e9e1359|Coloca las manos de tu avatar sobre los hombros de su avatar y confiesa qué harías si esa cercanía durara toda la ronda.
-248e0038|Elogia la paciencia de tu pareja y pide que te ponga a prueba con una orden que haga temblar tu voz.
-e87d1692|Cierra los ojos virtuales y pide a tu pareja que describa lo que ve en tu avatar hasta que no puedas contener un jadeo.
-937df7ee|Traza con la mano de tu avatar una orden en el aire y pide a tu pareja que la lea con voz de deseo antes de obedecer.
-ea658689|Apoya la espalda virtual contra el pecho de su avatar y pide a tu pareja que te susurre una orden que te haga temblar.
-fab01402|Acerca tu boca virtual a la de su avatar sin tocarla y susurra la orden que te gustaría dar en voz alta.
-b1e4cd0d|Mira a tu pareja a los ojos virtuales y pide que te domine con una orden dicha solo con la mirada antes de cumplirla.
-21668634|Haz que tu avatar se arrodille ante su avatar y describe con voz grave lo que harías desde esa pose.
-0efcefcd|Elogia la sonrisa virtual de su avatar y reta a tu pareja a quitártela con una orden más dura.
-31001cf7|Pide a tu pareja que te sostenga la mirada mientras cuentas tres deseos y gime después del último.
-23577ab4|Inclina la cabeza de tu avatar y sostén una pose provocadora mientras tu pareja decide cuánto dura.
-4fc96650|Haz una mímica de que susurras una indecencia al oído de su avatar y pide a tu pareja que la invente.
-bca6ca74|Haz una mímica de que te acercas sigilosamente a su avatar y pide a tu pareja que te detenga con una mirada de deseo.
-99716097|Pega tu avatar al de tu pareja y describe con detalle lo que harías si la distancia virtual desapareciera.
-8d42f8e2|Pide a tu pareja que te mire de arriba abajo y sostén la pose sin moverte hasta que te ordene acercarte.
-7f8735fc|Haz una pose con un dedo virtual sobre la boca y pide a tu pareja que adivine la orden que escondes.
-c2e1a3c5|Extiende las palmas de tu avatar y pide a tu pareja que ponga en cada una un elogio y una orden que te excite.
 08d79b77|Camina alrededor de su avatar sin dejar de mirar y pide a tu pareja que te siga con los ojos al confesar tu deseo.
 c878caba|Pide a tu pareja que te hable al oído virtual y acerca tu avatar a cada palabra mientras confiesas tu deseo.
 5d82a040|Propón una apuesta para la próxima partida y describe qué prenda virtual le quitarás al ganar si su avatar lo permite.
@@ -118,3 +78,43 @@ d728458c|Apuesta que quien pierda la siguiente partida mantendrá la mirada mien
 a157a703|Pide a tu pareja que diga tu apodo como una orden y obedece de inmediato repitiendo ese apodo entre gemidos.
 6d42d0e3|Inventa un apodo que suene a súplica y úsalo para pedir a tu pareja que te mire de cerca.
 95937314|Pide a tu pareja que te llame solo por un apodo durante la próxima ronda y gime cada vez que lo escuches.
+31d639a4|Baila para tu pareja con la cadera de tu avatar al ritmo de tu voz y gime cuando te ordene parar.
+e21a9a4e|Pide a tu pareja que marque un ritmo con palmadas y mueve tu avatar al compás mientras sueltas un jadeo.
+2f92cb1d|Baila de espaldas a su avatar y describe con voz entrecortada lo que imaginas que tu pareja mira.
+81078fdf|Pide a tu pareja que te ordene bailar sin música y sigue el ritmo de su voz mientras tu avatar se acerca.
+cf986435|Baila muy despacio frente a su avatar y confiesa qué parte de su cuerpo virtual te gustaría rozar con la cadera.
+0aa741a2|Haz que tu avatar baile de rodillas frente a tu pareja y termina con un gemido que suene a súplica.
+b02c866e|Pide a tu pareja que te ordene bailar más rápido y luego más lento mientras tu avatar no aparta la mirada.
+a04ba906|Baila con los brazos de tu avatar alzados y deja que tu pareja elija el momento en que debes bajar la mirada.
+6fd5ebc3|Invita a tu pareja a bailar contigo y mueve tu avatar al ritmo de su respiración mientras susurras una orden.
+da146d0f|Baila muy cerca de su avatar y confiesa cuánto te cuesta seguir el ritmo de su cuerpo virtual.
+b816d915|Pide a tu pareja que elija un apodo para tu avatar y úsalo para presentarte antes de obedecer una orden.
+84c93f9e|Acuerda con tu pareja un apodo que signifique algo más y dilo con voz temblorosa cuando quieras cederle el control.
+d688ced7|Inventa un apodo para tu pareja que solo puedas decir bailando y pronúncialo mientras mueves la cadera de tu avatar.
+8d5ca02c|Pide a tu pareja que te llame por un apodo distinto cada vez que tu avatar se acerque y repítelo antes de retroceder.
+00d58ef5|Elige un apodo que suene a orden y pídele a tu pareja que lo use para hacerte bailar frente a su avatar.
+332b6cd8|Pide a tu pareja que te ponga un apodo y úsalo para suplicar que te ordene quitarte la ropa si el avatar lo permite.
+74fa3616|Declara un apodo para tu pareja y explica con voz ronca qué orden te gustaría escuchar después de pronunciarlo.
+c9799f44|Susúrrale a tu pareja un apodo que solo dirás cuando su avatar esté muy cerca y pídele que se acerque para escucharlo.
+3f6dd3a6|Inventa un apodo que suene a rendición y úsalo para pedir a tu pareja que te ordene bailar más lento.
+4b1fdc75|Pide a tu pareja que te dé un apodo que solo pronuncies al gemir y úsalo ahora con voz de deseo.
+2c64df48|Pide a tu pareja que te dé una orden en voz baja y obedécela mientras tu avatar baila sin apartar la mirada.
+5795a9b0|Reta a tu pareja a ordenarte un movimiento de avatar y ejecútalo tan lento que se te escape un gemido a la mitad.
+e2485d69|Pide a tu pareja que te ordene imitar su último suspiro y hazlo mientras inclinas tu avatar hacia tu pareja.
+42d97f00|Pide a tu pareja que te ordene hacer una reverencia con tu avatar y mantén la mirada mientras obedeces con un jadeo.
+ca40cfb9|Pide a tu pareja que te ordene quedarte inmóvil y usa solo tu voz para suplicar que toque tu avatar.
+c0e228bc|Pide a tu pareja que te ordene susurrarle una fantasía y hazlo al oído virtual con la voz más baja posible.
+7acb4808|Deja que tu pareja elija una orden para tu avatar y ejecútala mientras describes en voz alta cómo te domina.
+9ddd8612|Pide a tu pareja que te ordene mover solo la cadera y obedece al ritmo de sus palabras hasta que te diga basta.
+88bae2b6|Pide a tu pareja que te dé una orden que incluya un apodo y cúmplela mientras gimes ese apodo al final.
+818b767a|Pide a tu pareja que te ordene bajar la voz y confiesa en un susurro lo que harías con su avatar.
+1991b603|Imita el sonido de un gemido ahogado en el oído de su avatar y pide a tu pareja que te diga si sonó convincente.
+a3f9b5d5|Imita un suspiro largo mientras inclinas tu avatar hacia tu pareja y confiesa qué imagen te lo provocó.
+d1267e7e|Pide a tu pareja que te ordene imitar un jadeo y repítelo tres veces, cada una más cerca de su avatar.
+5fa7a63f|Imita el sonido de un beso lento junto al cuello de su avatar y describe con voz ronca lo que harías después.
+eef7a545|Imita el ritmo de la respiración de tu pareja con la voz y mueve tu avatar al compás hasta que tu pareja jadee.
+0f52cb7c|Imita un ronroneo con la voz mientras tu avatar se restriega contra el suyo y pide permiso para seguir.
+6a1820ea|Imita el sonido de una orden susurrada y úsalo para pedir a tu pareja que te hable al oído virtual.
+ec4adfc2|Imita un gemido de sorpresa cuando su avatar se acerque y confiesa qué parte del cuerpo de tu pareja te hizo reaccionar.
+7d088e04|Imita el sonido de un jadeo entrecortado y pide a tu pareja que adivine qué pensamiento te lo provocó.
+0d58adab|Imita un gemido que suba de tono y pide a tu pareja que te ordene callar justo cuando más te excites.
