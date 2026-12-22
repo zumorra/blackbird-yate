@@ -1,40 +1,3 @@
-08d79b77|Camina alrededor de su avatar sin dejar de mirar y pide a tu pareja que te siga con los ojos al confesar tu deseo.
-c878caba|Pide a tu pareja que te hable al oído virtual y acerca tu avatar a cada palabra mientras confiesas tu deseo.
-5d82a040|Propón una apuesta para la próxima partida y describe qué prenda virtual le quitarás al ganar si su avatar lo permite.
-d5d0c70b|Apuesta con tu pareja a que quien pierda la siguiente ronda obedecerá tres órdenes tuyas dichas al oído virtual.
-c303203d|Ofrece a tu pareja una apuesta para la siguiente partida y confiesa qué orden te gustaría recibir si pierdes.
-c74a5d9d|Apuesta con tu pareja un gemido tuyo por cada ronda que gane tu pareja en la próxima partida.
-11a4b8ae|Reta a tu pareja a una apuesta para la siguiente partida y describe cómo celebrarás su derrota con la voz y tu avatar.
-5cc1d3b5|Propón a tu pareja que quien pierda la próxima partida confiese en voz alta su fantasía más reciente.
-e7e90ad4|Propón que quien pierda la siguiente partida describa una pose provocadora que quien gane le pedirá realizar.
-40155bef|Propón a tu pareja que la próxima partida se juegue por una orden que quien gane dará a quien pierda.
-2b978f77|Confiesa a tu pareja qué gesto de su avatar te hizo perder la concentración durante la partida anterior.
-bc5bf6c1|Confiesa en voz baja qué imagen de tu pareja te quitó el aliento la última vez que te miró en silencio.
-be51803d|Revela una fantasía que nunca le habías confesado y descríbela con voz temblorosa mientras apartas la mirada.
-b692a1f2|Confiesa lo que sientes cuando tu pareja te da una orden y obedece con un jadeo antes de explicarlo.
-513d6851|Admite frente a su avatar qué parte de su cuerpo virtual deseas recorrer con los labios y por qué te excita tanto.
-029d5836|Confiesa a tu pareja cuántas veces has repetido en tu cabeza la última orden que te dio y gime al recordarla.
-ef23b3f3|Cuenta a tu pareja la fantasía que te despierta su avatar y detente solo cuando tu voz se quiebre en un gemido.
-e6c2a93c|Confiesa a tu pareja una orden que deseas tanto recibir que te cuesta pedirla en voz alta y pídela al final.
-d7eae78c|Revela a tu pareja qué mirada de su avatar te hace temblar de deseo y descríbela mientras intentas sostenerla.
-462a5f56|Confiesa con voz entrecortada cuál fue el momento de la última partida en que deseaste rendirte ante tu pareja.
-524340f9|Admite a tu pareja que fantaseas con obedecer cada palabra suya y demuéstralo repitiendo una orden con voz de deseo.
-014780ed|Confiesa a tu pareja una orden que te costaría obedecer y otra que cumplirías aunque te tiemblen las piernas.
-27569363|Pon tu avatar a contraluz y pide a tu pareja que recorra con la mirada tu silueta mientras sueltas un suspiro.
-b0954057|Toca con un dedo virtual la barbilla de su avatar y pide que te mire mientras confiesas cuánto te excita ese gesto.
-e9bdd51f|Dibuja con un dedo virtual en la espalda de su avatar y explica con voz grave qué harías si pudieras bajar más.
-0c55f5ae|Adopta una pose con la cadera de tu avatar hacia un lado y pide a tu pareja que describa lo que siente al mirarte.
-57ffc56d|Separa lentamente los muslos de tu avatar, sostén la mirada de tu pareja y confiesa qué orden te haría cerrarlos.
-376f73f2|Apoya una mano virtual en la cadera de su avatar y pide permiso a tu pareja para acercar más tu cuerpo virtual.
-610878dd|Ofrece tu cuello a su avatar con la cabeza inclinada y pide a tu pareja que describa lo que haría con los labios.
-3eb5a2c1|Mantén las manos de tu avatar a un lado de su cintura sin tocarla y confiesa cuánto te cuesta contenerse.
-61a5a6e5|Haz que tu avatar mire a tu pareja por encima del hombro y confiesa con voz ronca qué imagen te excita de esa pose.
-a51309fe|Recorre con la mirada el cuello y la mandíbula de su avatar y dile a tu pareja dónde deseas detenerte con la boca.
-8933e4fa|Pide a tu pareja que te describa desde muy cerca mientras tu avatar permanece inmóvil y gime solo cuando termine.
-8dd1e352|Acerca tu pecho virtual a la espalda de su avatar y confiesa qué pensamiento te provoca esa cercanía.
-0acb4719|Pide a tu pareja que te diga al oído virtual una orden y obedece sin abrir los ojos mientras sueltas un jadeo.
-11e5466d|Pide a tu pareja que te prohíba hablar durante una ronda y responde solo con gemidos y movimientos de tu avatar.
-3785414b|Pide a tu pareja que te ordene hablar con tu voz más grave y usa ese tono para describir lo que le harías a su avatar.
 cd9f40d4|Haz una pose de espaldas a su avatar, mira por encima del hombro y obedece la orden que tu pareja elija para ti.
 d13e2ada|Pide a tu pareja que te ordene con la voz cambiar de pose tres veces y obedece cada indicación con un jadeo.
 717f3aec|Pide a tu pareja que te ordene recorrer tu propio avatar con una mano y narra en voz alta lo que sientes.
@@ -118,3 +81,40 @@ eef7a545|Imita el ritmo de la respiración de tu pareja con la voz y mueve tu av
 ec4adfc2|Imita un gemido de sorpresa cuando su avatar se acerque y confiesa qué parte del cuerpo de tu pareja te hizo reaccionar.
 7d088e04|Imita el sonido de un jadeo entrecortado y pide a tu pareja que adivine qué pensamiento te lo provocó.
 0d58adab|Imita un gemido que suba de tono y pide a tu pareja que te ordene callar justo cuando más te excites.
+c55fef50|Apuesta a que quien pierda la próxima partida describirá con lujo de detalle cómo le quitaría la ropa a tu avatar.
+b07623f5|Apuesta a que quien gane la próxima ronda elegirá la pose en la que quien pierda esperará cada orden.
+ec4728b9|Apuesta a que quien pierda la siguiente partida solo podrá hablar con voz de deseo hasta que quien gane se lo permita.
+5889a1d8|Propón que quien pierda la próxima partida haga mímica de quitarle la ropa a tu pareja mientras gime.
+1a30c7f9|Apuesta a que quien pierda la siguiente partida describirá su deseo con la boca entreabierta y sin usar las manos.
+07e09773|Apuesta a que quien pierda la próxima ronda confesará en voz alta qué orden desea recibir y esperará en silencio.
+d1ae8fb5|Apuesta a que quien pierda la siguiente partida deberá actuar con sumisión y pedir permiso antes de cada jadeo.
+69eacb45|Apuesta a que quien gane la próxima ronda guiará la mirada del avatar de quien pierda y quien pierda dirá qué siente.
+fa47f299|Haz mímica de sujetar la cadera de su avatar, jalarlo hacia ti y confesar lo que imaginas hacerle después.
+2f5847de|Haz mímica de desabrochar la ropa de su avatar prenda por prenda mientras nombras cada parte que descubrirías.
+6ffb90cc|Haz mímica de atraer a su avatar por la cintura y detente a un suspiro de distancia mientras gimes.
+f9a0612e|Haz mímica de seguir el contorno de su avatar con un dedo y detente en la cadera mientras tu pareja adivina tu deseo.
+cd85594a|Haz mímica de llevar a su avatar contra la pared virtual y susurra la orden que quisieras escuchar en ese momento.
+56abee2e|Haz mímica de quitarle una prenda a su avatar y pídele a tu pareja que elija si te la pones o la lanzas lejos.
+99875dd9|Haz mímica de besar el cuello de su avatar y describe con la voz más ronca lo que harías después de ese beso.
+e8d0f5ac|Haz mímica de sostener la cara de su avatar entre las manos y pide a tu pareja que no aparte la mirada mientras gimes.
+7e78acad|Haz mímica de montar el regazo de su avatar y describe en voz baja cómo te moverías.
+f7d3f410|Haz mímica de jalar su ropa virtual con los dientes y pide permiso a tu pareja antes de seguir.
+43a72580|Haz mímica de recorrer la espalda de su avatar con las uñas y detente en la cintura mientras tu pareja te ordena seguir.
+79d7f4bc|Haz mímica de atar las muñecas de su avatar y espera a que tu pareja te diga si acepta el juego de roles.
+42199cd5|Propón un juego de roles donde tu pareja acecha y tú huyes muy despacio mientras dejas escapar un jadeo.
+60c8fe7a|Propón un juego de roles de entrevista donde tu pareja hace preguntas indecentes y tú contestas sin censura.
+d20b589d|Propón un juego de roles donde tu pareja califica tu cuerpo virtual y tú esperas de rodillas su veredicto.
+e4d4c8fb|Propón un juego de roles de dos personas sin nombre donde tu pareja te invita a acercarte y tú coqueteas sin hablar.
+ecb91a8c|Propón un juego de roles de masaje donde tu pareja indicará qué zona de tu avatar tocará y tú gimes con cada orden.
+ceef10f6|Propón un juego de roles donde tu pareja sea tu guía y tú pidas permiso antes de mover cualquier parte de tu avatar.
+d08a63ad|Propón un juego de roles de castigo y recompensa donde tu pareja decide si tu avatar se acerca o se queda quieto.
+d275a40f|Propón un juego de roles de espejo donde imites cada gesto de tu pareja con un gemido y esperes su orden para cambiar.
+3540303e|Propón un juego de roles donde tu pareja finja no conocerte y tú debas ganarte su confianza con una confesión caliente.
+33b83728|Propón un juego de roles donde tu pareja te prohíbe gemir y tú susurras lo que te excita sin romper la regla.
+1a67a8c0|Propón un juego de roles donde tu pareja se haga de rogar y tú describas cada paso que darías para ganarte su deseo.
+5268380c|Pregunta a tu pareja qué apodo te pondría si fueras su juguete y repítelo con voz de obediencia.
+4a630db0|Convierte el apodo de tu pareja en una contraseña que solo dirás antes de acercar tu avatar.
+3de79840|Usa un apodo distinto para cada tipo de orden que le pidas a tu pareja y explica cuál te excita más.
+8e4dff81|Pide a tu pareja que te asigne un apodo por cada ronda que pierdas y úsalo con un gemido antes de pedir revancha.
+a2c1ada2|Pide a tu pareja que use un apodo solo cuando estés a punto de obedecer y respóndele con un gemido.
+85bba56f|Pide a tu pareja que te regale un apodo para cada prenda que le quites a su avatar y estrénalo con un jadeo.
