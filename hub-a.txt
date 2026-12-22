@@ -1,60 +1,60 @@
 A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Se acabó la carrera. Ahora sí, eres mío.
-A|Muy lento. Hasta me dio tiempo de arreglarme.
-A|Creíste que me ibas a ganar. Qué tierno.
-A|Aquí termina tu escape. Quédate quietecito.
-A|Te atrapé. Y no pienso soltarte tan pronto.
-A|Jadeas rico. Se te ve mejor cuando pierdes.
-A|No corras más. Ya estás en mis manos.
-A|Esa carita de sorpresa me encanta.
-A|Te alcancé. Ahora empieza lo bueno.
-A|Pensaste que no te iba a encontrar. Error.
-A|Ya te tengo. Y me debes una disculpa.
-A|Corriste como si pudieras escapar. Qué risa.
-A|Alto ahí. Las reglas dicen que ahora haces caso.
-A|Me gusta cuando te rindes. Se te nota.
-A|No hay salida. Solo yo y tú.
-A|Te tengo contra la pared. Quédate así.
-A|Buen intento. Pero yo siempre gano.
-A|Ahora sí, mi trofeo. No te me escapes.
-A|Te agarré. Y me encanta verte nervioso.
+A|Atrapado. Y ni siquiera te esforzaste en serio.
+A|¿Ahora quién se ríe? Te alcancé en dos cuadras.
+A|Caíste. Y yo pensé que durarías más.
+A|Llegué primero, como siempre. Pórtate bien.
+A|Te atrapé. No grites, que así te ves más rico.
+A|Mío. Ni lo intentes, ya no tienes escapatoria.
+A|Corriste rápido, pero yo corro más. Ahora quieto.
+A|Te agarré. Esa carita de sorpresa me encanta.
+A|Fin de la persecución. Eres mío, y lo sabes.
+A|¿En serio pensaste que podías ganarme? Qué tierno.
+A|Ya está. Te tengo entre mis manos y no me quejo.
+A|Me divertí contigo. Ahora me toca a mí divertirme.
+A|¿Cansado? Apenas empieza lo bueno, muñeco.
+A|Te tengo. Y no pienso soltarte tan fácil.
+A|Una vuelta más y todavía te atrapo. Reconócelo.
+A|Quédate quieto, que ya es hora de cobrar mis besos.
+A|Te alcancé. Esa respiración agitada te queda bien.
+A|No seas llorón, que la parte difícil ya pasó.
+A|Atrapado. Ahora solo dime que sí y sonrío.
 F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Quieto. Entre más forcejeas, más me divierto.
-F|No te sueltes. Digo, no me sueltes a mí.
-F|Tranquilo. Solo quiero verte intentarlo.
-F|Así me gusta. Un poco de resistencia.
-F|No grites. Aunque me gusta cómo suena.
-F|Deja de pelear. Sabes que no puedes.
-F|Te tengo bien agarrado. Ni lo intentes.
-F|Mueve todo lo que quieras. No te vas.
-F|Eso. Sigue luchando, se te ve lindo.
-F|No me obligues a apretarte más.
-F|Quédate quieto. Me gusta tenerte cerca.
-F|No hay prisa. Tengo toda la noche.
-F|Suelta la pared. O te suelto yo. Mentira.
-F|Te gusta esto. No lo niegues.
-F|Otra vez. Esa carita de enojo me encanta.
-F|No te voy a lastimar. Solo a molestar.
-F|Deja de hacerte el fuerte. Ya perdiste.
-F|Así quietecito. Obedecer te queda bien.
-F|No te suelto. Pregúntame si me importa.
+F|Forcejea todo lo que quieras, así me gusta más.
+F|¿En serio crees que puedes zafarte de mí? Inténtalo.
+F|Tranquilo, que entre más te mueves, más te aprieto.
+F|No grites, que tu voz me pone nerviosa y me gusta.
+F|Sigue luchando, que se te ve lindo cuando te rindes.
+F|Para, muñeco. Ya perdiste, acéptalo con dignidad.
+F|¿Quieres irte? Qué pena, yo quiero que te quedes.
+F|Mueve los brazos, a ver si así me convences.
+F|No me sueltes la muñeca; más bien, agárrate de mí.
+F|Cálmate, que no es secuestro, es un juego. Pierdes.
+F|¿Ahora quieres correr? Ya no, mi amor, ya no.
+F|Me encanta que forcejees, pero ya es de noche.
+F|Deja de retorcerte, que me estás poniendo de buenas.
+F|Ni lo sueñes. Esa puerta no existe, créeme.
+F|Tu resistencia me hace gracia, de veras. Sigue así.
+F|Quédate quietecito, que ya casi te suelto. Casi.
+F|No hay escapatoria, nene. Ya te tengo bien agarrado.
+F|Forcejea despacio, que se te ve mejor la cara.
+F|Ya, para. Que me estás tomando cariño sin querer.
 P|Quédate ahí un ratito, te lo ganaste.
-P|Buen chico. Ahora descansa.
-P|Te dije que no podías. Aún así lo intentaste.
-P|Ahí te quedas. Mañana lo repetimos.
-P|Se te ve bien en el piso. Muy bien.
-P|No te levantes. Todavía no.
-P|Eso fue divertido. Para mí, claro.
-P|Respira. Te lo permito.
-P|Quédate tirado. Me gusta la vista.
-P|Otro día corre más. O ríndete antes.
-P|No te preocupes. No te voy a cargar.
-P|Te ves cansado. Y se te nota rico.
-P|Ahí está mi trofeo. Sin fuerzas.
-P|Tómate tu tiempo. Yo ya gané.
-P|Quédate quieto. O te vuelvo a atrapar.
-P|Nadie te dijo que ganarías. Yo sí.
-P|Dulce derrota. Se te queda bien.
-P|Ya puedes irte. Cuando puedas.
-P|No me mires así. Tú empezaste.
-P|Hasta la próxima. Si te atreves.
+P|Me cansé de ti, pero de buena manera. Descansa.
+P|Ahí tirado, agotado y todo, te ves precioso.
+P|Buen juego. La próxima te atrapo más rápido.
+P|Respira, que ya terminó tu parte. La mía apenas empieza.
+P|Quedas a mi merced y me encanta la vista.
+P|No te levantes aún, que se siente rico tenerte así.
+P|Te dejo ahí. Es tu premio por correr tan bien.
+P|Ya puedes irte, pero sé que no quieres. Te conozco.
+P|Descansa, campeón. Mañana te vuelvo a cazar.
+P|Ese suspiro tuyo suena a derrota deliciosa.
+P|Tumbado y sin aliento. Así te quería ver.
+P|Yo también estoy agitada, y no solo por correr.
+P|Quédate un rato más, que la noche está joven.
+P|Te gané, te tumbé y ahora te dejo con las ganas.
+P|Mírate, todo agotado por culpa mía. Me encanta.
+P|Buen trabajo. Ahora descansa, que la revancha es mía.
+P|Ahí te quedas. Nos vemos en la próxima ronda, muñeco.
+P|Ya casi te suelto de verdad. Solo un minuto más.
+P|Agotado y satisfecho, como debe ser. Hasta luego.

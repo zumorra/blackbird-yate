@@ -1,45 +1,44 @@
-L|¿Una copa? Va de la casa, cielo, y sin resaca.
-L|Traigo margaritas de mentira, pero bien frías.
-L|¿Te acomodo en una mesa cerca de la ruleta?
-L|En el blackjack, la suerte cambia cada mano; no te claves.
-L|¿Tragaperras? Esas luces hipnotizan a cualquiera.
-L|Si me ves dudar, es que estoy coqueteando, no distraída.
-L|¿Quieres que te lleve algo a la mesa de dados?
-L|Cuidado con la charola, que hoy vengo presumida.
-L|El póker de video te mira fijo; no le creas todo.
-L|¿Otra ronda? Las bebidas son de mentira; la cuenta es cero.
-L|Arriba está la sala VIP; yo solo subo si me invitan.
-L|Empiezas con mil fichas, así que respira y disfruta.
-L|Cada veinte minutos caen cien fichas; no te desesperes.
-L|¿Te antoja un cóctel dulce o algo más cítrico?
-L|La ruleta gira y gira; yo miro y sirvo: es mi trabajo.
-L|Si pierdes, te consuelo con una bebida bien servida.
-L|¿Quieres que te guarde lugarcito junto a la barra?
-L|Las tragaperras pagan poco, pero el ruido es divertido.
-L|¿Dados? Tira con confianza y no mires atrás.
-L|Me encanta cuando alguien gana y me deja propina falsa.
-L|¿Póker de video o blackjack? Los dos tienen su drama.
-L|La casa invita la próxima si sonríes bonito, ¿eh?
-L|¿Te llevo otra copa o ya vas a probar tu suerte?
-E|¿Qué te sirvo? Aquí todo es de mentira y gratis, así que pide.
-E|El de la mesa tres dice que ganó, pero yo lo vi dudar.
-E|¿Blackjack? La casa no hace trampa, solo sonríe mucho.
-E|Dame un segundo, estoy secando un vaso que nunca se mojó.
-E|La ruleta tiene más vueltas que los chismes del yate.
-E|¿Quieres algo fuerte? Todo es falso, pero el sabor pega.
-E|Ese de allá lleva mil fichas y ya presume como VIP.
-E|¿Tragaperras otra vez? Tus ojos van a quedar en cuadritos.
-E|No sé quién inventó el póker de video, pero le agradezco.
-E|La barra está limpia; mi paciencia también, más o menos.
-E|¿Dados? Si pierdes, no me culpes; yo solo sirvo.
-E|Arriba está la sala VIP; dicen que el hielo es más fino.
-E|Cada veinte minutos te caen cien fichas; tranquilo, campeón.
-E|El tipo de la esquina lleva tres horas pidiendo la misma copa.
-E|¿Cóctel dulce? Va, pero no me digas que no te gusta.
-E|Empezaste con mil fichas; no las apuestes todas de golpe.
-E|La mesa cinco cree que susurra, pero se oye hasta aquí.
-E|¿Otra ronda? La casa invita, así que no te pongas digno.
-E|Mi vestido negro aguanta todo, hasta un trago de mentira.
-E|El crupier de blackjack sonríe igual si ganas o pierdes.
-E|¿Póker de video? Mejor juega y deja de contarme tu suerte.
-E|La señora del yate dice que aquí nunca pasa nada; mentira.
+L|¿Una copa? Invita la casa, como siempre.
+L|En la mesa de blackjack hay suerte hoy, pásate.
+L|Cuidado con el de la ruleta, hace trampa... es broma.
+L|Traigo cócteles sin alcohol y sin culpa, todo gratis.
+L|La sala VIP está arriba, pero no cualquiera entra.
+L|¿Ya viste las tragaperras nuevas? Sueltan fichas a montones.
+L|Empiezas con mil fichas y cada veinte minutos te caen cien.
+L|El póker de video me encanta, aunque siempre pierdo.
+L|¿Te sirvo algo o primero quieres probar los dados?
+L|Esta charola pesa, pero yo la cargo como si nada.
+L|Los tragos son de mentira, pero el gusto es de verdad.
+L|¿Nadie quiere un cóctel? ¡Qué desperdicio de mi servicio!
+L|Hoy ando generosa, invito yo la primera ronda.
+L|Esa mesa lleva horas ganando, al final alguien se queda sin fichas.
+L|No te preocupes si pierdes, aquí se juega de mentiras.
+L|Pásate por la ruleta, ahí anda todo el chisme del barco.
+L|Traigo una charola llena, quítate si no quieres que se caiga.
+L|Mil fichas de inicio, y si ganas cien cada veinte minutos.
+L|El de la mesa de dados me debe una copa desde ayer.
+L|Si buscas suerte, la sala VIP siempre está llena.
+L|¿Ya probaste el blackjack? Yo te acompaño, si quieres.
+E|Agitado, no revuelto. Bueno, hoy revuelto.
+E|Tómalo, es de mentira igual que la propina.
+E|El que pierde en la ruleta siempre vuelve por otro.
+E|Limpiar la barra me relaja, hazte a un lado.
+E|En la mesa de póker hay uno que farolea hasta con la ficha.
+E|Empiezas con mil fichas, la casa no se hace rica.
+E|Aquí el trago es gratis, la memoria no.
+E|La sala VIP del piso de arriba cierra cuando quiere.
+E|¿Cada veinte minutos te dan cien? ¡Qué generoso suena!
+E|Ese de las tragaperras lleva la misma canción toda la noche.
+E|Los dados no mienten, la gente sí.
+E|Pídeme lo que quieras, todo es sin alcohol.
+E|Ese chisme del yate no me lo contó nadie, yo lo vi.
+E|Tanta coquetería y las copas son de mentira.
+E|El blackjack es fácil, perder es lo complicado.
+E|¿Otro trago? Vas cinco, pero aquí no emborracha.
+E|La mesera Lucy sabe más de lo que aparenta.
+E|El dueño del yate apuesta y nunca mira las cartas.
+E|Aquí los tragos son gratis, el chisme es lo que cuesta.
+E|Si quieres suerte, revisa bien tu póker de video.
+E|Me encanta cuando alguien pide lo mismo veinte veces.
+E|La de la barra siempre termina enterándose de todo.
+E|Dile a Lucy que reparta, que ya me cansé de esperar.
