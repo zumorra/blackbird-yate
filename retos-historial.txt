@@ -2058,3 +2058,43 @@ a51309fe|Recorre con la mirada el cuello y la mandíbula de su avatar y dile a t
 cd9f40d4|Haz una pose de espaldas a su avatar, mira por encima del hombro y obedece la orden que tu pareja elija para ti.
 d13e2ada|Pide a tu pareja que te ordene con la voz cambiar de pose tres veces y obedece cada indicación con un jadeo.
 717f3aec|Pide a tu pareja que te ordene recorrer tu propio avatar con una mano y narra en voz alta lo que sientes.
+a20113da|Pide a tu pareja que te sostenga la mirada mientras tu avatar se acerca hasta que solo quede un suspiro entre los dos.
+81c11123|Coloca la frente de tu avatar contra la de su avatar y confiesa qué pensamiento te hace jadear sin moverte.
+220b7b26|Acerca tu mejilla virtual a la de su avatar y espera en silencio hasta que tu pareja rompa la tensión con una orden.
+3f81e3fd|Mantén la mirada de tu avatar fija en su boca virtual y explica con voz entrecortada qué deseas hacer con la tuya.
+1ed167fd|Pide a tu pareja que apoye una mano virtual en tu nuca y describe cómo responde tu avatar a ese dominio.
+ddc89305|Pide a tu pareja que te mire desde el otro lado de la sala y camina hacia su avatar confesando lo que harás al llegar.
+3da48ca8|Inclina tu avatar hasta que su mirada quede a la altura de tu pareja y susurra una orden que te gustaría recibir.
+a1548952|Pide a tu pareja que te observe de cerca y describe cada parte de tu avatar que sientes expuesta bajo esa mirada.
+11bb6d96|Pide a tu pareja que te mire solo un segundo y cierre los ojos mientras describes lo que ese instante te dejó.
+9e29d0f4|Pide a tu pareja que te mire a los ojos virtuales mientras confiesas cuánto te excita sentir su atención sin tocarte.
+5f6a0030|Pega la mejilla de tu avatar a su cuello virtual y pide permiso para quedarte ahí mientras describes lo que sientes.
+1e34b8ee|Pide a tu pareja que cierre los ojos y te encuentre solo por la voz mientras tu avatar se acerca sin hacer ruido.
+a7ea4416|Pide a tu pareja que te dé una orden con una sola palabra y obedece al instante con un gemido que la confirme.
+375484f8|Pide a tu pareja que te ordene adivinar qué parte de su avatar está más cerca solo por el sonido de su voz.
+8a5b7a6f|Pide a tu pareja que te ordene acercarte y detenerte a un paso, y gime cuando notes lo mucho que cuesta obedecer.
+1e97757e|Pide a tu pareja que te ordene describir el apodo que le pondrías a su mirada y usarlo al final.
+013280c1|Pide a tu pareja que te dé tres órdenes seguidas y obedece solo la última mientras explicas por qué elegiste esa.
+37fbb878|Pide a tu pareja que te ordene mirar hacia otro lado y describe lo que sientes al no poder ver su avatar.
+b430105b|Pide a tu pareja que te ordene bajar la cabeza y pedir permiso para volver a mirar.
+9ecda459|Pide a tu pareja que te ordene respirar al ritmo de su voz y gime cuando el ritmo se acelere.
+6b1c22a4|Pide a tu pareja que te ordene elegir entre una caricia virtual y una orden, y explica tu elección con un jadeo.
+bc97a3a8|Pide a tu pareja que te ordene describir su mirada sin usar adjetivos y obedece con la voz más baja que puedas.
+d5cc3e52|Pide a tu pareja que te ordene hablar solo con apodos durante una ronda y empieza por el que más te excite.
+72289573|Pide a tu pareja que te ordene bajar la mirada y confesar qué parte de su avatar te atreverías a mirar sin permiso.
+89a4a9f7|Pide a tu pareja que te ordene repetir su apodo como una súplica hasta que decida darte permiso para acercarte.
+cfe685a4|Pide a tu pareja que te ordene señalar con un dedo virtual el punto de su avatar que más te tienta y explica por qué.
+6f75fbee|Propón que quien pierda la próxima partida use un apodo elegido por quien gane durante toda la sesión.
+d97d2393|Apuesta a que quien pierda la siguiente partida solo se acercará cuando tu pareja nombre a esa persona con un apodo.
+f13c1778|Propón que la próxima partida se juegue por tres apodos que quien gane elegirá para quien pierda.
+2ed57264|Apuesta que quien pierda la próxima ronda elegirá un apodo que solo podrá decir al oído virtual.
+132f6436|Propón que quien gane la próxima partida elija el apodo con el que quien pierda deberá suplicar.
+d728458c|Apuesta que quien pierda la siguiente partida mantendrá la mirada mientras quien gane enumera lo que le hará después.
+6c4df891|Apuesta que quien pierda la próxima ronda dirá el apodo de tu pareja con un gemido antes de obedecer.
+9fee8916|Apuesta que quien pierda la siguiente partida responderá cada orden con el apodo que quien gane le asigne.
+112e184d|Elige un apodo para tu pareja y pronúncialo con voz ronca mientras tu avatar se inclina y tú confiesas lo que te provoca.
+1a1d6dbf|Pide a tu pareja que te ponga un apodo frente a su avatar y repítelo con un jadeo hasta que te ordene callar.
+0c2312e5|Susurra a tu pareja el apodo que usarías para pedirle una orden y espera su reacción sin apartar la mirada.
+a157a703|Pide a tu pareja que diga tu apodo como una orden y obedece de inmediato repitiendo ese apodo entre gemidos.
+6d42d0e3|Inventa un apodo que suene a súplica y úsalo para pedir a tu pareja que te mire de cerca.
+95937314|Pide a tu pareja que te llame solo por un apodo durante la próxima ronda y gime cada vez que lo escuches.
