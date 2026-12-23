@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un lugar más tranquilo.
-L|Toma mi mano, no me gusta que te me escapes.
-L|No discutas, ya sé dónde podemos estar solos.
-L|Sígueme, y no me hagas esperar.
-L|Te encontré, ahora vienes conmigo.
-L|Ese rincón está libre, acompáñame.
-L|Dame la mano, quiero enseñarte algo.
-L|Uh, qué nervios, ¿no? Ven, ven.
-L|No mires atrás, yo te llevo.
-L|Quédate cerca, no quiero perderte.
-L|Ahí hay un lugar lejos de miradas.
-L|Apúrate, antes de que alguien nos vea.
-L|Te agarré, ahora eres mío un rato.
-L|Vamos, que aquí hay demasiada gente.
-L|Esta puerta da a un lugarcito curioso.
-L|Sígueme, prometo que te va a gustar.
-L|Ya te tengo, no te sueltes de mi mano.
-L|Ven, que quiero decirte un secreto.
-L|Caminito corto, pero qué caminito.
-L|No te escondas, ya vas conmigo.
-E|Así me gusta, sin prisa.
-E|Aquí nadie nos oye, ¿verdad?
-E|Te puse rojo, y ni te toqué.
-E|¿Estoy nerviosa? Un poco, no te creas tanto.
-E|No te alejes, me gusta tenerte cerca.
-E|Tus nervios me encantan, ¿lo sabías?
-E|Respira, que apenas empezamos.
-E|Qué fácil fue atraparte, ¿eh?
-E|Me gusta cómo te pones cuando me acerco.
-E|Shh, silencio, que esto es un secreto.
-E|Te prometo que te va a gustar.
-E|No te hagas el fuerte, se te nota.
-E|Qué callado te quedas, ¿te pongo nervioso?
-E|Me gusta ganar, y ya te gané.
-E|Voy a decirte algo y te va a dar cosquillas.
-E|Ese nerviosismo tuyo es adorable.
-E|No mires al suelo, mírame a mí.
-E|Tranquilo, yo llevo el mando aquí.
-E|Qué buen juego de persecución, ¿no?
-E|Nos van a extrañar, pero qué importa.
+L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
+L|Dame la mano y no me sueltes, ¿eh?
+L|Sígueme calladito, ya verás que te gusta.
+L|Te agarré, ahora te llevo a mi lugarcito secreto.
+L|No pongas esa cara, esto apenas empieza.
+L|Mi mano está fría, pero la tuya me va a calentar.
+L|Caminando y sin chistar, que me gusta que seas obediente.
+L|¿Ves ese rincón? Ahí te voy a contar un secreto.
+L|Te tengo atrapado, y lo sabes perfectamente.
+L|Quietecito, que ya casi llegamos a mi territorio.
+L|Esa carita de nervios me encanta, no lo puedo evitar.
+L|Por acá, detrás de la pared, que hay curiosos.
+L|Agáchate un poquito, la entrada está por aquí.
+L|Primero yo, luego tú, así de simple.
+L|Ya no hay escapatoria, mi niño, ya te traje.
+L|Te va a encantar lo que tengo guardado para ti.
+L|No me mires así, me pongo nerviosa y todo.
+L|Dame esos deditos, que no te quiero perder.
+L|Casi llegamos, aguanta las ganas un momento.
+L|Me gusta cuando me sigues sin preguntar nada.
+E|Ya estamos solos, ¿ahora qué vas a hacer?
+E|Así me gusta, sin prisa y bien cerquita.
+E|No te me vayas a poner rojo, apenas empiezo.
+E|Shhh, habla bajito, esto es solo entre tú y yo.
+E|Me gusta tenerte aquí, contra la pared.
+E|¿Sientes lo rápido que me late el corazón?
+E|Eres más lindo de cerca, ¿lo sabías?
+E|Obedece y te va a ir de maravilla.
+E|Esa mirada tuya me está dando ideas.
+E|Ven, acércate más, que no muerdo... tanto.
+E|Me encanta verte nervioso, es muy tierno.
+E|Aquí puedo hacer contigo lo que quiera, ¿no?
+E|No te tapes la cara, quiero verte completo.
+E|Te atrapé una vez, y te voy a atrapar de nuevo.
+E|Relájate, que yo sé lo que hago.
+E|¿A poco ya te estás arrepintiendo? Muy tarde.
+E|Tienes una sonrisa que te delata, pillín.
+E|Quédate quieto, que te quiero admirar un rato.
+E|Entre nosotros, me gustas más de lo que debería.
+E|Ahora sí, dime lo que estás pensando.
