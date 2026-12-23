@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|Dame la mano y no me sueltes, ¿eh?
-L|Sígueme calladito, ya verás que te gusta.
-L|Te agarré, ahora te llevo a mi lugarcito secreto.
-L|No pongas esa cara, esto apenas empieza.
-L|Mi mano está fría, pero la tuya me va a calentar.
-L|Caminando y sin chistar, que me gusta que seas obediente.
-L|¿Ves ese rincón? Ahí te voy a contar un secreto.
-L|Te tengo atrapado, y lo sabes perfectamente.
-L|Quietecito, que ya casi llegamos a mi territorio.
-L|Esa carita de nervios me encanta, no lo puedo evitar.
-L|Por acá, detrás de la pared, que hay curiosos.
-L|Agáchate un poquito, la entrada está por aquí.
-L|Primero yo, luego tú, así de simple.
-L|Ya no hay escapatoria, mi niño, ya te traje.
-L|Te va a encantar lo que tengo guardado para ti.
-L|No me mires así, me pongo nerviosa y todo.
-L|Dame esos deditos, que no te quiero perder.
-L|Casi llegamos, aguanta las ganas un momento.
-L|Me gusta cuando me sigues sin preguntar nada.
-E|Ya estamos solos, ¿ahora qué vas a hacer?
-E|Así me gusta, sin prisa y bien cerquita.
-E|No te me vayas a poner rojo, apenas empiezo.
-E|Shhh, habla bajito, esto es solo entre tú y yo.
-E|Me gusta tenerte aquí, contra la pared.
-E|¿Sientes lo rápido que me late el corazón?
-E|Eres más lindo de cerca, ¿lo sabías?
-E|Obedece y te va a ir de maravilla.
-E|Esa mirada tuya me está dando ideas.
-E|Ven, acércate más, que no muerdo... tanto.
-E|Me encanta verte nervioso, es muy tierno.
-E|Aquí puedo hacer contigo lo que quiera, ¿no?
-E|No te tapes la cara, quiero verte completo.
-E|Te atrapé una vez, y te voy a atrapar de nuevo.
-E|Relájate, que yo sé lo que hago.
-E|¿A poco ya te estás arrepintiendo? Muy tarde.
-E|Tienes una sonrisa que te delata, pillín.
-E|Quédate quieto, que te quiero admirar un rato.
-E|Entre nosotros, me gustas más de lo que debería.
-E|Ahora sí, dime lo que estás pensando.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Dame tu mano, no me gusta que se me escape la presa.
+L|Por acá, que aquí nadie nos va a venir a interrumpir.
+L|Sígueme sin preguntar, ya te tocará enterarte.
+L|Te agarré, así que ven, este rincón es solo nuestro.
+L|No pongas esa cara, llevarte aparte es mi parte favorita.
+L|Camina, entre más discreto te hagas, más rápido vas.
+L|Esta esquina es perfecta para decirte un par de cosas.
+L|¿Ves? Nadie mira hacia acá, así que ven más cerquita.
+L|Te llevo de la mano, pero no te confíes, sigo jugando.
+L|Quietecito, que ya casi llegamos y no quiero testigos.
+L|Me gusta cuando te dejas guiar así, sin chistar.
+L|Apúrate, que el rincón se enfría y yo no.
+L|Aquí me das la espalda a todos y la cara a mí.
+L|Tranquilo, no muerdo... bueno, depende de tu actitud.
+L|Te traje hasta acá porque quiero hablar bajito contigo.
+L|A nadie le toca este rincón, solo a ti y a mí.
+L|Dame esa manita y deja de buscar excusas.
+L|Paso sigiloso, que este lugar es para dos.
+L|Y ahora sí, mi presa favorita ya está donde quería.
+E|Así me gusta, sin prisa y con esa carita de nervios.
+E|¿Ves qué fácil fue dejarte traer hasta acá?
+E|Ahora nadie nos oye, así que contéstame con sinceridad.
+E|Me gustó perseguirte, pero esto me gusta todavía más.
+E|No te pongas rojo, que se te nota y me da risa.
+E|Tienes seis segundos para decirme algo bonito.
+E|Respira, que solo voy a decirte un secreto.
+E|Me encanta que te cueste trabajo verme a los ojos.
+E|Este rincón es nuestro y aquí mando yo, ¿de acuerdo?
+E|Te atrapé una vez, no me hagas atraparte dos.
+E|Qué calladito te pones cuando estás cerquita de mí.
+E|Si tiemblas así, voy a pensar que te estoy gustando.
+E|No me mires a los labios, mírame a los ojos, pillín.
+E|Sabes que podrías irte, pero aquí sigues, qué curioso.
+E|Me gusta ganar, pero me gusta más cuando te dejas.
+E|Te va a gustar lo que te voy a susurrar, te lo prometo.
+E|Yo decidí el rincón, tú decides si te quedas. Quédate.
+E|Uy, qué nervios, si solo estamos platicando bajito.
+E|Esa sonrisa tuya me dice que ya entendiste el juego.
+E|Esta vez te dejo ir... pero con una condición.
