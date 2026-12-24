@@ -1,43 +1,3 @@
-6afc5501|Pídele a tu pareja que elija una prenda de tu avatar y que confiese qué te haría si te la quitas delante.
-45b88d59|Ajusta la ropa virtual de tu avatar muy despacio frente a tu pareja y pregúntale si debe quedar más ceñida.
-f03b7770|Describe a tu pareja cómo te gustaría ver su avatar con una prenda ceñida y espera su orden para acercarte.
-3b599974|Pide a tu pareja que te diga qué prenda de su avatar te calienta más y señálala con un gesto lento de tu mirada.
-681f7461|Cambia una prenda de tu avatar frente a tu pareja y pídele que decida si te la vuelves a poner o la dejas fuera.
-63a55592|Deja que tu pareja te ponga una prenda virtual y guarda un gemido por cada roce que haga al acomodarla.
-5012d01e|Pregúntale a tu pareja qué parte de su ropa virtual le gustaría que tu avatar rozara y muévete hasta lograrlo.
-dbbda7ce|Colócate frente a tu pareja y pídele que te ordene subir o bajar el cuello de tu prenda con una sola mirada.
-cc9ec244|Pide a tu pareja que describa tu ropa virtual como si quisiera quitártela y responde con un jadeo a cada detalle.
-285853ac|Pide a tu pareja que elija qué prenda de tu avatar te quitará si gana la ronda y espera su decisión con un suspiro.
-50607c1f|Acerca tu avatar hasta que tu pareja sienta tu voz en el oído virtual y sostén su mirada sin retroceder.
-3ce57d40|Mira fijamente la boca de su avatar y pídele que se acerque hasta que solo quede un susurro.
-1f388ce3|Mantén los ojos de tu avatar clavados en los de tu pareja y acércate muy despacio mientras describes lo que piensas.
-a450e006|Pide a tu pareja que te mire a los ojos mientras te acercas y no apartes la vista hasta que te lo ordene.
-3056e5ca|Rodéale el avatar a tu pareja muy cerca y detente delante para preguntarle si puedes invadir su espacio.
-8023928c|Susurra a tu pareja que cierre los ojos y describe con la voz cada centímetro de cercanía entre tu avatar y el suyo.
-2be28d8f|Pide a tu pareja que te mire desde muy cerca y baja la voz hasta que solo tu aliento virtual sea audible.
-beff92cc|Acércate al oído virtual de tu pareja y, sin tocar su avatar, cuéntale lo que harías si esa distancia desapareciera.
-9f6f6631|Deja que tu pareja elija un punto de tu avatar para mirar y reacciona con un gemido suave cuando clave la vista ahí.
-7f7cc7a7|Pídele a tu pareja que te hable muy cerca del rostro y responde mirando fijamente su avatar sin pestañear.
-3bbd8a7f|Durante veinte segundos obedece cada orden que tu pareja te dé solo con la mirada y cierra con un suspiro.
-82517aa5|Pide a tu pareja que te tome del mentón virtual y te ordene no moverte hasta que te dé una señal.
-845a88f7|Acepta tres órdenes de tu pareja y cúmplelas en silencio, una más lenta que la otra.
-f0b5f83c|Pide a tu pareja que te ordene mantener los brazos quietos mientras te cuenta lo que te haría y obedece con jadeos.
-03a10b37|Deja que tu pareja marque el ritmo con tres palmadas y cambia la pose de tu avatar solo al escuchar cada palmada.
-31f307aa|Obedece a tu pareja durante diez respiraciones lentas y sostén su mirada mientras te da las órdenes.
-1d5447f5|Pide a tu pareja que te indique una pose sugerente y mantenla sin moverte hasta que te permita hablar.
-136654df|Durante treinta segundos repite cada orden de tu pareja en un susurro roto antes de cumplirla lentamente.
-bc518892|Pide a tu pareja que te ordene sentarte en el suelo virtual y confiesa lo que te gustaría hacerle desde ahí.
-fa5f364f|Acepta que tu pareja acelere o frene tu voz durante un minuto y obedece cada cambio con un jadeo corto.
-241688da|Inclínate frente a tu pareja y pídele permiso para mirar su avatar mientras confiesas que te domina.
-cf4e13b0|Pregunta a tu pareja si puedes besar el aire frente a su boca y espera su permiso antes de acercarte.
-239bb383|Pide a tu pareja que te imponga una regla para toda la partida y promete cumplirla con voz sumisa.
-de953ab0|Escucha la orden de tu pareja sin interrumpir y luego pídele permiso para acercar tu avatar antes de cumplirla.
-98902d52|Pide a tu pareja que te diga qué hacer con tu avatar y obedece con un gemido cada vez que alce la voz.
-1c0fee22|Confiesa a tu pareja que te excita obedecer y pídele una orden para demostrarlo ahora mismo.
-f7db8cb0|Pide a tu pareja que recorra tu avatar con la mirada y te diga en voz baja qué orden mereces.
-417b80d5|Baja la mirada ante tu pareja y susúrrale que harás lo que ordene si te lo pide con deseo.
-f9fa845d|Pide a tu pareja que te deje acercar un paso por cada orden que cumplas y detente cuando levante la mano.
-47d4236b|Pide a tu pareja que tome el control de tu pose y colócate donde ordene mientras murmuras cuánto te gusta.
 00276607|Propón a tu pareja un juego de roles donde tu avatar obedezca cada orden dicha con voz de mando.
 c7178ee7|Pide a tu pareja que elija un rol de autoridad para su avatar y otro de sumisión para ti, y actúa de inmediato.
 d98a86c0|Inicia un rol de amantes secretos y habla a tu pareja solo con susurros durante una ronda completa.
@@ -118,3 +78,43 @@ a37cbd17|Mueve tu avatar con lentitud frente a tu pareja y pídele que premie tu
 3f4ad0be|Pide a tu pareja que te guíe en un baile lento y obedece cada movimiento con un suspiro.
 d5204fa2|Baila frente a tu pareja y pídele que elija la prenda del avatar que más le provoca verte moverte.
 92889d55|Termina un baile lento frente a tu pareja con una pose sumisa y confiesa que obedeces por deseo.
+ecd9bdb5|Arquea la espalda de tu avatar y sostén esa pose mientras confiesas qué deseo te provoca.
+9da8f3a0|Inclínate hacia adelante con las manos en las rodillas, mira hacia arriba y pide una orden con un jadeo.
+483524a9|Gira despacio sobre ti y termina con la espalda de tu avatar hacia tu pareja y una mirada provocadora.
+a83bd161|Pon las manos detrás de la cabeza, saca el pecho y confiesa qué orden quieres recibir en esa pose.
+bf6ec81b|Elige una pose que deje tu cuello virtual a la vista, mantenla y pide a tu pareja que decida qué sigue.
+3d2fef73|Recuéstate en el suelo virtual con una rodilla alzada y susurra qué te gustaría que hicieran contigo.
+0c5b5a91|Da la espalda a tu pareja, mira por encima del hombro y pide que te ordene permanecer así.
+063dd207|Siéntate con las piernas separadas y confiesa en voz baja qué imagen te sugiere esa postura.
+5a3bbf4f|Haz tres poses distintas cuando tu pareja cuente hasta tres y mantén la última hasta recibir una orden.
+4b3e9696|Recárgate en una pared virtual con un brazo alzado y describe con calma lo que le harías a tu pareja.
+61c1f7e7|Apóyate en manos y rodillas frente a tu pareja y pide que te ordene mirar solo su avatar.
+c2860c9f|Inclina la cabeza, entreabre los labios y mantén una mirada lasciva mientras cuentas hasta cinco.
+43890f28|Durante los próximos sesenta segundos obedece cada orden de pose que te dé tu pareja y responde con un jadeo.
+050c01a4|Durante una ronda completa solo mueve tu avatar cuando tu pareja te lo ordene y pide permiso para hablar.
+74d1a7e8|Arrodíllate y cumple tres órdenes seguidas de tu pareja sin usar palabras, solo con gemidos y gestos.
+261f42c7|Deja que tu pareja controle las poses de tu avatar durante dos minutos y obedece cada indicación con un suspiro.
+8dc1e8de|Permanece en silencio una ronda entera y solo rompe el silencio cuando tu pareja te ordene gemir.
+52ecfed9|Fija la mirada en tu pareja y obedece una orden de pose cada diez segundos durante un minuto completo.
+28aa9798|Durante el próximo minuto responde a cada orden con la palabra obedezco y cúmplela con voz temblorosa.
+6f1a39d5|Deja que tu pareja dirija tus manos virtuales durante treinta segundos y obedece sin cuestionar cada gesto.
+b94cd45e|Mantén una pose hasta que tu pareja te dé permiso de moverte y suplica con la voz si te cuesta esperar.
+c28d30dd|Repite en voz baja cada orden de tu pareja antes de obedecer y termina cada una con un jadeo.
+609e760c|Propón una apuesta: si pierdes la próxima partida, mantendrás una pose sumisa un minuto entero.
+cbb57852|Apuesta que quien pierda la próxima partida obedecerá tres órdenes de voz y propón la primera ahora.
+9a14bf29|Apuesta que quien pierda la próxima partida gemirá una frase entera en la pose que elija quien gane.
+746332ff|Propón que la pose inicial de la próxima partida la elija quien gane y describe cuál elegirías.
+0c2accd6|Apuesta que quien gane podrá ordenar tu pose durante la próxima recarga y dile qué pose quieres recibir.
+137f0754|Apuesta que quien pierda la próxima partida responderá cada orden con un gemido y practícalo ahora.
+fcbca195|Propón que quien gane la próxima partida elija el tono de voz de quien pierda y muéstralo de inmediato.
+d2acbb90|Apuesta que quien pierda la próxima partida imitará tu pose durante una ronda y enséñale la pose ahora.
+bf38eabb|Representa con gestos una orden que quieras recibir y haz que tu pareja la diga en voz alta.
+6d416e3c|Representa con tu avatar una seducción lenta sin hablar y pide a tu pareja que confiese qué le provoca.
+3f096d85|Imita con gestos un beso lento en el cuello virtual de tu pareja y pide que nombre el lugar exacto.
+153c946b|Imita con gestos que le quitas la ropa al avatar de tu pareja y haz que describa cada prenda.
+e5db3dab|Representa una pose dominante y mantenla hasta que tu pareja adivine la orden que quieres escuchar.
+2b76228e|Actúa sin palabras como harías gemir a tu pareja y deja que lo adivine para responder con un suspiro.
+ae130330|Imita atraer el avatar de tu pareja por la cintura y pregúntale qué te susurraría al oído.
+aa7654cf|Adopta una pose y una mirada que digan ven aquí y haz que tu pareja obedezca sin palabras.
+8add60a2|Imita un escalofrío de deseo y pide a tu pareja que adivine dónde quieres sentir su mano virtual.
+84dc37b3|Haz gestos que indiquen una orden para que tu pareja se arrodille y, si obedece, premia con una confesión susurrada.
