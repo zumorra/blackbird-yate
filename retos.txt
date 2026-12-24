@@ -1,43 +1,3 @@
-85bba56f|Pide a tu pareja que te regale un apodo para cada prenda que le quites a su avatar y estrénalo con un jadeo.
-e1adb4d2|Pide a tu pareja que te dicte el volumen de tu voz y sube o baja tu susurro hasta que te ordene detenerte.
-b97e6bdb|Susúrrale a tu pareja tres confesiones atrevidas y haz que adivine cuál es la que más te excita.
-16be1af8|Confiesa a tu pareja qué frase te gustaría susurrarle cuando su avatar esté a punto de rendirse.
-1f0e9ee1|Imita el sonido de una puerta que se cierra con llave y describe qué le harías a su avatar tras girar el pestillo.
-622e7485|Imita el sonido de una cama que cruje y confiesa en voz baja quién se mueve más entre tú y tu pareja.
-0c00c605|Imita el chirrido de un cinturón al abrirse y pide a tu pareja que diga qué prenda de su avatar se quitaría primero.
-fbe91e6b|Durante treinta segundos, obedece cada orden que tu pareja te susurre y agradece con un beso al aire.
-fede29e5|Confiesa a tu pareja un secreto erótico que jamás hayas contado y hazlo solo cuando su avatar te mire fijamente.
-509d33ac|Susurra la misma frase mientras tu pareja aleja su avatar y no subas la voz hasta que regrese a tu oído.
-56353814|Imita con la voz el ritmo de un corazón acelerado y confiesa qué gesto de tu pareja te lo dispara.
-c30a5369|Acepta diez órdenes seguidas de tu pareja y obedece solo con la mirada; al terminar, confiesa cuál te costó más.
-d74535ff|Describe a tu pareja, paso a paso y en voz baja, cómo usarías su avatar para excitarte sin quitarle la ropa.
-b716f18d|Da una orden a tu pareja con voz de mando y pídele que la repita en un susurro antes de cumplirla.
-5e5f57fe|Imita el sonido de una cremallera que baja y pide a tu pareja que adivine qué prenda de tu avatar imagina fuera.
-0c7daacb|Imita el sonido de un broche que se abre y describe qué parte del avatar de tu pareja te gustaría descubrir después.
-1fd111fb|Imita el sonido de un aplauso lento y úsalo para premiar a tu pareja cada vez que te dé una orden con voz de deseo.
-7bb00672|Pide a tu pareja que te ordene comunicarte solo con gestos de avatar y exprésale así lo que quieres hacerle.
-9dcaefe5|Confiesa en un susurro tres cosas que te excitan de su avatar y deja que tu pareja elija una para que la cumplas.
-700fcdc8|Mientras tu pareja cuenta hasta veinte, obedece cada orden suya con un movimiento lento de avatar.
-6a4d881d|Deja que tu pareja controle tu voz un minuto: obedece cuando te pida callar y confiesa cuando te pida hablar.
-3eb69293|Pide a tu pareja que te ordene repetir una frase de sumisión cada vez más bajo hasta que apenas se escuche.
-2dcd0569|Confiesa al oído virtual de tu pareja qué parte de su avatar te desarma, pero solo cuando esté de frente a ti.
-dda95e03|Susúrrale a tu pareja lo que quieres que te haga y luego repítelo moviendo solo los labios de tu avatar.
-90cc7bf3|Pide a tu pareja que te tape la boca con su avatar y susurra contra su mano virtual lo que te excita.
-6c1b8f54|Confiesa en voz baja un deseo que te dé vergüenza y pide a tu pareja que te lo haga repetir más alto.
-842a5266|Dile a tu pareja al oído virtual qué gesto de su avatar te hace gemir y pídele que lo repita más despacio.
-391385cb|Susurra una orden a tu pareja y pídele que la cumpla solo si le excita; si acepta, confiesa cómo te hace sentir.
-1e1a1b1a|Pide a tu pareja que te hable al oído virtual sin palabras y responde con un susurro lo que crees que ordenó.
-2aa5e480|Cuenta a tu pareja al oído tres cosas que harías con su avatar y detente antes de la cuarta para que te lo pida.
-86079d29|Susurra a tu pareja la pose que quieres que tome su avatar y explícale con voz lenta por qué te excita.
-22dcba9c|Confiesa a tu pareja qué sonido de su voz te pone más y pídele que lo repita hasta que te tiemble la voz.
-4e87f2ab|Describe con voz entrecortada cómo sería una noche a solas con tu pareja y detente justo en el momento más intenso.
-0ea4d2bc|Narra en voz baja una escena erótica entre los dos y cambia el final según lo que tu pareja te susurre.
-ca8417ef|Pide a tu pareja que te dicte una confesión y hazla tuya con un susurro, aunque tengas que cambiarle el final.
-41413818|Durante una ronda entera, sigue cada orden de tu pareja al instante y responde con un cumplido sobre su avatar.
-50e0d68b|Pide a tu pareja que te cronometre una ronda y obedece todas sus órdenes; al final, di cuál te dejó más caliente.
-8293082c|Deja que tu pareja te ordene callar mientras cuenta hasta quince y luego pide permiso para susurrar.
-244bd26f|Acuerda que durante las próximas cinco órdenes de tu pareja solo puedes responder con susurros y gestos de avatar.
-5b24ca3c|Pide a tu pareja que aparte la mirada de tu avatar y descríbele con voz lenta lo que harías si te mirara.
 6afc5501|Pídele a tu pareja que elija una prenda de tu avatar y que confiese qué te haría si te la quitas delante.
 45b88d59|Ajusta la ropa virtual de tu avatar muy despacio frente a tu pareja y pregúntale si debe quedar más ceñida.
 f03b7770|Describe a tu pareja cómo te gustaría ver su avatar con una prenda ceñida y espera su orden para acercarte.
@@ -118,3 +78,43 @@ fbabfb2e|Interpreta un diálogo de dominación donde cada frase tuya termine en 
 a5a28c1a|Pide a tu pareja que te lea un rol erótico inventado y responde con jadeos en cada pausa.
 452fab12|Pregunta a tu pareja qué frase quiere oír de tu boca y dila con la voz más caliente que tengas.
 866b51ff|Pide a tu pareja que te susurre qué parte de tu rol le excita y actúa esa parte de inmediato.
+4027a449|Confiesa a tu pareja qué te excita de su voz de mando y pídele que te dé una orden ahora.
+f671af6c|Confiesa qué imagen de tu pareja te estuvo excitando toda la partida y descríbela con voz temblorosa.
+36aa9f60|Confiesa a tu pareja que imaginaste quitarle la ropa al avatar y pide permiso para decirlo al oído virtual.
+b190a2ef|Confiesa qué deseo te da pudor decir y luego cúmplelo con una pose frente a su avatar.
+5d5433ea|Confiesa a tu pareja qué parte de su avatar te distrae más y pídele que la mueva despacio.
+c03fe833|Confiesa cuánto te excita que tu pareja te mire en silencio y sostén esa mirada sin hablar.
+5ba5412a|Confiesa una fantasía con el avatar de tu pareja y pídele que la escuche sin interrumpir hasta el final.
+098457f1|Confiesa a tu pareja que te gusta dominar y demuéstralo dándole una orden con voz firme.
+2475f021|Confiesa qué te haría gemir ahora mismo y pide a tu pareja que lo diga con voz de mando.
+9dda7b8f|Confiesa un secreto que te calienta y susúrralo con la boca cerca del oído virtual de tu pareja.
+462313d1|Pide a tu pareja que te ordene quitar una prenda del avatar y obedece mirando fijamente su avatar.
+2b43fbcb|Recorre con calma el avatar de tu pareja y pide permiso para tocar virtualmente la ropa que más te excita.
+9a36dd8b|Pide a tu pareja que elija qué prenda de tu avatar quieres que te quite y espera su orden con jadeos.
+632e8825|Ajusta la ropa de tu avatar frente a tu pareja y confiesa qué parte te gustaría dejar a la vista.
+6c29739e|Pide a tu pareja que se acerque y te ayude a quitar una prenda del avatar mientras le susurras provocaciones.
+7915eda2|Ponte frente a tu pareja y quítate lentamente una prenda del avatar mientras cuentas lo que te excita.
+17b75f15|Pide a tu pareja que te ponga una prenda de ropa virtual y obedécele con un gemido al sentirla.
+26a5c126|Haz que tu pareja describa tu avatar sin ropa y responde con una pose provocadora durante diez segundos.
+ba9e6fb5|Pregunta a tu pareja qué prenda de su avatar le gustaría que quitaras y cumple la orden con calma.
+562e928f|Pide a tu pareja que te ordene vestir su avatar con una prenda tuya y obedece mirando su rostro virtual.
+e045256e|Acerca tu avatar hasta sentir la cercanía de tu pareja y sostén su mirada sin parpadear durante diez segundos.
+3e05696e|Pide a tu pareja que te mire a los ojos y te diga en voz baja lo que quiere hacer contigo esta noche.
+8d3ca685|Acércate al oído virtual de tu pareja y respira despacio antes de confesarle lo que te provoca.
+c4b9a00a|Sostén la mirada de tu pareja y muérdete el labio virtual mientras le susurras una provocación.
+f55720a1|Pide a tu pareja que te sostenga la mirada mientras te alejas un paso y vuelves con un gemido.
+88cbbc27|Coloca tu avatar frente al de tu pareja y confiesa lo que sientes con la respiración entrecortada.
+c63f1848|Pide a tu pareja que te mire en silencio y recorre su cuerpo virtual solo con los ojos antes de hablar.
+26a3bde6|Acerca tu avatar a la espalda virtual de tu pareja y susúrrale una orden mientras respiras cerca.
+d8701a06|Pide a tu pareja que te rodee lentamente y te mire de arriba abajo mientras le confiesas tus deseos.
+9026b273|Mantén la frente virtual pegada a la de tu pareja y confiesa en un susurro lo que te gustaría hacerle.
+abc6ee74|Baila despacio frente a tu pareja y pídele que siga tus caderas virtuales con la mirada sin tocar.
+c0835bb9|Pide a tu pareja que baile cuerpo a cuerpo contigo y obedece cuando marque el ritmo con la voz.
+69e40c3a|Baila para tu pareja una canción imaginaria y quítate una prenda del avatar al terminar el estribillo.
+102a5346|Pide a tu pareja que te ordene bailar de espaldas y muévete despacio mientras le dedicas un gemido.
+b6f47edf|Baila junto a tu pareja y confiesa al oído virtual lo que te hace sentir su cercanía.
+15036b87|Pide a tu pareja que elija un ritmo y baila frente a su avatar hasta que te ordene detenerte.
+a37cbd17|Mueve tu avatar con lentitud frente a tu pareja y pídele que premie tu baile con una orden.
+3f4ad0be|Pide a tu pareja que te guíe en un baile lento y obedece cada movimiento con un suspiro.
+d5204fa2|Baila frente a tu pareja y pídele que elija la prenda del avatar que más le provoca verte moverte.
+92889d55|Termina un baile lento frente a tu pareja con una pose sumisa y confiesa que obedeces por deseo.
