@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un lugar más tranquilo.
-L|No sueltes mi mano, ya casi llegamos.
-L|Te atrapé, ahora te toca seguirme.
-L|Este rincón es perfecto para dos.
-L|Caminito, no me hagas esperar.
-L|Despacio, que quiero disfrutar el camino.
-L|¿Ves esa esquina? Ahí nadie nos va a molestar.
-L|Me gusta cuando te dejas llevar.
-L|No mires atrás, ya es tarde para escapar.
-L|Sé que te gusta que yo mande, ¿verdad?
-L|Un pasito más, no seas tímido.
-L|Te prometo que no muerdo... bueno, tal vez.
-L|Qué obediente te pones, me encanta.
-L|Corre si quieres, pero igual te iba a alcanzar.
-L|Este callejón tiene buena vista, ¿no crees?
-L|Deja de temblar, solo te voy a platicar.
-L|Te tomé de la mano, no la sueltes ahora.
-L|Ahí atrás hay sombra y silencio, justo para nosotros.
-L|Me encanta tenerte así, a mi merced.
-L|Ya llegamos, ahora sí, pon atención.
-E|Así me gusta, sin prisa.
-E|Ahora nomás somos tú y yo, ¿qué vas a hacer?
-E|No te apures, tengo toda la noche.
-E|Me gusta tenerte cerquita, ¿lo notas?
-E|Traes una carita de nervioso que me encanta.
-E|¿Siempre te pones así de rojo, o es por mí?
-E|Shhh, habla bajito, que nadie nos oiga.
-E|Te tengo justo donde quería.
-E|¿A poco creías que te ibas a escapar de mí?
-E|Me encanta cuando me miras así, todo atento.
-E|Respira, no muerdo tan fuerte.
-E|Sabes que estás aquí porque quisiste, ¿no?
-E|Me gusta tu nerviosismo, es muy tierno.
-E|Quédate quietito y déjame verte.
-E|Huele rico tu perfume, ¿te lo pusiste para mí?
-E|No te me pongas tímido ahorita.
-E|Toda la noche tengo planes contigo, mi amor.
-E|Agáchate tantito, quiero decirte un secretito.
-E|Te gusta que te traiga cortito, admítelo.
-E|Ya sé que sí, nomás falta que lo digas.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|No te sueltes, que apenas empieza lo divertido.
+L|Tranquilo, solo quiero tenerte cerca un rato.
+L|Esa cara de nervios me gusta demasiado.
+L|Sígueme sin hacer preguntas, ¿o prefieres que insista?
+L|Te agarré, ahora te toca portarte bien conmigo.
+L|Al rincón, que ahí nadie va a interrumpirnos.
+L|No mires atrás, la diversión está por acá.
+L|Me gusta cuando te pones así de quietecito.
+L|¿Ves? No era tan difícil dejarte llevar.
+L|Tu mano tiembla, qué tierno se te ve.
+L|Vamos, que quiero escucharte de cerca.
+L|Este lugarcito es perfecto para dos.
+L|No te me escapes ahora que ya te tengo.
+L|Te prometo que no muerdo, bueno, casi.
+L|Qué fácil fue convencerte de venir conmigo.
+L|Aquí se está mejor, lejos de miradas curiosas.
+L|Sonríe, que ya estamos solos tú y yo.
+L|Me encanta sentir que me sigues sin resistirte.
+L|Quieto ahí, que quiero verte bien de cerca.
+E|Así me gusta, sin prisa y bien cerquita de mí.
+E|No sabes lo que haces cuando te pones nervioso.
+E|Me gusta tenerte aquí, todo para mí.
+E|¿Te late fuerte? Porque a mí sí, y mucho.
+E|Shhh, no hables, solo mírame un momento.
+E|Eres más lindo cuando no sabes qué decir.
+E|Me encanta ganar, y hoy ya te tengo.
+E|No te pongas rojo, que se te nota más.
+E|Qué rico es tenerte así, tan calladito.
+E|Si me miras así, me dan ganas de quedarme.
+E|Nadie nos ve, así que relájate conmigo.
+E|Me gusta tu olor, ¿lo sabías?
+E|Te tengo atrapado y ni siquiera te quejas.
+E|Qué bien se siente tener tu atención completa.
+E|No me mires con esos ojitos, me pierdo.
+E|¿Me dejas quedarme aquí un ratito más?
+E|Contigo cerca hasta el silencio se pone bueno.
+E|Me encanta cómo te pones cuando te hablo bajito.
+E|Eres mío por un rato, ¿te molesta?
+E|Quédate quieto, quiero recordar este momento.
