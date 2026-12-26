@@ -1,40 +1,40 @@
 L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Toma mi mano, no voy a dejar que te escapes.
-L|Ya te atrapé, ahora te llevo a un lugar más privado.
-L|No discutas, solo sígueme y disfruta.
-L|Te agarré del brazo, ¿en serio pensabas ganarme?
-L|Aquí hay demasiada gente, vámonos a otro lado.
-L|Cariñito, que te quiero llevar a mi rincón favorito.
-L|Te tengo, y ahora te llevo conmigo sin preguntar.
-L|Silencio, solo camina y no sueltes mi mano.
-L|Conozco un lugarcito donde te voy a poner nervioso.
-L|Te atrapé, ¿y ahora quién te va a salvar de mí?
-L|Ven, que quiero verte sonrojado en privado.
-L|Toma, sígueme, que te tengo una sorpresa.
-L|No te me resistas, que me gusta más cuando te rindes.
-L|Ya perdiste, el premio es quedarte a solas conmigo.
-L|Te llevo de la mano, y no acepto un no.
-L|Caminemos juntos, que el rincón está cerca.
-L|Te encontré, ahora te llevo a donde nadie mire.
-L|Agárrate fuerte, que vamos a estar bien cerquita.
-L|Tú y yo, un rincón apartado y cero testigos.
+L|Toma mi mano y no me sueltes, ¿eh?
+L|Sígueme, que aquí hay demasiada gente curiosa.
+L|No pongas esa cara, solo vamos a platicar.
+L|Por acá, quiero tenerte cerquita de mí.
+L|Camina despacio, no quiero que te me escapes.
+L|Te agarré la mano, ahora es mía un ratito.
+L|¿Ves ese rincón? Ahí quiero oírte mejor.
+L|Nadie mira, ¿verdad? Entonces ven.
+L|Deja de temblar, no te voy a comer todavía.
+L|Me gusta cuando te dejas llevar así.
+L|Este lugar está perfecto para estar a solas.
+L|Te llevo yo, tú solo confía en mí.
+L|¿Ya te arrepentiste? Muy tarde, ven.
+L|Quiero apartarte de todos un momento.
+L|No me hagas jalarte, sabes que pierdes.
+L|Dame la mano y te muestro mi lugarcito.
+L|Caminas muy callado, ¿te pongo nervioso?
+L|Aquí nadie te oye, así que relájate.
+L|Qué obediente te pones cuando te tomo la mano.
 E|Así me gusta, sin prisa y bien cerquita.
-E|¿Ves? No era tan difícil rendirte conmigo.
-E|Te pusiste rojo, y eso me encanta.
-E|Ahora dime, ¿quién te manda aquí?
-E|No te muevas, que quiero verte así un rato.
-E|Respira despacio, que apenas empiezo.
-E|Me gusta tenerte solito y a mi merced.
-E|Sabía que ibas a caer, mi dulce presa.
-E|¿Nervioso? A mí también me gusta ponerte así.
-E|Cállate tantito y déjame mirarte.
-E|Eres más bonito cuando te da pena.
-E|Aquí nadie nos oye, así que sé sincero.
-E|Te atrapé, y ahora te voy a consentir.
-E|Qué rápido cambiaste de actitud conmigo.
-E|No me mires así, que me vas a tentar.
-E|Me encanta cuando te pones tímido.
-E|Shhh, solo quédate quietecito junto a mí.
-E|Te dije que iba a ganar, ¿qué tal la derrota?
-E|Hueles rico, ¿lo sabías? Me distraes.
-E|Otra vez me buscaste, así que es tu culpa.
+E|Nadie nos ve, ¿eh? Aprovecha.
+E|Te pusiste rojo, qué lindo.
+E|No mires atrás, mírame a mí.
+E|Habla bajito, que esto es entre tú y yo.
+E|¿Nervioso? No deberías, pórtate bien.
+E|Me gusta tenerte así, a mi merced.
+E|Acércate más, aún te escucho lejos.
+E|Aquí mando yo, ¿o no?
+E|Qué fácil fue atraparte, ¿verdad?
+E|Prométeme que no vas a correr.
+E|Hueles rico, ¿lo sabías?
+E|Tus manos tiemblan, qué tierno.
+E|Si te portas bien, te suelto después.
+E|No te pongas serio, me da risa.
+E|Te tengo justo donde quería.
+E|Contéstame, pero sin gritar.
+E|Qué calladito te quedas cuando quiero.
+E|Esa carita no te salva de mí.
+E|Ya te atrapé, ahora qué vas a hacer.
