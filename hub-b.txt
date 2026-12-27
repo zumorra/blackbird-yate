@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un lugar más tranquilo.
-L|Toma mi mano, no me hagas esperar.
-L|Te atrapé, ahora te llevo a mi rincón favorito.
-L|No corras, ya es tarde para escapar de mí.
-L|Sígueme, quiero estar a solas contigo.
-L|Esta vez gané yo, y cobro en tu compañía.
-L|Deja de temblar, solo vamos a platicar.
-L|Te tomé la mano, no la sueltes todavía.
-L|Aquí nadie nos va a interrumpir, ven.
-L|Me gusta cuando te pones nervioso, ven acá.
-L|Camina despacio, quiero disfrutar el camino.
-L|Ya te tengo, y no pienso soltarte tan fácil.
-L|Te secuestro un ratito, ¿te parece bien?
-L|No mires atrás, el premio está adelante.
-L|Te encontré primero, así que eres mío.
-L|Conozco un rincón donde nadie nos ve.
-L|Vamos, que la parte divertida apenas empieza.
-L|Agarra bien mi mano, no quiero que te pierdas.
-L|Te llevo a un lugar donde solo mando yo.
-L|Quietecito, ya llegamos a mi territorio.
+L|Toma mi mano, te llevo a un rincón más tranquilo.
+L|No me sueltes, ya casi llegamos.
+L|Ven, que aquí hay demasiada gente.
+L|Te agarré, ahora sí no te me escapas.
+L|¿Ves? Este rincón está perfecto para los dos.
+L|Camina, que yo te guío.
+L|Quietecito, que voy contigo adonde quiero.
+L|Deja de resistirte y sígueme.
+L|Este lugar está lleno, busca uno más íntimo.
+L|Ya te tengo, ven a mi rincón favorito.
+L|No te pongas nervioso, solo es un rincón.
+L|Te llevo a un lugar donde nadie nos mire.
+L|Sígueme sin preguntar, te va a gustar.
+L|Aquí atrás hay un lugarcito muy especial.
+L|Toma, agarra bien fuerte y no me sueltes.
+L|Vamos por este lado, que quiero estar contigo.
+L|Ya estás atrapado, ven conmigo.
+L|Te saco de la fiesta, aquí hablaremos mejor.
+L|Dame tu mano, que no me gusta perderte.
+L|Mira ese rincón, es nuestro por ahora.
 E|Así me gusta, sin prisa.
-E|¿Ves? Aquí nadie nos molesta.
-E|Tienes unas manos muy inquietas, ¿eh?
-E|No te pongas rojo, apenas empezamos.
-E|Me gusta tenerte tan cerca de mí.
-E|Respira, que se te nota el nerviosismo.
-E|Te ves mejor de cerca, la verdad.
-E|¿Me estás mirando la boca? Atrevido.
-E|Quédate quieto, quiero verte bien.
-E|Me encanta cuando te da pena, sigue.
-E|Aquí solos, puedes decirme lo que quieras.
-E|No te voy a morder, bueno, tal vez.
-E|Cierra los ojos un segundo, confía en mí.
-E|Eres más fácil de dominar de lo que pensé.
-E|Esa mirada te delata, te gusta esto.
-E|No te sueltes, me gusta sentirte cerca.
-E|Te late rápido el corazón, lo noto.
-E|Hablas muy poco, ¿te pongo nervioso?
-E|Me gusta que seas tan obediente conmigo.
-E|Qué bien te ves cuando te da vergüenza.
+E|¿Nervioso? Te ves mejor así, cerquita.
+E|Nadie nos ve, relájate.
+E|Te atrapé, ¿y ahora qué vas a hacer?
+E|Me gusta cuando te pones tímido.
+E|Respira, no muerdo tan fuerte.
+E|Aquí nadie escucha, dime todo.
+E|¿Me miras así por algo o te hago efecto?
+E|Tan callado y tan rojo, qué lindo.
+E|Te tengo justo donde quería.
+E|No te me escapes, la pasamos mejor aquí.
+E|Escucho tu respiración, estás nervioso.
+E|Mírame a los ojos, eso es.
+E|Te gusta este juego, admítelo.
+E|Ahora sí estamos a solas, ¿sí o no?
+E|No hay prisa, disfruta el momento.
+E|Eres mío, aunque sea un ratito.
+E|¿Te acerco o te acercas tú?
+E|Me encanta cómo te ruborizas.
+E|Quieto, déjame verte bien.
