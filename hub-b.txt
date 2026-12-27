@@ -1,40 +1,39 @@
-L|Toma mi mano, te llevo a un rincón más tranquilo.
-L|No me sueltes, ya casi llegamos.
-L|Ven, que aquí hay demasiada gente.
-L|Te agarré, ahora sí no te me escapas.
-L|¿Ves? Este rincón está perfecto para los dos.
-L|Camina, que yo te guío.
-L|Quietecito, que voy contigo adonde quiero.
+L|Ven conmigo, conozco un lugar más tranquilo.
+L|Toma mi mano, no me hagas esperar.
+L|Ya te atrapé, ahora te llevo a mi rincón.
+L|Sígueme calladito, esto es entre tú y yo.
+L|No sueltes mi mano, te va a gustar.
+L|Por aquí, que nadie nos vea.
+L|Te agarré, ahora me toca elegir el lugar.
+L|Camina, que el rincón ya nos está esperando.
 L|Deja de resistirte y sígueme.
-L|Este lugar está lleno, busca uno más íntimo.
-L|Ya te tengo, ven a mi rincón favorito.
-L|No te pongas nervioso, solo es un rincón.
-L|Te llevo a un lugar donde nadie nos mire.
-L|Sígueme sin preguntar, te va a gustar.
-L|Aquí atrás hay un lugarcito muy especial.
-L|Toma, agarra bien fuerte y no me sueltes.
-L|Vamos por este lado, que quiero estar contigo.
-L|Ya estás atrapado, ven conmigo.
-L|Te saco de la fiesta, aquí hablaremos mejor.
-L|Dame tu mano, que no me gusta perderte.
-L|Mira ese rincón, es nuestro por ahora.
+L|No te me escapes, ya eres mío.
+L|Ven, que quiero mostrarte algo a solas.
+L|Así, de la mano, que no te pierdas.
+L|Te llevo a un lugar donde no te puedan salvar.
+L|Obedece, que tu premio está escondido.
+L|No mires atrás, solo ven conmigo.
+L|Tranquilo, solo quiero platicar sin testigos.
+L|Por aquí, que ya tengo el rincón preparado.
+L|Me gusta cuando te dejas llevar así.
+L|Caminito, que solo se disfruta más.
+L|Te atrapé primero, ahora te llevo.
 E|Así me gusta, sin prisa.
-E|¿Nervioso? Te ves mejor así, cerquita.
-E|Nadie nos ve, relájate.
-E|Te atrapé, ¿y ahora qué vas a hacer?
-E|Me gusta cuando te pones tímido.
-E|Respira, no muerdo tan fuerte.
-E|Aquí nadie escucha, dime todo.
-E|¿Me miras así por algo o te hago efecto?
-E|Tan callado y tan rojo, qué lindo.
+E|¿Ves qué fácil fue dejarte llevar?
+E|Ahora sí, nadie nos interrumpe.
+E|Te tiembla la mano, ¿eh?
+E|Me encanta cuando te pones así.
+E|Aquí solo mando yo, ¿lo entiendes?
+E|Tan calladito y tan nervioso, me gusta.
+E|No te voy a soltar tan pronto.
+E|¿Tenías miedo o ganas de que te atrapara?
+E|Shh, no hables tan fuerte.
+E|Ese rubor te queda muy bien.
+E|Qué bonito se siente tenerte cerquita.
+E|No apartes la mirada, mírame.
+E|Sabía que ibas a caer en mi trampa.
+E|Relájate, que solo juego contigo.
+E|Me gusta ganar, y hoy gané.
 E|Te tengo justo donde quería.
-E|No te me escapes, la pasamos mejor aquí.
-E|Escucho tu respiración, estás nervioso.
-E|Mírame a los ojos, eso es.
-E|Te gusta este juego, admítelo.
-E|Ahora sí estamos a solas, ¿sí o no?
-E|No hay prisa, disfruta el momento.
-E|Eres mío, aunque sea un ratito.
-E|¿Te acerco o te acercas tú?
-E|Me encanta cómo te ruborizas.
-E|Quieto, déjame verte bien.
+E|Confiesa, esto también te gusta.
+E|Quédate quietecito, que yo llevo el ritmo.
