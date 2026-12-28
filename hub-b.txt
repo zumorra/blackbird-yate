@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|Toma mi mano y no me sueltes, que ya te alcancé.
-L|Ya corriste mucho, ahora te llevo yo a mi rincón favorito.
-L|No pongas esa cara, solo quiero un momento a solas contigo.
-L|Sígueme calladito, que esto es entre tú y yo.
-L|Te atrapé, así que ahora me toca escoger el lugar.
-L|Ven, que quiero enseñarte algo lejos de miradas curiosas.
-L|Camina conmigo y trata de no tropezar, apurado.
-L|Aquí no hay testigos, así que dame la mano y ven.
-L|Deja de temblar, solo vamos a platicar en privado.
-L|Ya sé dónde escondernos, sígueme sin hacer tanto ruido.
-L|Ven con la que te atrapó, que el rincón está esperando.
-L|No te me escapes ahora, que ya vas ganando mi atención.
-L|Toma, mi mano es tuya, pero el rincón es mío.
-L|Un paso más y estás en mi territorio, ven conmigo.
-L|Te llevo a un lugar más tranquilo, no pongas cara de susto.
-L|Sí, yo mando, y ahorita mi plan incluye este rincón.
-L|Ven, que quiero verte de cerca y sin público.
-L|Agárrate bien, que este desvío lo hice para ti.
-L|Nadie nos va a encontrar, ven y compruébalo.
-E|Así me gusta, sin prisa y bien cerquita de mí.
-E|Nadie nos escucha, ¿verdad que se siente rico?
-E|Te late el corazón, y eso que apenas empezamos.
-E|Me gusta cuando te pones nervioso, te ves tierno.
-E|Calladito y quietecito, que aquí mando yo.
-E|Hueles rico, ¿ya te habías fijado en el mío?
-E|No te alejes, que lo bueno apenas va a empezar.
-E|Esa mirada te delata, y a mí me encanta.
-E|Respira, que apenas te voy a decir un secreto.
-E|Me encanta ganar, pero contigo fue más divertido.
-E|No me mires así o te terminará gustando quedarte.
-E|Aquí solos, ¿te atreves a decirme lo que piensas?
-E|Susurro bajito porque esto es solo nuestro.
-E|Si te pones rojo, me dan más ganas de quedarme.
-E|Ya estás en mi rincón, ahora relájate y disfruta.
-E|Me gusta tenerte así, sin escapatoria y sin testigos.
-E|Tranquilo, que yo sé perfectamente hasta dónde jugar.
-E|Dime que te gusta estar aquí conmigo, va.
-E|No hay prisa, este rincón es nuestro por un rato.
-E|Cuenta hasta tres y dime lo que quieres de mí.
+L|Toma mi mano y no me sueltes, ¿sí?
+L|Ven conmigo, conozco un rincón bien escondido.
+L|Caminito, que aquí atrás nadie nos va a interrumpir.
+L|No te me hagas el tímido, sígueme sin chistar.
+L|Te agarro de la mano porque si no, te me escapas.
+L|Por acá, que quiero tenerte cerquita de mí.
+L|Quietecito, que ya te traje a mi lugarcito secreto.
+L|Dame la mano y deja de temblar, que no muerdo.
+L|Sígueme, que el mejor escondite está al fondo.
+L|Te llevo al rincón donde nadie te va a venir a salvar.
+L|Caminando, que me gusta sentirte nervioso.
+L|No mires atrás, mi rey, el camino va hacia mí.
+L|Manita caliente, así me gusta que me obedezcas.
+L|Ya casi llegamos, aguanta tantito las ganas.
+L|Te jalo suavecito para que no te pierdas.
+L|Este rinconcito es mío, y hoy te toca compartirlo.
+L|Ven, que quiero cotorrear contigo lejos de miradas.
+L|Tú tranquilo, que yo sé perfecto a dónde vamos.
+L|Derechito conmigo, que ya te andaba buscando.
+L|No me grites, solo dame la mano y camina.
+E|Así me gusta, solitos y sin testigos.
+E|Mmm, qué nervios tan ricos traes, ¿eh?
+E|Te tengo contra la pared y ni cuenta te habías dado.
+E|Nadie te va a oír, así que puedes soltarte.
+E|Me gusta cómo te pones cuando me acerco.
+E|¿Ves? No era tan difícil portarte bien conmigo.
+E|Respira, que todavía ni te he dicho lo que quiero.
+E|Tan calladito te ves, y bien que me mirabas.
+E|Ahora sí, mi cielo, aquí mando yo.
+E|Te late rapidísimo el corazón, y eso me encanta.
+E|No te me sonrías así, me vas a hacer perder la cabeza.
+E|Qué carita de inocente, si ya sabes a lo que vine.
+E|Quédate quieto y déjame admirarte un ratito.
+E|Aquí adentro se vale todo menos ser aburrido.
+E|Te acorralé, y ni siquiera intentaste correr.
+E|Susúrrame algo, a ver si me convences de portarme bien.
+E|Me encanta tenerte así, todo pendiente de mí.
+E|No te pongas rojo, que apenas voy empezando.
+E|Pórtate bien y quizá te deje ir... quizá.
+E|Este ratito es nuestro, y pienso aprovecharlo.
