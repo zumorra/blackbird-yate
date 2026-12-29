@@ -1,40 +1,40 @@
-L|Dame la mano, conozco un rincón donde nadie nos molesta.
-L|Ven conmigo, el mejor escondite está junto a la ventana.
-L|No sueltes mi mano, ya casi llegamos a mi lugar favorito.
-L|Te llevo a un rincón tranquilo, ahí nadie te va a interrumpir.
-L|Sígueme y no me hagas esperar, me gusta que me obedezcan.
-L|Ese rincón del fondo es perfecto para platicar a solas.
-L|Camina pegadito a mí, así nadie se atreve a acercarse.
-L|Te tomaste tu tiempo, ahora ven conmigo sin quejarte.
-L|Quiero apartarte de la bola un rato, solo para mí.
-L|Ven, que el rincón del fondo guarda un secreto para ti.
-L|No mires atrás, yo te llevo y te prometo que te va a gustar.
-L|Dame esa mano y déjate guiar, no te vas a arrepentir.
-L|Allá atrás hay un espacio ideal para dos que se caen bien.
-L|Te robo un momento, pero con permiso y mucha ternura.
-L|Sigue mis pasos, el rincón que elegí es solo para valientes.
-L|Toma mi mano, quiero presumirte en la esquina más privada.
-L|Ven con tu dominante favorita a un lugar sin testigos.
-L|Te llevo al fondo, donde las luces bajan y sube la tensión.
-L|No te me escapes, que este rincón lo reservé para ti.
-L|Ven, que quiero susurrarte algo que nadie más debe oír.
-E|Así me gusta, sin prisa y con esa carita de nervioso.
-E|Mírame mientras te hablo, no te escondas ahora.
-E|¿Sabes lo que pasa cuando te pones tan callado?
-E|Me gusta tenerte cerca, aunque finjas que no te importa.
-E|No te sonrojes, si apenas empezamos a jugar.
-E|Te atrapé, y todavía no pienso soltarte.
-E|Aquí nadie nos oye, así que puedes ser sincero.
-E|Dime algo bonito y tal vez te deje ir... o no.
-E|Me encanta cómo me miras cuando crees que no me doy cuenta.
-E|Eres más tímido de lo que aparentas, y eso me divierte.
-E|No te voy a morder, bueno, solo un poquito de juego.
-E|Respira despacio, que esto apenas se pone interesante.
-E|¿Te da miedo quedarte a solas conmigo? Qué tierno.
-E|Me gusta ganar, y hoy ya te tengo en mi rincón.
-E|Prométeme que no vas a contarle a nadie lo de aquí.
-E|Esa sonrisa tuya me dice que también quieres quedarte.
-E|Te ves muy bien cuando te da pena, no lo niegues.
-E|Acércate más, que quiero decirte algo al oído.
-E|Si sigues temblando, voy a pensar que te gusto mucho.
-E|Ya caíste en mi juego, ahora me toca a mí mandar.
+L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
+L|Dame la mano y no me sueltes, que hoy te toca a ti.
+L|Sígueme calladito, que ya me cansé de compartirte.
+L|Por aquí, que quiero tenerte cerquita y sin público.
+L|No me mires así, solo te llevo a un lugar más íntimo.
+L|Camina, que entre más tardes más nervioso te pones.
+L|Agárrate fuerte, que te voy a enseñar mi rincón favorito.
+L|Ya te atrapé en el juego, ahora te toca acompañarme.
+L|Tranquilo, no muerdo, bueno, solo si me provocas.
+L|Esta vez yo llevo la delantera, y tú solo sígueme.
+L|Allá atrás hay un lugarcito que solo yo conozco.
+L|Deja de voltear, que nadie nos va a interrumpir.
+L|Me gusta cuando te pones nervioso, ¿sabes?
+L|Una mano, por favor, que a solas te va a gustar más.
+L|No corras, que ya estás en mi territorio.
+L|Ven, que tengo algo que decirte y no quiero testigos.
+L|Pórtate bien y te prometo que valdrá la pena.
+L|Qué manos tan frías, ¿seguro que estás listo para esto?
+L|Por aquí, mi rey, que se acabó el escondite.
+L|Te agarré, ahora sí, a solas y sin escapatoria.
+E|Así me gusta, sin prisa y sin que nadie nos vea.
+E|Mmm, hueles rico, ¿lo sabías?
+E|Estás temblando, ¿y apenas empezamos?
+E|Cierra los ojos, que quiero susurrarte un secreto.
+E|Me encanta tenerte tan cerca, ¿te pongo nervioso?
+E|No digas nada, solo respira y déjame acercarme.
+E|Eres mío por un ratito, ¿te molesta la idea?
+E|Te miraba desde el principio, ¿no lo notaste?
+E|Qué lindo se te ve el nervio, la verdad.
+E|Aquí nadie escucha, así que podemos ser sinceros.
+E|Yo mando en este rincón, ¿queda claro?
+E|Me gusta cómo me miras cuando estás así.
+E|¿Seguro que quieres quedarte o te doy chance de huir?
+E|Shh, calladito, que hace eco y todo.
+E|Te prometí algo bueno y voy a cumplir.
+E|Quédate quieto, que quiero memorizar tu cara.
+E|Hace rato que quería quedarme a solas contigo.
+E|No te pongas rojo, que se te nota más.
+E|Respira despacio, que esto apenas es el calentamiento.
+E|Qué bien te queda estar en mis manos.
