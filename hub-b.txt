@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|Dame la mano y no me sueltes, que hoy te toca a ti.
-L|Sígueme calladito, que ya me cansé de compartirte.
-L|Por aquí, que quiero tenerte cerquita y sin público.
-L|No me mires así, solo te llevo a un lugar más íntimo.
-L|Camina, que entre más tardes más nervioso te pones.
-L|Agárrate fuerte, que te voy a enseñar mi rincón favorito.
-L|Ya te atrapé en el juego, ahora te toca acompañarme.
-L|Tranquilo, no muerdo, bueno, solo si me provocas.
-L|Esta vez yo llevo la delantera, y tú solo sígueme.
-L|Allá atrás hay un lugarcito que solo yo conozco.
-L|Deja de voltear, que nadie nos va a interrumpir.
-L|Me gusta cuando te pones nervioso, ¿sabes?
-L|Una mano, por favor, que a solas te va a gustar más.
-L|No corras, que ya estás en mi territorio.
-L|Ven, que tengo algo que decirte y no quiero testigos.
-L|Pórtate bien y te prometo que valdrá la pena.
-L|Qué manos tan frías, ¿seguro que estás listo para esto?
-L|Por aquí, mi rey, que se acabó el escondite.
-L|Te agarré, ahora sí, a solas y sin escapatoria.
-E|Así me gusta, sin prisa y sin que nadie nos vea.
-E|Mmm, hueles rico, ¿lo sabías?
-E|Estás temblando, ¿y apenas empezamos?
-E|Cierra los ojos, que quiero susurrarte un secreto.
-E|Me encanta tenerte tan cerca, ¿te pongo nervioso?
-E|No digas nada, solo respira y déjame acercarme.
-E|Eres mío por un ratito, ¿te molesta la idea?
-E|Te miraba desde el principio, ¿no lo notaste?
-E|Qué lindo se te ve el nervio, la verdad.
-E|Aquí nadie escucha, así que podemos ser sinceros.
-E|Yo mando en este rincón, ¿queda claro?
-E|Me gusta cómo me miras cuando estás así.
-E|¿Seguro que quieres quedarte o te doy chance de huir?
-E|Shh, calladito, que hace eco y todo.
-E|Te prometí algo bueno y voy a cumplir.
-E|Quédate quieto, que quiero memorizar tu cara.
-E|Hace rato que quería quedarme a solas contigo.
-E|No te pongas rojo, que se te nota más.
-E|Respira despacio, que esto apenas es el calentamiento.
-E|Qué bien te queda estar en mis manos.
+L|Toma mi mano y no me sueltes, ¿eh?
+L|Ven conmigo, conozco un rincón bien tranquilo.
+L|Sígueme sin preguntar, ya verás que te gusta.
+L|No te me pongas nervioso, solo vamos a platicar.
+L|Dame la mano, que este lugar ya tiene dueña.
+L|Camina derechito y sin chistar, así me gusta.
+L|Te aparto un ratito, pero consiénteme, ¿va?
+L|Quietecito, que te llevo a un lugar sin testigos.
+L|Agarra bien fuerte, no quiero que te me escapes.
+L|¿Ves ese rincón? Ahí vas a portarte bien.
+L|No mires atrás, mírame a mí y camina.
+L|Te voy a llevar lejos de tanto curioso, ven.
+L|Conmigo se camina derechito y sin quejarse.
+L|Esa carita de nervios me encanta, sígueme.
+L|Manita caliente, que ya casi llegamos.
+L|No me hagas jalarte, que se me antoja más.
+L|Un rincón, dos secretos y tú obedeciendo.
+L|Tú caminas y yo decido por dónde vamos.
+L|Ya casi, no me aflojes la mano ahora.
+L|Llegamos, ahora sí, nadie nos va a interrumpir.
+E|Así me gusta, solitos y sin testigos.
+E|Mírame bien, ¿ya te pusiste nervioso?
+E|Aquí nadie nos oye, así que contéstame.
+E|Tranquilo, si te portas bien, todo es juego.
+E|Esa carita roja te delata, ¿eh?
+E|No te vayas a mover, todavía no te dejo.
+E|Me gusta cómo me miras cuando te da pena.
+E|¿Te late si te digo que eres todo mío?
+E|Calladito y atento, que yo llevo el ritmo.
+E|Si me obedeces, te cae un premio bien rico.
+E|No tengas miedo, solo quiero divertirme contigo.
+E|Te tengo cerquita y ni cuenta te diste.
+E|Pórtate bien, que me estás gustando así.
+E|¿Sabes lo que pasa con los que se escapan?
+E|Los atrapo, les doy su premio y los consiento.
+E|No me gustan los tímidos, pero tú me encantas.
+E|Bájale a los nervios y súbele al coqueteo.
+E|Dime que sí con la mirada, no necesito más.
+E|Aquí se viene a jugar, no a esconderse.
+E|Ya estás en mi rincón, ahora sí, mírame bien.
