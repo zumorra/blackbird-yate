@@ -1,40 +1,39 @@
-L|Ven conmigo, conozco un rincón donde nadie nos molesta.
-L|Dame la mano y no te sueltes, ¿eh?
-L|Este rincón es solo para los dos, ¿te late?
-L|No mires atrás, ya te tengo bien agarrado.
-L|Por aquí, que quiero platicar contigo sin público.
-L|Así me gusta, que me sigas sin preguntar tanto.
-L|Te llevo a mi lugarcito, confía en mí.
-L|Más rápido, que se nos acaba la privacidad.
-L|Esa carita de nervios me encanta, sígueme.
-L|Ven, que quiero verte de cerca, sin distracciones.
-L|Agárrate fuerte, no pienso soltarte.
-L|Un pasito más y ya estamos solos.
-L|Obediente y calladito, así me caes muy bien.
-L|Ya casi llegamos, no me quites la mano.
-L|Te encontré primero, así que ahora eres mío.
-L|No hay salida, solo yo y tú en este rincón.
-L|Camina derecho y deja de voltear al grupo.
-L|Este lugar lo guardé para alguien especial, tú.
-L|Sígueme y te prometo que valdrá la pena.
-L|Te llevo yo, que aquí mando yo.
-E|Así me gusta, sin prisa y sin testigos.
-E|¿Por qué tiemblas, si apenas empezamos?
-E|Mírame cuando te hablo, no seas tímido.
-E|Ahora sí, nadie nos va a interrumpir.
-E|Tienes unos ojos que me distraen mucho.
-E|Cierra la puerta, que el juego apenas empieza.
-E|Quédate quietecito y disfruta, ¿sí?
-E|Me gusta cómo te pones cuando me acerco.
-E|Respira, que aún no te he dicho lo mejor.
-E|Eres mío por un rato, ¿te parece justo?
-E|No te escondas, que se te nota lo nervioso.
-E|Acércate más, quiero susurrarte algo.
-E|Te atrapé, ahora págame con tu atención.
-E|Veo que te gusta el juego, igual que a mí.
-E|Aquí solos, hasta el aire se pone más lento.
-E|Cuidado con lo que dices, que todo lo recuerdo.
-E|Qué bonito se te ve el sonrojo, no lo niegues.
-E|Prométeme que no vas a correr todavía.
-E|Me encanta ganar, y ahora estás en mi terreno.
-E|Ya que estamos solos, cuéntame tus secretos.
+L|Ven conmigo, conozco un rincón lejos de todo el ruido.
+L|Toma mi mano, no te me vayas a escapar ahora.
+L|Sígueme, que este lugarcito es solo para nosotros.
+L|No pongas esa cara, solo quiero estar a solas contigo.
+L|Tranquilo, no muerdo... bueno, a veces sí.
+L|Te tomé de la mano, ahora no hay vuelta atrás.
+L|Por aquí, que afuera hay demasiada gente curiosa.
+L|Ven, que quiero susurrarte algo lejos de las miradas.
+L|¿Ves? Este rincón es perfecto para dos.
+L|No me sueltes la mano, me gusta cómo se siente.
+L|Apúrate, que me muero por tenerte cerquita.
+L|Te llevo yo, que confío en que me sigas.
+L|Este camino lo hice pensando en ti, ¿sabes?
+L|Quietecito, que ya casi llegamos a mi lugar secreto.
+L|¿Desconfías? Ay, qué desconfiado tan lindo.
+L|Deja de mirar atrás, conmigo estás bien.
+L|Sí, soy yo la que manda, ¿algún problema?
+L|Ven, que quiero presumirte mi rincón privado.
+L|Un pasito más y ya estamos solos, te lo prometo.
+E|Así me gusta, sin prisa y bien cerquita de mí.
+E|¿Ves qué tranquilo? Aquí nadie nos va a interrumpir.
+E|No te pongas nervioso, apenas estamos empezando.
+E|Me gusta tenerte calladito y a mi merced.
+E|Ay, qué carita de inocente, pero no engañas a nadie.
+E|Respira, que todavía no te hago nada... todavía.
+E|¿Sabes que se te nota lo que piensas, corazón?
+E|Shhh, habla bajito, que quiero oírte bien.
+E|Te atraparé otra vez, que sepas que vas perdiendo.
+E|No mires a otro lado, aquí estoy yo contigo.
+E|Me encanta cuando te pones así de rojo, ¿eh?
+E|Estás en mi territorio, así que haces lo que digo.
+E|¿Nervios? Pero si yo sé muy bien lo que hago.
+E|Quédate quietecito, que te quiero ver de cerca.
+E|Ya no hay escapatoria, mi amor, lo siento mucho.
+E|Me gusta más cuando te haces el difícil, la verdad.
+E|Tranquilo, que yo sé hasta dónde llegar.
+E|Tus manos tiemblan... qué detalle más adorable.
+E|Nadie te va a salvar ahora, yo tengo la llave.
+E|Dime que sí con la mirada, no necesito palabras.
