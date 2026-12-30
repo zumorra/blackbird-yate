@@ -1,40 +1,40 @@
-L|Toma mi mano y no me sueltes, ¿eh?
-L|Ven conmigo, conozco un rincón bien tranquilo.
-L|Sígueme sin preguntar, ya verás que te gusta.
-L|No te me pongas nervioso, solo vamos a platicar.
-L|Dame la mano, que este lugar ya tiene dueña.
-L|Camina derechito y sin chistar, así me gusta.
-L|Te aparto un ratito, pero consiénteme, ¿va?
-L|Quietecito, que te llevo a un lugar sin testigos.
-L|Agarra bien fuerte, no quiero que te me escapes.
-L|¿Ves ese rincón? Ahí vas a portarte bien.
-L|No mires atrás, mírame a mí y camina.
-L|Te voy a llevar lejos de tanto curioso, ven.
-L|Conmigo se camina derechito y sin quejarse.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Dame la mano y no te sueltes, ¿eh?
+L|Este rincón es solo para los dos, ¿te late?
+L|No mires atrás, ya te tengo bien agarrado.
+L|Por aquí, que quiero platicar contigo sin público.
+L|Así me gusta, que me sigas sin preguntar tanto.
+L|Te llevo a mi lugarcito, confía en mí.
+L|Más rápido, que se nos acaba la privacidad.
 L|Esa carita de nervios me encanta, sígueme.
-L|Manita caliente, que ya casi llegamos.
-L|No me hagas jalarte, que se me antoja más.
-L|Un rincón, dos secretos y tú obedeciendo.
-L|Tú caminas y yo decido por dónde vamos.
-L|Ya casi, no me aflojes la mano ahora.
-L|Llegamos, ahora sí, nadie nos va a interrumpir.
-E|Así me gusta, solitos y sin testigos.
-E|Mírame bien, ¿ya te pusiste nervioso?
-E|Aquí nadie nos oye, así que contéstame.
-E|Tranquilo, si te portas bien, todo es juego.
-E|Esa carita roja te delata, ¿eh?
-E|No te vayas a mover, todavía no te dejo.
-E|Me gusta cómo me miras cuando te da pena.
-E|¿Te late si te digo que eres todo mío?
-E|Calladito y atento, que yo llevo el ritmo.
-E|Si me obedeces, te cae un premio bien rico.
-E|No tengas miedo, solo quiero divertirme contigo.
-E|Te tengo cerquita y ni cuenta te diste.
-E|Pórtate bien, que me estás gustando así.
-E|¿Sabes lo que pasa con los que se escapan?
-E|Los atrapo, les doy su premio y los consiento.
-E|No me gustan los tímidos, pero tú me encantas.
-E|Bájale a los nervios y súbele al coqueteo.
-E|Dime que sí con la mirada, no necesito más.
-E|Aquí se viene a jugar, no a esconderse.
-E|Ya estás en mi rincón, ahora sí, mírame bien.
+L|Ven, que quiero verte de cerca, sin distracciones.
+L|Agárrate fuerte, no pienso soltarte.
+L|Un pasito más y ya estamos solos.
+L|Obediente y calladito, así me caes muy bien.
+L|Ya casi llegamos, no me quites la mano.
+L|Te encontré primero, así que ahora eres mío.
+L|No hay salida, solo yo y tú en este rincón.
+L|Camina derecho y deja de voltear al grupo.
+L|Este lugar lo guardé para alguien especial, tú.
+L|Sígueme y te prometo que valdrá la pena.
+L|Te llevo yo, que aquí mando yo.
+E|Así me gusta, sin prisa y sin testigos.
+E|¿Por qué tiemblas, si apenas empezamos?
+E|Mírame cuando te hablo, no seas tímido.
+E|Ahora sí, nadie nos va a interrumpir.
+E|Tienes unos ojos que me distraen mucho.
+E|Cierra la puerta, que el juego apenas empieza.
+E|Quédate quietecito y disfruta, ¿sí?
+E|Me gusta cómo te pones cuando me acerco.
+E|Respira, que aún no te he dicho lo mejor.
+E|Eres mío por un rato, ¿te parece justo?
+E|No te escondas, que se te nota lo nervioso.
+E|Acércate más, quiero susurrarte algo.
+E|Te atrapé, ahora págame con tu atención.
+E|Veo que te gusta el juego, igual que a mí.
+E|Aquí solos, hasta el aire se pone más lento.
+E|Cuidado con lo que dices, que todo lo recuerdo.
+E|Qué bonito se te ve el sonrojo, no lo niegues.
+E|Prométeme que no vas a correr todavía.
+E|Me encanta ganar, y ahora estás en mi terreno.
+E|Ya que estamos solos, cuéntame tus secretos.
