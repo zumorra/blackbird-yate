@@ -3046,3 +3046,42 @@ b8e16c70|Admite qué mirada tuya usas para que tu pareja te obedezca y pruébala
 519be5fb|Confiesa qué parte de tu baile te gustaría que tu pareja describiera al oído.
 ea285b46|Confiesa qué paso de baile te gustaría enseñarle a tu pareja en privado.
 5f2f53c6|Revela qué imagen de tu pareja bailando te gustaría volver a ver en la pista y descríbela.
+3dcb37bb|Obedece cada orden de movimiento que te dé tu pareja durante una ronda, aunque sea para provocarte.
+ec580e18|Pide a tu pareja una orden para tu avatar y cúmplela al instante con un jadeo.
+d2a59a7f|Deja que tu pareja dirija tus manos virtuales y sigue sus órdenes sin hablar.
+6cc7a083|Obedece a tu pareja durante treinta segundos y responde cada orden con un gemido.
+ed46c4b4|Ordena a tu pareja que se acerque y se detenga justo cuando tú lo digas, dos veces.
+916a4263|Da a tu pareja una orden de pose y otra de voz, y haz que cumpla ambas.
+4f184b2a|Pide una orden a tu pareja y descríbele con detalle cómo la estás cumpliendo.
+f8269395|Deja que tu pareja te ordene mirar hacia otro lado y espera su permiso para mirar de nuevo.
+6df7a033|Obedece a tu pareja con una sola palabra de confirmación y un suspiro largo.
+8164f9d9|Imita con tu avatar la pose que tu pareja te indique y sostenla sin hablar.
+c0765b89|Haz mímica de quitarle una prenda a tu pareja y gime al terminar.
+aac6b9a3|Imita la forma en que tu pareja te mira y pide que confiese qué le provoca.
+bb62ade9|Haz mímica de una caricia a tu pareja y describe en voz baja dónde la harías.
+5f38bb7e|Copia la postura de tu pareja y mantenla hasta que esa persona jadee.
+020a1813|Juega a la mímica: representa un deseo y deja que tu pareja lo adivine.
+9ea164f6|Imita con gestos una orden que quieras dar y haz que tu pareja la ejecute.
+718c8900|Haz mímica de besar a tu pareja y detente a un paso de su avatar.
+da1d9ad8|Representa sin palabras lo que harías después de ganar y pide a tu pareja que lo adivine.
+5f9ffce2|Imita un tirón de ropa y pide a tu pareja que reaccione como si fuera real.
+bb46a4c6|Propón un rol breve con tu pareja y empieza con una orden en voz grave.
+f45ba471|Juega a que eres quien manda y da a tu pareja una orden íntima por vez.
+a60c7feb|Juega a que tu pareja es tu superior y pide permiso para acercarte.
+e0e5bd12|Interpreta a alguien que no puede apartar la mirada y describe qué te atrae.
+ce607220|Inicia un juego de roles donde cada respuesta tuya empiece con “te obedezco”.
+0b8dfb86|Juega a que tu pareja te ha ordenado callar y responde solo con gestos.
+3ca6b156|Haz de cuenta que tu pareja descubre tu deseo y finge sorpresa.
+bcf8765f|Crea un rol de dos frases donde tu pareja te da una orden y la cumples.
+9bea95e0|Juega a que tu avatar no puede moverse sin permiso y pide órdenes a tu pareja.
+2c4df81d|Actúa el papel de quien obedece a ciegas y cumple tres órdenes seguidas.
+6359f04d|Deja que tu pareja controle tus pasos durante una ronda y obedece sin quejarte.
+b12f0848|Permanece inmóvil diez segundos mientras tu pareja te da órdenes con la voz.
+10f31140|Obedece a tu pareja hasta que esa persona te permita hablar de nuevo.
+2434df54|Guarda silencio mientras tu pareja te ordena que te acerques y solo jadea al final.
+6648a79b|Deja que tu pareja marque el ritmo de tus movimientos durante una ronda entera.
+f3f16b11|Obedece a tu pareja durante tres órdenes y luego pide una recompensa con voz suave.
+aeccfaf5|Sigue una orden de tu pareja por cada jadeo que escuches hasta que se canse.
+121e9a7f|Obedece a tu pareja mientras cuentas hasta diez y gime cuando termine la cuenta.
+d62606da|Pide a tu pareja que te ordene permanecer inmóvil y resiste sin gemir diez segundos.
+8fc97c8a|Obedece una orden de tu pareja por cada prenda virtual que quieras quitarle.
