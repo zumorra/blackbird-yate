@@ -1,40 +1,40 @@
-L|Ven conmigo, conozco un rincón donde nadie nos va a molestar.
-L|Dame la mano y no me hagas esperar, ya te alcancé.
-L|¿Ves ese rincón? Ahí quiero escucharte mejor.
-L|No te me resistas, la esquina está más cerca de lo que crees.
-L|Camina despacio, que quiero saborear que te atrapé.
-L|Toma mi mano, el juego apenas empieza para ti.
-L|Te encontré, ahora sí, a un rincón solo para los dos.
-L|No mires atrás, mira nada más dónde te llevo.
-L|Sé que te gusta, si no, ya te hubieras soltado.
-L|Deja de temblar, que solo vamos a platicar de cerca.
-L|Ya te tengo, ¿y ahora quién te va a rescatar?
-L|Ven, que en ese rincón se escucha mejor tu respiración.
-L|Tú y yo, la pared y nadie más. Me gusta.
-L|No corras más, ese rincón es territorio seguro.
-L|Me gusta cómo te pones cuando te llevo de la mano.
-L|Cerca de aquí hay una esquina que guarda secretos.
-L|Pórtate bien y sígueme, no te va a pasar nada malo.
-L|Tranquilo, que solo voy a decirte un par de cositas.
-L|¿En serio me dejaste ganar? Qué fácil te atrapé.
-L|Vamos a ese rincón, que tengo curiosidad por ti.
-E|¿Sabes por qué te traje aquí? Porque me gustas.
-E|Shh, no digas nada, solo déjame mirarte.
-E|Ahora que estamos solos, me pongo más atrevida.
-E|Así me gusta, sin prisa y con esa carita.
-E|Te late fuerte el corazón, ¿eh? Lo noto.
-E|No te pongas nervioso, eso me da más ganas.
-E|Si te digo un secreto, ¿prometes guardarlo?
-E|Me encanta que te hayas dejado atrapar tan rápido.
-E|Aquí nadie nos oye, así que puedo ser yo.
-E|Respira despacio, quiero sentir que estás cerca.
-E|¿A poco creías que te ibas a escapar de mí?
-E|Me gusta ganar, y contigo fue muy divertido.
-E|No me mires así, me vas a poner nerviosa.
-E|Tienes algo que me hace querer quedarme contigo.
-E|Ya que te tengo, dime, ¿qué te gustaría que pasara?
-E|Qué calladito te quedas, eso me da curiosidad.
-E|Me gusta tu forma de rendirte, muy elegante.
-E|Solo una cosita: no me sueltes todavía.
-E|Este rincón es mío, y ahora tú también.
-E|Cierra los ojos, que tengo una sorpresa para ti.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Dame la mano y no me hagas esperar, ¿sí?
+L|¿Ves ese rincón? Ahí quiero tenerte un rato a solas.
+L|Te atrapé, ahora me toca llevarte a mi lugarcito.
+L|No sueltes mi mano, chico, que nos vamos lejos.
+L|Camina derecho y deja de mirar atrás.
+L|Ya te tengo, ahora sí, te llevo a un rincón privado.
+L|¿Con miedo? Qué tierno. Así me gusta más.
+L|Te voy a enseñar que hay rincones para portarse mal.
+L|Sígueme calladito, que esto es entre tú y yo.
+L|No me gusta esperar, así que apura ese paso.
+L|Ese rincón está libre y tú ya eres mío.
+L|Ven, que quiero susurrarte algo sin testigos.
+L|¿Te haces el difícil? Más rico cuando te atrapo.
+L|Toma mi mano, que te llevo a donde yo mando.
+L|Quietecito, que ya casi llegamos a mi escondite.
+L|¿Ves que no era tan difícil dejarte llevar?
+L|Me gusta cómo te pones rojo cuando te arrastro.
+L|No hay escapatoria, chico, ese rincón es nuestro.
+L|Camina y sonríe, que la noche apenas empieza.
+E|Así me gusta, sin prisa y sin que nadie nos vea.
+E|Ahora sí, dime que me estabas siguiendo.
+E|Me encanta tenerte acorralado y con la boca callada.
+E|No te pongas nervioso, se te nota y me divierte.
+E|¿Sabes lo que pasa cuando alguien cae en mi trampa?
+E|Te tengo tan cerca que hasta puedo oler tu nerviosismo.
+E|Qué obediente te pones cuando te hablo bajito.
+E|No mires hacia allá, mírame a mí y sonríe.
+E|Me gusta mandar, y a ti parece que también.
+E|Si prometes portarte bien, te dejo quedarte un rato.
+E|No me desafíes, que me gusta más cuando ganas.
+E|¿Ves? Nadie nos ve y tú tiemblas igual.
+E|Dime mi nombre bajito, quiero escucharlo.
+E|Eres todo un reto, pero ya caíste en mis manos.
+E|No me sueltes, que me gusta sentirte cerca.
+E|Me divierte mucho cuando intentas disimular.
+E|¿Te crees muy listo? Yo gano siempre en mi juego.
+E|Quédate quieto, que quiero memorizar tu cara.
+E|Me gusta cómo me miras cuando no hay testigos.
+E|Esta noche mando yo, y tú me vas a obedecer.

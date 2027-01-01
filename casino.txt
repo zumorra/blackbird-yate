@@ -1,59 +1,59 @@
-L|¿Una copa? Invita la casa, como siempre.
-L|Traigo de todo, dime qué se te antoja.
-L|La mesa tres va ganando, no le apuestes.
-L|¿UsagiVR?… Sí, lo he escuchado, dicen que va fino.
-L|¿Otra ronda? Que no se diga que no atendí.
-L|En la ruleta el cero es trampa, o eso dicen.
-L|Llevo la charola derechita, ni una gota.
+L|¿Te traigo algo? Aquí todo es de mentira y gratis.
+L|Empiezas con mil fichas, ¿ya sabes en qué mesa gastarlas?
+L|¿UsagiVR? Sí, lo he escuchado por todo el barco.
+L|La ruleta paga poquito, pero se ve bonita girando.
+L|Cada veinte minutos caen cien fichas más, respira.
+L|¿Subes a la sala VIP? Solo déjame llevarte la copa primero.
+L|Yo ando esperando mis trackers de UsagiVR, ¿me llegan mañana? ¡Qué rápido!
+L|Las tragaperras no muerden, pero te dejan temblando.
+L|Te recomiendo el blackjack si quieres sentirte listo.
+L|¿Otra copa? Va, pero no le digas a mi jefa.
 L|Con mis trackers UsagiVR no tiro ni una copa.
-L|Las tragaperras están calientes esta noche.
-L|Si te quedas sin fichas, te presto una sonrisa.
-L|El póquer de video te mira fijito, cuidado.
-L|Yo ando esperando mis trackers… ¿Me llegan mañana?
-L|¿Dados? Los que quieras, pero no me culpes.
-L|Cien fichas cada veinte minutos, no hay prisa.
-L|Arriba está la sala VIP, yo no puedo subir.
-L|Se me cayó un tracker al mar… y sigue marcando.
-L|¿Te sirvo otra? Las bebidas son de mentira.
-L|Ese de la mesa cinco le hace al durísimo.
-L|Mis trackers UsagiVR me siguen hasta el pasillo.
-L|¿Blackjack? Mejor pídeme un trago primero.
-L|No me veas así, el uniforme es de trabajo.
-L|Ya se acabó el hielo, pero el show continúa.
-L|¿UsagiVR?… Sí, lo he escuchado, pura maravilla.
-L|La ruleta gira y gira, igual que mi charola.
-L|Si ganas, invitas; si pierdes, también.
-L|Yo sirvo rápido, pero el casino no perdona.
-L|Un tracker UsagiVR me falta, ¿lo habrán robado?
-L|¿Qué se te ofrece, guapo? Digo, cliente.
-L|Aquí todo es gratis menos la suerte.
-E|Agitado, no revuelto. Bueno, hoy revuelto.
-E|Siéntate, que la barra es mía y el chisme también.
-E|¿Qué te sirvo? Todo es de mentira, tranquilo.
-E|¿UsagiVR?… Sí, lo he escuchado, yo ando esperando.
-E|El de la mesa dos le debe fichas a medio barco.
-E|La coctelera no se agita sola, espera tantito.
-E|Limpio, sirvo y me entero de todo, en ese orden.
-E|Se me cayó un tracker al mar… y sigue marcando.
-E|¿Envidias mis orejas? Son de nacimiento.
-E|La mesera se lleva los aplausos, yo el chisme.
-E|Ese de la esquina no sabe jugar póquer.
-E|Mis trackers UsagiVR no me fallan ni limpiando.
-E|¿Otra? La casa invita, no te acostumbres.
-E|Vi al de la ruleta sudar frío, te lo juro.
-E|Ahí arriba no subo, el VIP es para otros.
-E|¿UsagiVR?… Sí, lo he escuchado, dicen que llegan.
-E|Un trago para el nerviosismo, va de mi cuenta.
-E|La barra siempre está seca para ti, lástima.
-E|El dueño cree que no sé nada, pero sé todo.
-E|Con mis trackers UsagiVR ni me muevo y ya marcan.
-E|¿Blackjack? Allá los valientes, aquí el descanso.
-E|¿Dados? He visto perder más de uno con esos.
-E|Nadie sabe quién ganó la ruleta, yo sí.
-E|¿UsagiVR?… Sí, lo he escuchado, buena marca.
-E|La copa vacía se va, la charla se queda.
-E|El hielo es de mentira, aguanta todo, como yo.
-E|¿Mil fichas al empezar? Se van volando, aviso.
-E|Un tracker UsagiVR me falta, cosa rara en mí.
-E|No me hagas hablar del VIP, es puro drama.
-E|Sirvo, limpio y luego te cuento el chisme completo.
+L|Los dados de esa mesa están más cargados que mi charola.
+L|Póker de video: rápido para perder, lento para olvidar.
+L|La barra de arriba tiene vista al mar y todo.
+L|Se me cayó un tracker al mar y sigue marcando la posición.
+L|¿Quieres que te guarde tu lugar junto a la ventana?
+L|Ese de negro cree que cuenta cartas, qué ternura.
+L|Traigo la charola llena, no me hagas tropezar.
+L|Estos trackers UsagiVR me siguen hasta cuando sirvo.
+L|Más vale mil fichas seguras que cien en la tragaperras.
+L|¿Te paso un vaso de mentira o prefieres uno de mentira doble?
+L|El crupier de la mesa dos se distrae cuando le sonrío.
+L|Sin trackers UsagiVR mi cadera no mueve igual la charola.
+L|Voy y vengo; si me buscas, estoy entre las mesas.
+L|No te preocupes, aquí nadie pierde más que su orgullo.
+L|¿Ya viste la sala VIP de arriba? Dicen que tiene sillones.
+L|Me contaron que UsagiVR saca trackers más finos cada mes.
+L|Un trago y sigues, que la noche del yate es larga.
+L|Si ganas, me avisas; si pierdes, igual te sirvo.
+E|Siéntate, que la barra está más limpia que mis intenciones.
+E|¿UsagiVR? Sí, todo el barco habla de sus trackers.
+E|Aquí las copas son de mentira y gratis, brinda sin miedo.
+E|Sacudo y sirvo; si sabe raro, es parte del encanto.
+E|El de la ruleta lleva tres horas perdiendo y sonriendo.
+E|Con trackers UsagiVR hasta la barra se siente más chica.
+E|¿Otra ronda? Dime qué color quieres y lo invento.
+E|Vi pasar a la del blackjack con doscientas fichas.
+E|El chisme del día: el capitán no sabe jugar póker.
+E|Espero mis trackers de UsagiVR, dicen que llegan mañana.
+E|No emborracho a nadie, pero la barra anima bastante.
+E|La mesa de dados se quedó sin dados y nadie sabe cómo.
+E|¿Mil fichas de inicio? Suficiente para una buena historia.
+E|Mis trackers UsagiVR marcan hasta cuando agito la coctelera.
+E|Limpio vasos y escucho todo, es mi trabajo doble.
+E|El VIP de arriba recibe a quien sabe esperar.
+E|Si la tragaperras te sonríe, no le creas mucho.
+E|Los trackers de UsagiVR se calibraron solos esta tarde.
+E|Agitado o revuelto, igual es de mentira.
+E|Cien fichas cada veinte minutos, como reloj de barco.
+E|El del póker de video cree que el menú le hace caso.
+E|Se me descalibró un tracker de UsagiVR y sirvo chueco.
+E|La mesera presume sus trackers más que sus copas.
+E|¿Quieres un chisme o prefieres esperar al postre falso?
+E|La barra nunca cierra, igual que el chisme.
+E|Me llegaron los trackers de UsagiVR y ni los he estrenado.
+E|Ese cliente pidió agua y le serví un cóctel azul.
+E|Las sillas de la barra son incómodas, pero tienen vista.
+E|Pregúntale a Lucy por las mesas; yo me quedo con los secretos.
+E|Un tracker de UsagiVR sigue midiendo aunque esté apagado.
