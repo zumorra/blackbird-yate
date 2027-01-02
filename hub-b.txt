@@ -1,39 +1,40 @@
-L|Dame la mano, que te llevo a un rincón sin testigos.
-L|Sígueme calladito, no quiero que nos interrumpan.
-L|Ven conmigo, ya verás que aquí se está mejor.
-L|No me sueltes, que todavía no hemos llegado.
-L|Por acá, tranquilote, que te quiero todo para mí.
-L|Trae tu manita, que te voy a enseñar mi lugar favorito.
-L|No preguntes, solo camina y confía en mí.
-L|Te agarré de la mano, así que no te me escapes.
-L|Despacio, que quiero que este ratito dure.
-L|Mira nada más, este rincón estaba esperándote.
-L|¿Ves? Aquí nadie nos va a venir a molestar.
-L|Qué obediente te ves cuando te llevo de la mano.
-L|Un pasito más y ya estamos solos tú y yo.
-L|No tengas miedo, que solo quiero platicar cerquita.
-L|Te llevo a mi rinconcito, pero no me hagas rogar.
-L|Agárrate bien, que ahorita empezamos lo bueno.
-L|Y así, con tu mano en la mía, se va poniendo mejor.
-L|Quédate junto a mí, no quiero perderte en el camino.
-L|Ya casi llegamos, no me aflojes ahora.
-E|Ahora sí, nadie nos escucha.
-E|Así me gusta, cerquita y sin testigos.
-E|¿Y ese nerviosito? Si yo no muerdo... mucho.
-E|Te traje hasta acá porque me caes muy bien.
-E|No te me hagas el tímido, que ya te tengo.
-E|Shhh, habla bajito, que esto es solo nuestro.
-E|Me gusta cómo te pones cuando te digo cosas.
-E|Tranquilo, que aquí la que manda soy yo.
-E|¿Ves? No era tan difícil quedarte a solas conmigo.
-E|Te queda lindo ese color de nervios.
-E|Acércate más, que casi no te escucho.
-E|No me mires así, o se me va a subir el ego.
-E|Prométeme que no le vas a contar a nadie.
-E|Qué bonito se ve que me haces caso.
-E|Y ahora, ¿qué vas a hacer conmigo tan cerca?
-E|No te vayas a espantar, que voy despacito.
-E|Me encanta tenerte aquí, todo para mí.
-E|Te apuesto a que te late bien fuerte el corazón.
-E|Dime que sí con la cabeza, aunque sea.
-E|Ya estás en mi territorio, así que pórtate bien.
+L|Ven conmigo, conozco un rincón donde nadie nos molesta.
+L|Toma mi mano, no te voy a soltar tan fácil.
+L|Ya te atrapé, ahora me toca elegir el escondite.
+L|Camina, que el rincón secreto no se va a abrir solo.
+L|No mires atrás, mira nada más adónde te llevo.
+L|Te gané la carrera, así que ahora me sigues a mí.
+L|Detrás de esa columna nadie va a escuchar lo que digo.
+L|Dame la mano y deja de fingir que no te gusta esto.
+L|Te llevo a mi rincón favorito, prometo portarme casi bien.
+L|Apura el paso, antes de que alguien nos robe el lugar.
+L|Ya sé dónde escondernos, sígueme sin hacer preguntas.
+L|Esa sonrisa te delata, sabías que te iba a atrapar.
+L|Ven, que quiero decirte algo que no admito frente a todos.
+L|Te tengo de la mano, ahora eres mi prisionero favorito.
+L|El rincón está cerca, aguanta un poco más las ganas.
+L|Qué obediente, así me gusta verte cuando te gano.
+L|No sueltes mi mano, o te encuentro en dos segundos.
+L|Ese rincón es nuestro ahora, nadie más entra.
+L|Tranquilo, solo voy a susurrarte unas cuantas verdades.
+L|Te atrapé una vez, la siguiente será más divertida.
+E|Ahora sí, nadie nos escucha. Dime que te gustó.
+E|Así me gusta, bien cerquita y sin escapatoria.
+E|No te pongas nervioso, solo estoy jugando contigo.
+E|Me gusta cómo te sonrojas cuando te hablo bajito.
+E|Qué rápido te atrapé, casi ni corriste por mí.
+E|Te dije que te iba a encontrar, y aquí estás.
+E|Shh, deja de disimular, tus orejas te delatan.
+E|Me encanta tenerte así, sin testigos y a mi merced.
+E|Dime que querías que te atrapara, yo no se lo digo a nadie.
+E|Quédate quietecito, que apenas empieza lo divertido.
+E|Eres malísimo escondiéndote, pero me gusta tu esfuerzo.
+E|Este rinconcito huele a travesura, y la culpa es tuya.
+E|No apartes la mirada, quiero ver si aguantas la mía.
+E|Te late el corazón rapidísimo, ¿estás nervioso o emocionado?
+E|Prometiste no dejarte atrapar, y aquí estás conmigo.
+E|Habla bajito también, que esto es solo entre tú y yo.
+E|Me gusta ganarte, pero me gusta más que te dejes.
+E|Cierra los ojos un segundo, confía en la que te atrapó.
+E|Si sigues temblando así, voy a tener que consolarte.
+E|Ya es hora de que confieses que te encanta este juego.
