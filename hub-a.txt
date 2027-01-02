@@ -1,60 +1,60 @@
 A|Te tengo. Corriste bonito, pero no lo suficiente.
-A|Atrapada. Y ni siquiera sudaste, qué pena.
-A|Te alcancé. Pobre, creíste que podías ganarme.
-A|Mía. Deja de buscar salidas, ya perdiste.
-A|Caíste en mi trampa y ni cuenta te diste.
-A|Cinco vueltas y sigues sin escapar. Qué paciencia tienes.
-A|Te agarré por el cuello de la camisa. Ahora, ¿qué vas a hacer?
-A|Corriste como si te fuera la vida, y aquí estás.
-A|Ya está, te encontré. Te escondes pésimamente, la verdad.
-A|Llegué antes que tú a tu propio escondite.
-A|Tranquila, no muerdo. Bueno, a veces sí.
-A|Te tengo acorralada y ni un plan B tienes.
-A|Qué rápida eres, lástima que yo soy más rápida.
-A|Se terminó el juego. Ahora empieza lo bueno.
-A|Pensaste que me ibas a perder. Qué tierna.
-A|Me cansaste de tanto correr, y aun así te alcancé.
-A|Doblaste la esquina y ahí estaba yo. Sorpresa.
-A|Ya no hay adónde ir. Disfruta el momento.
-A|Otra vez tú. Me gusta que vuelvas a intentarlo.
-A|Te atrapé en el pasillo. Qué mal cálculo el tuyo.
+A|Mmm, caíste redondito en mis brazos. Qué rico.
+A|¿Ya te cansaste? Yo apenas empiezo contigo.
+A|Tres vueltas y ni una me ganaste. Qué pena.
+A|Agarré a mi presa favorita. Y viene temblando.
+A|Shh, no corras más. Aquí se acaba el juego para ti.
+A|Pensaste que podías escaparte de mí. Qué tierno.
+A|Otra vez tú. Como que me estás buscando.
+A|Te atrapé por la espalda. Ahora eres mío.
+A|Corre, corre, pero yo siempre llego primero.
+A|Ese jadeo tuyo me encanta. Sigue así.
+A|Caíste en mi trampa y ni te diste cuenta.
+A|Ya estás en mis garras. No hay escapatoria.
+A|Qué lindo se ve cuando se da por vencido.
+A|Te alcancé justo a tiempo. Mala suerte.
+A|Te tengo acorralado. Y me gusta cómo se siente.
+A|No importa cuánto corras, siempre te agarro.
+A|Eres mío ahora. Disfruta el premio.
+A|Me gusta cuando te resistes. Es más divertido.
+A|Listo, presa. Ahora viene lo bueno.
 F|Shh, deja de moverte, nadie va a venir a salvarte.
-F|Suéltate todo lo que quieras, no me voy a cansar.
-F|Ya perdiste, acepta tu destino con dignidad.
-F|Muévete más que yo y te dejo ir. Bueno, no.
-F|Forcejea bonito, se te ve muy tierna así.
-F|No soy de las que se rinden, menos contigo.
-F|Tranquila, solo te estoy sujetando. Por ahora.
-F|Otro tirón y te aprieto más. Tú decides.
-F|Ya te dije que no, y lo digo en serio.
-F|Eres más fuerte de lo que pareces, me gusta.
-F|Deja de patalear, no vas a ningún lado.
-F|Qué terquedad la tuya, ya me estás divirtiendo.
-F|Sigue luchando, así te queda más claro quién gana.
-F|No soy tu enemiga, solo soy la que tiene el control.
-F|Te agarré bien y pienso quedarme contigo.
-F|Respira, no te voy a lastimar. Solo a sujetarte.
-F|Calma, campeona, ya no hay nada que hacer.
-F|Gritar no ayuda, aquí nadie te escucha.
-F|Me encanta cómo te retuerces, qué entretenido.
-F|Ya, quieta, que me estás poniendo nerviosa a mí.
+F|Mmm, me gusta cuando te retuerces así.
+F|¿En serio crees que puedes soltarte de mí?
+F|Entre más fuerza me haces, más te aprieto.
+F|No, no, no. Todavía no te vas a ir.
+F|Qué nervioso te pones. Me encanta.
+F|Sigue forcejeando, se siente rico.
+F|¿A dónde crees que vas, chiquito?
+F|Ya te dije que no puedes huir de mí.
+F|Así me gusta que me muestres lo que tienes.
+F|Tranquilo, solo quiero divertirme un rato.
+F|No me sueltes, en realidad eres tú quien me sujeta.
+F|Mmm, ese pequeño empujoncito no me mueve nada.
+F|Estás temblando. ¿Miedo o emoción?
+F|Quédate quieto y todo será más fácil.
+F|Me gusta tu resistencia, pero no sirve de nada.
+F|¿Ya te rendiste? Qué rápido caes.
+F|No te suelto hasta que yo quiera.
+F|Cálmate. Solo un poco más de juego.
+F|Ay, qué tierno. Cree que aún tiene chance.
 P|Quédate ahí un ratito, te lo ganaste.
-P|Bien, ya está. Descansa, te lo mereces.
-P|Te dejé ir, aunque me costó trabajo.
-P|Se terminó el juego. Quédate en el piso.
-P|Me divertí bastante, tú no tanto, ¿verdad?
-P|Nos vemos pronto. Descansa, campeona.
-P|Hasta aquí llegaste. Mañana jugamos otra vez.
-P|Te suelto, pero no te acostumbres a ganar.
-P|Quedó claro quién manda aquí, ¿no?
-P|Pobre, ya no te dan ni las piernas. Duerme un poco.
-P|Fue lindo, pero ya se acabó.
-P|Te dejas caer y ni protestas. Así me gusta.
-P|Descansa, que la próxima vuelta no te perdono.
-P|Buen intento, de verdad. Pero no era tu día.
-P|Ya está, solté. Y no me mires así.
-P|Quédate quietecita hasta que se te pase el susto.
-P|Te lo dije, conmigo no se juega. Ahora descansa.
-P|Se acabó, pero me debes una revancha.
-P|Estás agotada y se te nota. Respira, anda.
-P|Bien jugado. Casi me haces correr de más.
+P|Uff, quedaste agotado. Se ve bien en ti.
+P|Descansa, que te queda mucho por aguantar.
+P|¿Ves? No era tan difícil dejarse atrapar.
+P|Ahí tirado, todo rendido. Me gusta.
+P|Respira, campeón. Te lo mereces.
+P|Nadie te va a levantar. Disfruta el piso.
+P|Quedaste sin fuerzas y a mí me sobra.
+P|Qué rico se ve un perdedor tan cansado.
+P|Te lo dije: yo siempre gano.
+P|Ahí te quedas, hasta que yo diga.
+P|Cierra los ojos, te lo has ganado.
+P|Derrotado y jadeando. Qué linda vista.
+P|Descansa, el siguiente juego ya viene.
+P|Mira cómo quedaste. Y todo fue mío.
+P|No te apures en pararte. Mejor no.
+P|Ese cansancio te queda muy bien.
+P|Quedaste tendido como un premio.
+P|Te dejé agotado. Y apenas empezamos.
+P|Mmm, qué tranquilidad. Yo mando aquí.
